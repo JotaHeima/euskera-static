@@ -1,0 +1,16 @@
+id: a2-iragana
+code: 02-iragana
+level: a2
+title: Iragana — að segja frá fortíðinni
+order: 2
+description: Lokið horf (iragan burutua) og ólokið horf (iragan ez burutua) í þátíð. Segðu frá því sem gerðist í gær eða fyrir mörgum árum og því sem þú varst vön eða vanur að gera.
+estimatedMinutes: 75
+covers:
+- a2-past-nor
+- a2-past-nor-nork
+- a2-past-trinkoak
+- a2-past-time-markers
+- a2-past-imperfect
+- a2-perfect-vs-imperfect
+- a2-past-progressive
+- a2-past-narrative

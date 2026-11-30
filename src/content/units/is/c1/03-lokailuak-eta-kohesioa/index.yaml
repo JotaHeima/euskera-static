@@ -1,0 +1,13 @@
+id: c1-lokailuak
+code: 03-lokailuak-eta-kohesioa
+level: c1
+title: Tengiorð og samhengi
+order: 3
+description: Æfðu fjölbreytt tengiorð (lokailuak), tengingar milli efnisgreina og aðferðir til að skapa samhengi í texta.
+estimatedMinutes: 90
+covers:
+- c1-connectors-addition
+- c1-connectors-contrast
+- c1-connectors-cause
+- c1-cohesion-anaphora
+- c1-paragraph-transitions

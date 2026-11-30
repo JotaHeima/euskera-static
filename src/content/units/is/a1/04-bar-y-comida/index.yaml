@@ -1,0 +1,14 @@
+id: a1-bar-food
+code: 04-bar-y-comida
+level: a1
+title: Matur og drykkur á barnum
+order: 4
+description: Drykkir, matur, máltíðir dagsins og hvernig á að panta á bar. Gagnlegur orðaforði í daglegu tali.
+estimatedMinutes: 55
+covers:
+- food-bar
+- meals
+- bar-ordering
+- prices
+- pintxos
+- numbers-1-100

@@ -1,0 +1,14 @@
+id: a1-directions
+code: 06-direcciones
+level: a1
+title: Ferðir og vegvísun
+order: 6
+description: Hreyfingarsagnir, vegvísun, föllin NORA og NONDIK og endingin -z fyrir ferðamáta.
+estimatedMinutes: 55
+covers:
+- movement-verbs
+- route-instructions
+- nora-allative
+- nondik-ablative
+- instrumental-z
+- directions

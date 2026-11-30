@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { validaInteres, diaUTC, sumaInteres, SQL_SUMA } from '../functions/api/_lib/interes.mjs';
-import { origenDe, MARCA_INTERES, RUTA_JOLAS } from '../src/lib/jolas.mjs';
+import { LOCALES_JOLAS, origenDe, MARCA_INTERES, RUTA_JOLAS } from '../src/lib/jolas.mjs';
 
 const lee = (ruta) => readFileSync(new URL(ruta, import.meta.url), 'utf8');
 
@@ -53,7 +53,8 @@ test('el origen lo dice el puente de la app; sin puente es la web', () => {
 
 test('los textos de Jolas existen en los 18 idiomas y no prometen avisos ni piden datos', () => {
   const textos = JSON.parse(lee('../src/data/jolas.json'));
-  assert.equal(Object.keys(textos).length, 18);
+  assert.equal(LOCALES_JOLAS.length, 18);
+  for (const locale of [...LOCALES_JOLAS, 'is']) assert.ok(textos[locale], locale);
   for (const [l, t] of Object.entries(textos)) {
     for (const k of ['titulo', 'entradilla', 'pacto', 'habitante', 'boton', 'anotado', 'error', 'nota', 'tarjeta', 'privacidad']) {
       assert.ok(typeof t[k] === 'string' && t[k].trim() === t[k] && t[k].length > 1, `${l}.${k}`);

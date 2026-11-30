@@ -1,0 +1,16 @@
+id: ega-atariko
+code: 02-atariko-proba
+level: ega
+title: Atariko proba — forpróf
+order: 2
+description: Undirbúðu þig fyrir forpróf EGA (80 atriði, 2,5 klukkustundir, 65% lágmark). Prófið skiptist í hizkuntza baliabideak, entzunaren ulermena og
+  irakurriaren ulermena. Þú æfir orðaforða, málfræði og próftækni.
+estimatedMinutes: 120
+covers:
+- ega-atariko-structure
+- ega-cloze
+- ega-multiple-choice
+- ega-listening
+- ega-reading
+- ega-vocab-screening
+- ega-grammar-screening

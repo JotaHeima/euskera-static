@@ -1,0 +1,14 @@
+id: a1-descriptions
+code: 03-descripciones
+level: a1
+title: Útlit og persónuleiki
+order: 3
+description: Lærðu að lýsa útliti og persónuleika og greina á milli þess hvernig einhver er að eðlisfari (*izan*) og hvernig honum líður (*egon*).
+estimatedMinutes: 55
+covers:
+- physical-description
+- hair-eyes
+- character
+- mental-states
+- egon-nor
+- izan-vs-egon

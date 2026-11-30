@@ -1,0 +1,18 @@
+id: b1-iragana
+code: 03-iragan-perfektua-eta-baldintza
+level: b1
+title: Þátíð og skilyrðissetningar
+order: 3
+description: Náðu tökum á þátíð í basknesku (NOR, NOR-NORK, NOR-NORI), muninum á burutua og ez-burutua og raunhæfum og ímynduðum skilyrðum.
+estimatedMinutes: 80
+covers:
+- past-nor
+- past-nor-nork
+- past-nor-nori
+- past-perfective
+- past-imperfective
+- pluperfect
+- conditional-real
+- conditional-irreal-present
+- conditional-irreal-past
+- hypothetical-banintz

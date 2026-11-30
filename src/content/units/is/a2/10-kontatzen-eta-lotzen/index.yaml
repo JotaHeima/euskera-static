@@ -1,0 +1,13 @@
+id: a2-kontatzen
+code: 10-kontatzen-eta-lotzen
+level: a2
+title: Kontatzen eta lotzen — að segja frá, tengja setningar og rifja upp
+order: 10
+description: Ævisögur, óbeinar spurningar, tíðarsetningar og tilgangssetningar. Rifjaðu upp efni alls námsstigsins.
+estimatedMinutes: 65
+covers:
+- a2-biography
+- a2-indirect-questions
+- a2-time-clauses
+- a2-purpose-clauses
+- a2-exam-review

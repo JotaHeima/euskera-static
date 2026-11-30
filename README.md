@@ -1,6 +1,6 @@
 # Euskera Static
 
-Curso de euskera gratuito y abierto: **A1 y A2 completos**, con la parte vehicular disponible en **18 idiomas**. Sin login, sin anuncios, sin paywalls, sin cookies de terceros. 100 % estático.
+Curso de euskera gratuito y abierto: **A1 y A2 completos**, con la parte vehicular disponible en **22 idiomas**. Sin login, sin anuncios, sin paywalls, sin cookies de terceros. 100 % estático.
 
 **Web:** [euskera.crintech.pro](https://euskera.crintech.pro) · web hermana de la app **Kaixo** ([App Store](https://apps.apple.com/app/id6784369966))
 
@@ -13,11 +13,11 @@ Curso de euskera gratuito y abierto: **A1 y A2 completos**, con la parte vehicul
 - **Progreso soberano**: se guarda en tu dispositivo. La app añade una copia local (que sobrevive a la limpieza del WebView) y, **si tú lo activas** desde Progreso, una copia en **tu propia** cuenta de la nube (iCloud; el equivalente de Google en Android cuando llegue) para no perderlo al reinstalar. **Apagado por defecto**, y al apagarlo se borra lo subido: nosotros no vemos nada en ningún caso.
 - **Escalera oficial de niveles** A1 → C2 (HABE/EGA) y seguimiento de progreso (lecciones, racha, récord) guardado en tu dispositivo.
 
-## Los 18 idiomas
+## Los 22 idiomas
 
-El euskera que se enseña es **idéntico en todos los idiomas**; lo que cambia es la lengua vehicular (explicaciones, enunciados, interfaz). Castellano, inglés, francés, alemán, italiano, portugués, catalán, gallego, neerlandés, polaco, ucraniano, ruso, árabe (RTL), chino, japonés, coreano, hindi y turco.
+El euskera que se enseña es **idéntico en todos los idiomas**; lo que cambia es la lengua vehicular (explicaciones, enunciados, interfaz). Castellano, catalán, gallego, occitano, asturiano, aragonés, inglés, árabe, francés, rumano, portugués de Brasil, alemán, italiano, ruso, polaco, chino simplificado, japonés, coreano, húngaro, búlgaro, dariya e islandés. La traducción islandesa («Íslenska», en `/is/`) está en beta y pendiente de revisión nativa. Incluye el material avanzado existente, bajo el mismo bloqueo de revisión que el original.
 
-La paridad no es una promesa: `npm run validate:parity` comprueba estructura, ejercicios y lados en euskera de cada locale contra el original (≈1.900 comprobaciones).
+La paridad no es una promesa: `node scripts/validate-parity.mjs` comprueba estructura, ejercicios y lados en euskera de cada locale contra el original (≈1.900 comprobaciones).
 
 ## Stack
 
@@ -32,7 +32,7 @@ npm install
 npm run dev
 ```
 
-Build: `npm run build` → `dist/`. Type-check: `npm run check`. Paridad i18n: `npm run validate:parity`.
+Build: `npm run build` → `dist/`. Type-check: `npm run check`. Paridad i18n: `node scripts/validate-parity.mjs`.
 
 El contenido vive en `src/content/{lessons,units,levels}/<locale>/<nivel>/` y el banco de exámenes se regenera con `scripts/build_bank.py`.
 

@@ -1,0 +1,12 @@
+id: ega-egitura
+code: 01-azterketaren-egitura
+level: ega
+title: Uppbygging EGA-prófsins
+order: 1
+description: Kynntu þér þrjá skylduhluta EGA-prófsins, stigagjöf, prófdaga og hvernig þú getur skipulagt prófið í heild.
+estimatedMinutes: 100
+covers:
+- ega-overview
+- ega-puntuation
+- ega-calendar
+- ega-strategy
