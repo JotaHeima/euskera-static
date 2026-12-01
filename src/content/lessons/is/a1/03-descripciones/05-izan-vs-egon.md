@@ -14,42 +14,42 @@ covers:
 exercises:
 - id: ex-ive-mc1
   type: multiple-choice
-  prompt: Til að segja "Maialen er glað (aðallega er það eðli hennar) " notum við...
+  prompt: Hvernig segirðu „Maialen er glaðlynd“ um skapgerð hennar?
   options:
   - Maialen alai dago
   - Maialen alaia da
   - Maialen pozik dago
   - Maialen alaia dago
   answer: 1
-  explanation: Staðbær gæði → *izan* + viðfangi með `-a`.
+  explanation: Notaðu *izan* með lýsingarorði sem endar á `-a` til að lýsa eiginleika.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: Til að segja "Í dag er Maialen ánægður / ánægður (það er ríki) " notum við...
+  prompt: Hvernig segirðu „Maialen er glöð í dag“ um líðan hennar núna?
   options:
   - Maialen pozik dago
   - Maialen alaia da
   - Maialen pozik da
   - Maialen alaia dago
   answer: 0
-  explanation: Tímalegt staða → *egon* + orð án `-a`. *pozik* er náttúrulegur valur.
+  explanation: Til að lýsa tímabundnu ástandi notarðu *egon* og orð án greinisins `-a`. Hér er *pozik* eðlilegt.
 - id: ex-ive-fb1
   type: fill-in-blank
-  prompt: Faðir minn er örgjörlegur manneskja (það er eðli hans) = Nire aita urduria ___.
+  prompt: Pabbi minn er taugaveiklaður að eðlisfari = Nire aita urduria ___.
   answers:
   - da
-  explanation: 'Gæði → *izan*: *da*.'
+  explanation: Þetta er eiginleiki. Notaðu *da*, mynd af *izan*.
 - id: ex-ive-fb2
   type: fill-in-blank
-  prompt: Í dag er pabbi minn örvaður = Gaur nire aita urduri ___.
+  prompt: Pabbi minn er taugaspenntur í dag = Gaur nire aita urduri ___.
   answers:
   - dago
-  explanation: 'Tímalegt ástand *egon*: *dago*Og sjáðu hvernig eignaefnið missir `-a`.'
+  explanation: Þetta er tímabundið ástand. Notaðu *dago*, mynd af *egon*. Hér stendur *urduri* án greinisins `-a`.
 - id: ex-ive-fb3
   type: fill-in-blank
-  prompt: Við erum þreyttir = Nekatuta ___.
+  prompt: Við erum þreytt = Nekatuta ___.
   answers:
   - gaude
-  explanation: Formið *egon* fyrir "við" = * gaude *.
+  explanation: Mynd *egon* með „við“ er *gaude*.
 - id: ex-ive-fc
   type: flashcards
   cards:
@@ -90,44 +90,44 @@ exercises:
     es: Honum/henni líður vel (ástand)
 ---
 
-This is probably the trickiest distinction in A1 Basque. English uses one verb ("to be") where Basque uses two, and there are two important details: **(1) adjectives change their form**and**(2) some words are only used with one of the two verbs**.
+Á íslensku notum við „að vera“ bæði um eiginleika og ástand. Á basknesku þarf að velja á milli **izan** og **egon**. Þegar þú skiptir um sögn breytist oft mynd lýsingarorðsins. Sum orð koma eingöngu fyrir með annarri sögninni.
 
-## Reglan í einu línu
+## Reglan í einni línu
 
-| Þegar þú talar um... | Sögn | Viðfjöllunarsetning tekur `-a` |
+| Það sem þú lýsir | Sögn | Lýsingarorð með `-a` |
 |---|---|---|
-| **Hvað er einhver eins og alltaf**(gæði, lýsing) |**izan** | já (*alaia*, *altua*) |
-| **Hvernig einhver er núna**(standur, stund) |**egon** | nr. (*pozik*, *nekatuta*) |
+| **Almennur eiginleiki** | **izan** | Já (*alaia*, *altua*) |
+| **Ástand í augnablikinu** | **egon** | Nei (*pozik*, *nekatuta*) |
 
-## Tæplar
+## Samanburður á dæmum
 
-Sjáðu hvernig valið orð breytist eftir því hvort þú ert að tala um gæði eða ástandi:
+Berðu saman hvernig sögnin og lýsingin breytast eftir því hvort átt er við eiginleika eða ástand.
 
-| Gæði (izan) | Ríkis (egon) |
+| Eiginleiki (*izan*) | Ástand (*egon*) |
 |---|---|
-| *Alaia da.* Hún er glað, það er eðli hennar. | *Pozik dago. * (Hún er ánægð/þétt) |
-| *Urduria naiz.* Ég er örvænting. | *Urduri nago. * (Ég er hræddur í dag) |
-| *Lasaia da.* Hann er rólegur maður. | *Lasai dago. * (Hann er nú rólegur) |
-| *Ona da. * (Hann/hún er góður manneskja) | *Ondo dago. * (Hann/hún er í lagi) |
-| *Gaixoa da. * (Hann/honn er veikur) | *Gaixorik dago. * (Hann/honn er veikur) |
+| *Alaia da.* (Hún er glaðlynd.) | *Pozik dago.* (Hún er glöð núna.) |
+| *Urduria naiz.* (Ég er taugaveikluð að eðlisfari.) | *Urduri nago.* (Ég er taugaspennt núna.) |
+| *Lasaia da.* (Hann er rólyndur.) | *Lasai dago.* (Hann er rólegur í augnablikinu.) |
+| *Ona da.* (Viðkomandi er góð manneskja.) | *Ondo dago.* (Viðkomandi líður vel.) |
+| *Gaixoa da.* (Viðkomandi er heilsuveill.) | *Gaixorik dago.* (Viðkomandi er veikur núna.) |
 
-> Athugasemd: **alaia**og**pozik** þýða bæði "gleðilegur/gleðugur", en þau eru ekki skiptast. *Alaia* lýsir persónuleika; *pozik* lýsir tímabundnum stemningu.
+> **Alaia** lýsir glaðlyndi en **pozik** gleði í augnablikinu. Á íslensku nota báðar lýsingarnar sögnina „að vera“.
 
-## Ráð til að gera það rétt
+## Hvernig á að velja sögn
 
-1. **Er þetta að gerast í dag eða eru þau alltaf svona?** Ef það er fyrir ákveðinn stund *egon*Ef það er hvernig þeir eru *izan*.
-2. **Endar orðið í `-ik`, `-ta`eða er það orðorð (`ondo`, `gaizki`)?** Það fer næstum alltaf með *egon*.
-3. **Er ég að lýsa varanlegum líkamlegum eiginleika (stór, fitur, ungur)?** Það fer með *izan* + `-a`.
+1. **Er þetta líðan núna eða lýsir þetta skapgerð?** Notaðu *egon* um líðan og *izan* um skapgerð.
+2. **Endar orðið á `-ik` eða `-ta`, eða er það atviksorð eins og `ondo` eða `gaizki`?** Þá er *egon* venjulegt.
+3. **Ertu að lýsa útliti eða aldri?** Notaðu *izan* og lýsingarorð með `-a`.
 
-## Týpísk A1 mál
+## Algeng dæmi á A1-stigi
 
-- *Ni langilea naiz, baina gaur nekatuta nago.* Ég er dugleg vinnumaður en ég er þreyttur í dag.
-- *Egoitz oso jatorra da, baina haserre dago.* — Egoitz er mjög góður en hann er reiður.
-- *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta. * — Móðir Maialen er ung. Hún er hamingjusöm því að í dag er afmæli hennar.
+- *Ni langilea naiz, baina gaur nekatuta nago.* — Ég er dugleg að eðlisfari en þreytt í dag.
+- *Egoitz oso jatorra da, baina haserre dago.* — Egoitz er mjög vingjarnlegur en nú er hann reiður.
+- *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* — Móðir Maialen er ung. Hún er glöð því hún á afmæli í dag.
 
-## Spyrtu rétt
+## Tvær spurningar
 
-- **Nolakoa zara? ** → lýsa persónuleika / líkamsmynd (nota *izan*).
-- **Nola zaude? **eða**Zer moduz? ** → segi hvernig þú ert í dag (nota *egon*).
+- **Nolakoa zara?** — Lýstu útliti eða skapgerð með *izan*.
+- **Nola zaude?** eða **Zer moduz?** — Segðu hvernig þér líður með *egon*.
 
-> **Note:** In English, you would say "I am nervous" in both cases without changing the word. In Basque, the word itself changes (*urduria* vs *urduri*). It's tricky at first, but it becomes natural with daily practice. If you're unsure in a real conversation, a safe bet is to use *egon* with an invariable word: *haserre nago*, *triste nago*, *nekatuta nago* — they always work.
+> Á íslensku getur „ég er taugaóstyrk“ vísað til skapgerðar eða líðanar í augnablikinu. Á basknesku breytist orðið sjálft, *urduria* eða *urduri*. Æfðu þig í að lýsa líðan með *egon* og óbeygðu lýsingarorði eða lýsingarhætti, til dæmis *haserre nago*, *triste nago* og *nekatuta nago*.

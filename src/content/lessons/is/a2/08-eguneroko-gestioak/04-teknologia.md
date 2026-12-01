@@ -91,59 +91,59 @@ exercises:
     es: að deila
 ---
 
-Frá pappír til punkts: lexía á **Dagleg tækni**. Vocabulary you use a hundred times a day — now in Basque, which also boasts transparent and well-constructed words (*pasahitza* = @ item: inlistbox; *sakelakoa* = "eina fyrir vasann."
+Hér lærirðu orð um **tölvur, síma og netið**. Mörg þeirra eru gagnsæ: *pasahitza* er „lykilorð“ og *sakelakoa* er bókstaflega „það sem er í vasanum“.
 
-## Tækin
+## Tæki
 
 | Íslenska | Baskneska |
 |---|---|
-| Tölvan | *ordenagailua* |
+| Tölva | *ordenagailua* |
 | Fartölva | *eramangarria* |
-| Fjarsímanum. | *mugikorra / sakelakoa* |
-| Taflan | *tableta* |
-| Skjárinn | *pantaila* |
+| Farsími | *mugikorra / sakelakoa* |
+| Spjaldtölva | *tableta* |
+| Skjár | *pantaila* |
 | Lyklaborð | *teklatua* |
-| Músin | *sagua* ( já, dýrið!) |
-| heyrnartólin | *entzungailuak* |
+| Tölvumús | *sagua* (sama orð og um dýrið) |
+| Heyrnartól | *entzungailuak* |
 
-## Vefurinn og reikningarnir
+## Netið og notandareikningar
 
 | Íslenska | Baskneska |
 |---|---|
-| Netinu / netinu | *sarea / internet* |
-| Name | *wifia* |
-| Tölvupósturinn | *posta elektronikoa* |
-| Notandinn | *erabiltzailea* |
-| Lykilorðið | *pasahitza* |
-| Forritið | *aplikazioa* |
+| Netið / internetið | *sarea / internet* |
+| Þráðlaust net | *wifia* |
+| Tölvupóstur | *posta elektronikoa* |
+| Notandi | *erabiltzailea* |
+| Lykilorð | *pasahitza* |
+| Forrit / smáforrit | *aplikazioa* |
 | Vefsíða | *webgunea* |
 
-> ***Zein da wifiaren pasahitza**?* — Hvert er Wi-Fi lykilorðið?
+> ***Zein da wifiaren pasahitza**?* — Hvert er lykilorðið að þráðlausa netinu?
 >
-> ***Pasahitza ahaztu dut** eta orain berri bat sortu behar dut. Berriro.* — Ég gleymdi lykilorðið og þarf að búa til nýtt.
+> ***Pasahitza ahaztu dut** eta orain berri bat sortu behar dut. Berriro.* — Ég gleymdi lykilorðinu og þarf að búa til nýtt. Aftur.
 >
-> *Kontua sortzeko, **posta elektronikoa eta pasahitza** behar dituzu.* — Til að búa til aðgang þarftu tölvupóst og lykilorð.
+> *Kontua sortzeko, **posta elektronikoa eta pasahitza** behar dituzu.* — Þú þarft netfang og lykilorð til að stofna reikninginn.
 
-## Stafrænar sagnir
+## Sagnir sem nýtast í tölvum og símum
 
 | Íslenska | Baskneska |
 |---|---|
-| Að kveikja á / slökkva á | *piztu / itzali* |
-| Til að sækja | *deskargatu / jaitsi* |
-| Til að setja upp | *instalatu* |
-| Til að vista | *gorde* |
-| Til að eyða | *ezabatu* |
-| Til að senda / deila | *bidali / partekatu* |
-| Til að leita (á netinu) | *bilatu* |
-| Að vinna / starfa | *ibili / funtzionatu* |
+| Að kveikja / slökkva | *piztu / itzali* |
+| Að hlaða niður | *deskargatu / jaitsi* |
+| Að setja upp | *instalatu* |
+| Að vista | *gorde* |
+| Að eyða | *ezabatu* |
+| Að senda / deila | *bidali / partekatu* |
+| Að leita (á netinu) | *bilatu* |
+| Að virka | *ibili / funtzionatu* |
 
-> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — The computer is not working well; turn it off and on — the classic solution.
+> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — Tölvan virkar illa. Slökktu á henni og kveiktu aftur, gamla góða lausnin.
 >
-> *Argazkiak **gorde dituzu**? Ez **ezabatu** ezer!* — Ekki eyða neinu!
+> *Argazkiak **gorde dituzu**? Ez **ezabatu** ezer!* — Vistaðirðu myndirnar? Ekki eyða neinu!
 >
-> *Aplikazioa **deskargatu**, kontua **sortu** eta listo.* — Þú hlaðjar niður forritið, skapar reikninginn og þú ert búinn.
+> *Aplikazioa **deskargatu**, kontua **sortu** eta listo.* — Sæktu forritið, stofnaðu reikning og þá er þetta komið.
 
-## Samsíða: Fjölskyldustuðningur
+## Samtal um tölvuvandamál heima
 
 > *— Aizu, laguntza behar dut. Aplikazio hau **ez dabil**.*
 >
@@ -157,4 +157,4 @@ Frá pappír til punkts: lexía á **Dagleg tækni**. Vocabulary you use a hundr
 >
 > *— **Hurrengoan kobratu egingo dizut**.* 😄
 
-> **Nota:** stafræn baska er mjög lifandi: ókeypis hugbúnaður og baska Wikipedia eru öflugur, og allt síminn þinn getur verið stillt á basknesku (*Ezarpenak → Hizkuntza*). Setning er í raun frábær rannsóknareikningur: ókeypis daglegt innmersi.
+> **Menning:** Til er fjölbreyttur opinn hugbúnaður á basknesku og Wikipedia er líka til á málinu. Á mörgum símum geturðu stillt tungumálið á basknesku (*Ezarpenak → Hizkuntza*) og þannig æft þig í orðaforðanum á hverjum degi.

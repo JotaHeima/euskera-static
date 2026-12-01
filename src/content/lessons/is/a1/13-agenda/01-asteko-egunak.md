@@ -5,7 +5,7 @@ code: 01-asteko-egunak
 unit: 13-agenda
 level: a1
 order: 1
-title: Vikudagar og viðfangsefni
+title: Vikudagar og athafnir
 estimatedMinutes: 9
 covers:
 - days-of-week
@@ -13,38 +13,38 @@ covers:
 exercises:
 - id: ex-eg-mc1
   type: multiple-choice
-  prompt: '"Mánudagur" á baska er...'
+  prompt: Hvernig segirðu „mánudagur“ á basknesku?
   options:
   - astelehena
   - asteartea
   - asteazkena
   - igandea
   answer: 0
-  explanation: '*Astelehena* — fyrsta vikunnardagur (orðabirgðandi "fyrsti dagur vikunnar").'
+  explanation: '*Astelehena* merkir bókstaflega „fyrsti dagur vikunnar“.'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: Hvaða dag er "asteburua"?
+  prompt: Hvað merkir *asteburua*?
   options:
   - mánudagur
   - þriðjudagur
-  - helgi (Sátudag-sondag)
+  - helgi (laugardagur og sunnudagur)
   - miðvikudagur
   answer: 2
-  explanation: '*Asteburua* — helgi, bókstaflega "lok vikunnar".'
+  explanation: '*Asteburua* merkir „helgi“, bókstaflega „vikulok“.'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: '"Ég fer í líkamsræktarhús á mánudaginn" = ___ kiroldegira noa.'
+  prompt: „Ég fer í ræktina á mánudaginn“ = ___ kiroldegira noa.
   answers:
   - Astelehenean
   - astelehenean
-  explanation: '*-(e)an* á dögum = "á". *Astelehenean* — "á mánudaginn".'
+  explanation: 'Endingin *-(e)an* á heiti vikudags samsvarar „á“ í íslensku: *astelehenean* merkir „á mánudaginn“.'
 - id: ex-eg-fb2
   type: fill-in-blank
-  prompt: '"Í hvern mánudag" = ___'
+  prompt: „Alla mánudaga“ = ___
   answers:
   - astelehenero
   - Astelehenero
-  explanation: 'Eftirlið *-ero* þýðir "hver / hver": *astelehenero* = "hverja mánudag".'
+  explanation: 'Endingin *-ero* merkir „á hverjum“: *astelehenero* merkir „alla mánudaga“.'
 - id: ex-eg-fc
   type: flashcards
   cards:
@@ -91,27 +91,27 @@ exercises:
     es: sunnudagur
 ---
 
-Áður en við ræðum um áætlanir og dagskrá, skulum við fara yfir vikunnar og læra að tengja þær við daglegt starf.
+Áður en við ræðum um áform og dagskrá rifjum við upp vikudagana og tengjum þá við það sem við gerum dagsdaglega.
 
-## Sjö daga
+## Vikudagarnir sjö
 
-| Baskneska | Íslenska | Hringja |
+| Baskneska | Íslenska | Minnisregla |
 |---|---|---|
 | *astelehena* | mánudagur | aste + lehen = "fyrsti dagur vikunnar" |
-| *asteartea* | þriðjudagur | aste + arte = "miðviku" |
-| *asteazkena* | miðvikudagur | aste + azken = "síðasti dagur vinnuviku" (hist.) |
-| *osteguna* | fimmtudagur | egun = dag |
-| *ostirala* | föstudagur | deilir rótin *ortzi/osti - * (sky) með *osteguna* |
+| *asteartea* | þriðjudagur | aste + arte = „í miðri viku“ |
+| *asteazkena* | miðvikudagur | aste + azken = „síðasti dagur vinnuvikunnar“ (söguleg merking) |
+| *osteguna* | fimmtudagur | egun = dagur |
+| *ostirala* | föstudagur | sama rót og í *osteguna*, *ortzi/osti-* (himinn) |
 | *larunbata* | laugardagur | larun + bata |
 | *igandea* | sunnudagur | söguleg hátíð |
 
-> **Minningarþráð:** orðið **aste** (vikur) kemur fram í upphafi vinnudaga. *Astelehen-, astear-, asteazken - * telja nánast upphaf, miðju og lok vikunnar hátt.
+> **Minnisregla.** **Aste** merkir „vika“. Hugsaðu um *astelehen-*, *astear-* og *asteazken-* sem upphaf, miðju og lok vikunnar.
 
-## Sagt "mánudaginn" — eftirfylgjandi `-(e)an`
+## Að segja „á mánudaginn“ með `-(e)an`
 
-Til dagsetningar viðburðar er bætt `-(e)an` við daginn:
+Þegar þú segir á hvaða degi eitthvað gerist fær heiti vikudagsins endinguna *-(e)an*:
 
-| Dagurinn | "Á dag" |
+| Vikudagur | Á þeim degi |
 |---|---|
 | astelehena | astelehen**ean** |
 | asteartea | astearte**an** |
@@ -121,35 +121,35 @@ Til dagsetningar viðburðar er bætt `-(e)an` við daginn:
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
-- *Astelehenean lan egiten dut. * — Ég vinn á mánudaginn.
-- *Larunbatean afaltzera joango gara.* Á laugardaginum munum við fara út að borða.
+- *Astelehenean lan egiten dut.* — Ég vinn á mánudaginn.
+- *Larunbatean afaltzera joango gara.* — Við förum út að borða á laugardaginn.
 
-## Sagt "hver X" — eftirfylgjandi `-ero`
+## Að segja „á hverjum X“ með `-ero`
 
-Til reglulegra tíðni:
+Þegar eitthvað er endurtekið reglulega:
 
 - *astelehenero* — á hverjum mánudag
 - *larunbatero* — á hverjum laugardag
 - *egunero* — á hverjum degi
-- *astero* — á viku
+- *astero* — í hverri viku
 - *astebururo* — á hverri helgi
 
-## Dagur + starfsemi: dæmi
+## Dæmi um daga og athafnir
 
 | Baskneska | Íslenska |
 |---|---|
-| *Astelehenean kiroldegira noa.* | Á mánudaginn fer ég í líkamsræktarhús. |
-| *Asteartean euskara klasea dut.* | Á þriðjudaginn hef ég baskuskskóla. |
-| *Ostiralean parranda egiten dugu.* | Á föstudaginn gengum við út. |
-| *Larunbatean familiaren etxera joango naiz.* | Á laugardaginum ætla ég að fara heim til fjölskyldunnar. |
-| *Igandean lasai gelditzen naiz etxean.* | Á sunnudag er ég heima og slaka á. |
+| *Astelehenean kiroldegira noa.* | Á mánudaginn fer ég í ræktina. |
+| *Asteartean euskara klasea dut.* | Á þriðjudaginn fer ég í baskneskutíma. |
+| *Ostiralean parranda egiten dugu.* | Á föstudaginn förum við út að skemmta okkur. |
+| *Larunbatean familiaren etxera joango naiz.* | Á laugardaginn fer ég heim til fjölskyldunnar. |
+| *Igandean lasai gelditzen naiz etxean.* | Á sunnudaginn verð ég heima og slaka á. |
 
-## Asteburua — um helgina
+## *Asteburua* — helgin
 
 `Asteburua` (helgi) er mjög gagnlegt orð:
 
 - *Asteburuan zer egingo duzu?* — Hvað ætlarðu að gera um helgina?
-- *Asteburu honetan mendira joango naiz.* Ég ætla í fjöllin um helgina.
+- *Asteburu honetan mendira joango naiz.* — Ég ætla upp á fjall um helgina.
 - *Asteburu pasa egitea gustatzen zait.* — Mér finnst gaman að fara í helgarferðir.
 
-> **Menningarmerki:** ásamt *igandea* sjást oft *jaieguna* (frí): formúlan *igandeak eta jaiegunak* er venjuleg í rútuáætlunum, verslunarskránum og bæjarstjórnarboðum.
+> **Menning.** Þú sérð oft *jaieguna* („frídagur“) með *igandea* („sunnudagur“). Orðasambandið *igandeak eta jaiegunak* er algengt í strætóáætlunum, á opnunarskiltum og í tilkynningum sveitarfélaga.

@@ -19,31 +19,31 @@ exercises:
   - svart kaffi
   - koffínlaust kaffi
   answer: 2
-  explanation: '*hutsa* kemur frá * húðum * ("hlít", " hreint"): kaffi með ekkert í því, svartur kaffi.'
+  explanation: '*Hutsa* kemur af *huts* („tómt“, „hreint“). *Kafe hutsa* er kaffi án mjólkur, eða svart kaffi.'
 - id: ex-edj-mc2
   type: multiple-choice
-  prompt: Hvernig segir maður "vatn" á baska?
+  prompt: Hvernig segirðu „vatn“ á basknesku?
   options:
   - ardo
   - ura
   - esnea
   - garagardoa
   answer: 1
-  explanation: '*ura* (með greininni) eða * eða * ( án þess).'
+  explanation: '*Ura* er „vatn“ með greini og *ur* er sama orð án greinis.'
 - id: ex-edj-fb1
   type: fill-in-blank
-  prompt: Síður (eðlileg baska) = ___.
+  prompt: Eplasíder (hefðbundinn drykkur í Baskalandi) = ___.
   answers:
   - sagardoa
   - sagardo
-  explanation: '*sagardoa* kemur frá *sagar* ("apl") + *ardo* ("vínið"): eplavíni.'
+  explanation: '*Sagardoa* er sett saman úr *sagar* („epli“) og *ardo* („vín“). Orðið merkir því bókstaflega „eplavín“.'
 - id: ex-edj-fb2
   type: fill-in-blank
-  prompt: Bjór er ___.
+  prompt: Bjór = ___.
   answers:
   - garagardoa
   - garagardo
-  explanation: '*garagardoa* kemur frá *garagar* ("barley") + *ardo*: bókstaflega "barley wine".'
+  explanation: '*Garagardoa* er sett saman úr *garagar* („bygg“) og *ardo* („vín“). Orðið merkir því bókstaflega „byggvín“.'
 - id: ex-edj-fc
   type: flashcards
   cards:
@@ -106,45 +106,45 @@ exercises:
     es: te
 ---
 
-A good part of social life in Euskal Herria happens at the **taberna** (the bar). Knowing the basic drinks and foods in Basque will open doors for you right away: a group of friends, a visit to a new town, a *poteo*. Let's start with the vocabulary.
+Stór hluti af félagslífinu í Baskalandi fer fram á börum, eða **taberna**. Með því að kunna heiti algengra drykkja og rétta geturðu pantað þegar þú hittir vini, heimsækir nýjan bæ eða ferð á milli bara í *poteo*.
 
-## Kaffi og breytingar á því
+## Kaffidrykkir
 
-Kaffi er líklega það sem þú borgar oftast. Það kemur í nokkrum myndum:
+Kaffi er líklega það sem þú pantar oftast. Hér eru algengustu kaffidrykkirnir.
 
 | Baskneska | Íslenska |
 |---|---|
-| *kafea* | kaffi (algengt) |
-| *kafe hutsa* | Svart kaffi (alvöru: " hrein/létt kaffi") |
-| *kafesnea* | Kaffi með mjólk (á *kafe* + *esne*) |
-| *kafe ebakia* | cortado kaffi (*ebaki* = "skorið") |
+| *kafea* | kaffi (almennt heiti) |
+| *kafe hutsa* | svart kaffi (bókstaflega „hreint kaffi“) |
+| *kafesnea* | kaffi með mjólk (úr *kafe* og *esne*) |
+| *kafe ebakia* | espressó með örlítilli mjólk (*ebaki* = „skorið“) |
 | *kafe deskafeinatua* | koffínlaust kaffi |
 | *infusioa* | jurtate |
 | *tea* | te |
 
-> *Kafesne* þýðir bókstaflega "kaffi-mjólk". Baski myndar mörg samsett orð á þennan hátt, án styttar og með aðalorðinu í lok.
+> *Kafesne* merkir bókstaflega „kaffi og mjólk“. Mörg samsett orð í basknesku eru mynduð svona, án bandstriks og með aðalorðið aftast.
 
-## Önnur drykkjar
+## Aðrir drykkir
 
 | Baskneska | Íslenska |
 |---|---|
 | *ura* | vatn |
 | *zumoa* | safi |
 | *esnea* | mjólk |
-| *ardoa* | víni |
+| *ardoa* | vín |
 | *ardo gorria* | rauðvín |
 | *ardo zuria* | hvítvín |
 | *garagardoa* | bjór |
-| *zuritoa* | litla bjór (eðlilegt) |
+| *zuritoa* | lítið glas af kranabjór (algengt á baskneskum börum) |
 | *sagardoa* | eplasíder |
-| *txakolina* | txakoli (Basks hvítt vín) |
-| *patxarana* | Pacharán (sloe lykur) |
+| *txakolina* | txakoli (baskneskt hvítvín) |
+| *patxarana* | pacharán (líkjör úr slóberjum) |
 
-> Þrír furðulegir orð: **sagardo** (syður) = *sagar* (appel) + *ardo* (vínið); **garagardo** (bjór) = *garagar* (barley) + *ardo*; **txakolina** er ungur, léttur hvítt vín, einkenni Baska-landsins.
+> Heitið **sagardo** (eplasíder) er sett saman úr *sagar* (epli) og *ardo* (vín). **Garagardo** (bjór) kemur af *garagar* (bygg) og *ardo*. **Txakolina** er létt, ungt hvítvín sem er einkennandi fyrir Baskaland.
 
-## bar grunnfæð
+## Algengur barmatur
 
-Til að fara með drykkinn þinn:
+Þetta geturðu pantað með drykknum.
 
 | Baskneska | Íslenska |
 |---|---|
@@ -152,20 +152,20 @@ Til að fara með drykkinn þinn:
 | *gazta* | ostur |
 | *urdaiazpikoa* | skinka |
 | *tortilla* | kartöflueggjakaka |
-| *patata frijituak* | frítasprét |
-| *gozokia* | sætt (algengt) |
+| *patata frijituak* | franskar kartöflur |
+| *gozokia* | sælgæti |
 | *txokolatea* | súkkulaði |
 
-## `-a` greinin
+## Greinirinn `-a`
 
-Nærlega öll þessi orð hafa **`-a`** á endanum þegar þau koma í "neutral" formi í setningu: það er greinin "the".
+Flest orðin hér að ofan birtast með **`-a`** aftast. Þetta er greinir, svipaður íslenska greininum í „bjórinn“ og „vatnið“.
 
-- *Ardoa gustatzen zait.* Ég elska vín.
-- *Ura nahi dut. * — Ég vil vatn.
+- *Ardoa gustatzen zait.* — Mér finnst vín gott.
+- *Ura nahi dut.* — Mig langar í vatn.
 
-Þegar þú spyrst eftir "einn" hverfur `-a` og er notað **bat** ("ein/a/an"):
+Þegar þú pantar eitt stykki kemur **bat** („einn“, „ein“ eða „eitt“) í stað greinisins `-a`.
 
-- *Kafe **bat**, mesedez. * — Kaffi, endilega.
-- *Garagardo **bat**. * — Bjór.
+- *Kafe **bat**, mesedez.* — Einn kaffibolla, takk.
+- *Garagardo **bat**.* — Einn bjór.
 
-> Þú munt sjá þetta í smáatriðum í námskeið 3, en nú skaltu minnast eyðublöðanna með `-a` til að þekkja þau á matseðlinum bar.
+> Þú lærir meira um þetta í þriðju kennslustund. Lærðu fyrst myndirnar með `-a` svo þú þekkir orðin á matseðlinum.

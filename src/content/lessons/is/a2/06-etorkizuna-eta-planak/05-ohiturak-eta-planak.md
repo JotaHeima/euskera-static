@@ -100,56 +100,56 @@ exercises:
     es: 'NÚNA: ég er að fara'
 ---
 
-Last lesson of the unit — and the end of a huge cycle: with the future tense in the bag, **þú nærð tökum á spennunum þremur**. Þessi lexía bætir lokakvörninni (*ohi*, Basknesk jafngildir "að gera venjulega") og lætur þig flytja sömu hugmynd í gegnum fortíð, núverandi byggða og framtíð.
+Hér lærirðu að nota *ohi* til að lýsa venjum. Í lokin æfirðu þig í að tala um það sem þú varst vön eða vanur að gera, það sem þú gerir núna og það sem þú ætlar að gera.
 
-## "Ohi" — Baskneska til að gera venjulega
+## Venjur með *ohi*
 
-> **samdráttur + ohi + aðgreinir**
+> **lýsingarháttur þátíðar + ohi + hjálparsögn**
 
 | Íslenska | Baskneska |
 |---|---|
-| Ég fer yfirleitt í vinnuna á hjóli. | *Lanera bizikletaz joan **ohi** naiz* |
-| Við borðum oftast hjá ömmu. | *Amonaren etxean bazkaldu **ohi** dugu* |
-| Hann kemur oftast seint. | *Berandu etorri **ohi** da* |
-| Ég reykti (ekki lengur) | *Erre **ohi** nuen* |
+| Ég hjóla venjulega í vinnuna | *Lanera bizikletaz joan **ohi** naiz* |
+| Við borðum venjulega hádegismat heima hjá ömmu | *Amonaren etxean bazkaldu **ohi** dugu* |
+| Hann/hún kemur venjulega seint | *Berandu etorri **ohi** da* |
+| Ég reykti áður | *Erre **ohi** nuen* |
 
-Tvær nótur:
+Taktu eftir tvennu:
 
-1. **Stöð er fast **: milli hlutdeildar og aðstoðarfjarðara . *Joan ohi naiz* ✓ — aldrei *ohi joan naiz*.
-2. Með **aðstoðarverkefni í liðna spennu**Maður verður vanur": *joan ohi nintzen* (Ég var einu sinni að fara. Þetta er náskyldur frændi þeirra ófullkomnu sem þú þekkir nú þegar. (*joaten nintzen*) — *ohi* Leggðu áherslu á þennan ávana.
+1. **Staðsetning *ohi* er föst.** Það kemur á milli lýsingarháttar þátíðar og hjálparsagnar. Rétt mynd er *Joan ohi naiz*, ekki *ohi joan naiz*.
+2. **Hjálparsögn í þátíð** lýsir fyrri venju. *Joan ohi nintzen* merkir „ég fór venjulega“, líkt og *joaten nintzen*, en *ohi* leggur áherslu á venjuna.
 
-> **Og án "ohi"?** Venjubundin gjöf (*joaten naiz*) þegar tjáir ávanann. *Ohi* er fágaður stuðningur, algengt í skriflegum textum og prófum. Notaðu hann þegar þú vilt hljóma fædduð: *Igandeetan hondartzara joan ohi gara.*
+> *Joaten naiz* getur eitt og sér lýst venju í nútíð. *Ohi* undirstrikar venjuna og er algengt í rituðu máli og á prófum: *Igandeetan hondartzara joan ohi gara.*
 
-## Atvik sem fylgja venjum
+## Atviksorð sem lýsa tíðni
 
 | Íslenska | Baskneska |
 |---|---|
 | Venjulega | *normalean* |
-| Flest af tímanum | *gehienetan* |
+| Oftast | *gehienetan* |
 | Næstum alltaf | *ia beti* |
 | Stundum | *batzuetan* |
 | Næstum aldrei | *ia inoiz ez* |
-| Hver morgun / hvert ár | *goizero / urtero* |
+| Á hverjum morgni / á hverju ári | *goizero / urtero* |
 | Á sunnudögum | *igandeetan* |
 
-## Heildarvörpun af spennum (helst svindlblað þitt)
+## Yfirlit yfir tíðir og horf
 
-| Idea | Baskneska | TirseName |
+| Merking | Baskneska | Tíð eða horf |
 |---|---|---|
-| Ég fer (Babyt) | *joaten naiz* / *joan ohi naiz* | venjulega til staðar |
-| Ég fer. | *joaten ari naiz* | núverandi samfelldu |
-| Ég er farin (í dag) | *joan naiz* | nýleg |
-| Ég fór (einn daginn) | *joan nintzen* | einföld fortíð |
-| Ég fór alltaf | *joaten nintzen* / *joan ohi nintzen* | vaninn fyrr |
-| ég mun fara | ***joango naiz*** | **Framtíðar** |
+| Ég fer venjulega | *joaten naiz* / *joan ohi naiz* | venja í nútíð |
+| Ég er að fara | *joaten ari naiz* | athöfn í gangi í nútíð |
+| Ég hef farið (í dag) | *joan naiz* | nýliðin tíð |
+| Ég fór (einhvern tiltekinn dag) | *joan nintzen* | lokið horf í þátíð |
+| Ég fór venjulega | *joaten nintzen* / *joan ohi nintzen* | venja í þátíð |
+| Ég mun fara | ***joango naiz*** | **framtíð** |
 
-Sex kassar, ein sagnorð. **Gjörðu svo vel.**
+Þú getur æft allar sex myndirnar með sömu sögninni, *joan*.
 
-## Mini-texti: áður, nú og á morgun
+## Stuttur texti um það sem gerðist áður, gerist nú og mun gerast á morgun
 
 > *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean etxetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
-## Upprifjunarsamræður (þrjú spennur í verki)
+## Samtal sem notar allar þrjár tíðirnar
 
 > *— Zer egin **ohi duzu** igandeetan?*
 >

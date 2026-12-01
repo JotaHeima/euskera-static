@@ -87,82 +87,82 @@ exercises:
     es: Endurtaktu, vinsamlegast
 ---
 
-The **Mikilvægt** (*agintera*) er notað til að gefa leiðbeiningar, leggja fram beiðnir og gefa ráð. **miklu einfaldara en virðist**: Algengasta formið er nær alltaf samsvarað sögninni **samdráttur**.
+**Boðháttur** (*agintera*) er notaður til að gefa fyrirmæli, biðja um eitthvað og gefa ráð. Algengasta formið í basknesku er yfirleitt **lýsingarháttur þátíðar**.
 
-## Grunnreglan: notaðu samfelluna
+## Boðháttur með lýsingarhætti þátíðar
 
-Fyrir margar daglegar skipanir kemur verkið í þáttform án aðstoðar:
+Í daglegum fyrirmælum stendur lýsingarháttur þátíðar oft einn og sér, án hjálparsagnar.
 
 | Íslenska | Baskneska |
 |---|---|
-| Taka | *Hartu* |
+| Taktu | *Hartu* |
 | Sestu niður. | *Eseri* |
 | Stattu upp. | *Jaiki* |
-| Skrifa | *Idatzi* |
-| Lesa | *Irakurri* |
-| Hlusta | *Entzun* |
-| Forsýn: | *Errepikatu* |
+| Skrifaðu | *Idatzi* |
+| Lestu | *Irakurri* |
+| Hlustaðu | *Entzun* |
+| Endurtaktu | *Errepikatu* |
 | Bíddu. | *Itxoin* |
 | Lokaðu dyrunum. | *Itxi atea* |
-| Opna glugga | *Ireki leihoa* |
+| Opnaðu gluggann | *Ireki leihoa* |
 
-> Þetta er ** algengasta eyðublað ** sem notað er í bekknum, á götunni og í skriflegum leiðbeiningum. Það virkar bæði fyrir *zu* og *zuek*.
+> Þetta er algengasta formið í skólastofunni, í daglegu tali og í skriflegum fyrirmælum. Það er eins fyrir *zu* og *zuek*.
 
-## Tæknir (trinkoak): *zatoz*, *zoaz*
+## Ósamsettar sagnmyndir (*trinkoak*) — *zatoz*, *zoaz*
 
-Sumir algengir gerðir hafa sérstakar samsetningarform fyrir forvaldið.
+Sumar algengar sagnir hafa sérstakar ósamsettar boðháttarmyndir. Gott er að leggja eftirfarandi á minnið:
 
-| Verb | Þú (zu, einangur) | Þú (zuek, fleiri) |
+| Sögn | Þú (*zu*) | Þið (*zuek*) |
 |---|---|---|
-| *etorri* (koma | **Zatoz** | **Zatozte** |
-| *joan* (til að fara) | **Zoaz** | **Zoazte** |
-| *ekarri* (til að koma með) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
-| *eraman* ( að taka/færa) | **Eraman** / **Eramazu** | **Eramazue** |
-| *egon* (til að vera) | **Egon** / **Lasai** (, taktu þig rólega! | **Egon** |
+| *etorri* (að koma) | **Zatoz** | **Zatozte** |
+| *joan* (að fara) | **Zoaz** | **Zoazte** |
+| *ekarri* (að koma með) | **Ekarri** / **Ekar ezazu** | **Ekar ezazue** |
+| *eraman* (að taka með / færa) | **Eraman** / **Eramazu** | **Eramazue** |
+| *egon* (að vera / dvelja) | **Egon** / **Lasai** (slakaðu á!) | **Egon** |
 
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
 
-## NOR-NORI-NORK álagandi: *emadazu*, *esadazu*
+## Boðháttur NOR-NORI-NORK — *emadazu*, *esadazu*
 
-Þegar þú gefur boð með tvíeigandi hlut ("gefðu mér þetta", "segið honum það"), hefur baskíska mjög gagnlegar þéttformar:
+Í fyrirmælum með beinu og óbeinu andlagi, eins og „gefðu mér þetta“ eða „segðu henni það“, eru nokkrar stuttar sagnmyndir algengar.
 
 | Íslenska | Baskneska |
 |---|---|
-| Láttu mig fá þetta. | *Emadazu* / *Eman iezadazu* |
+| Gefðu mér | *Emadazu* / *Eman iezadazu* |
 | Segðu mér | *Esadazu* / *Esan iezadazu* |
-| Gefa honum/hún | *Emaiozu* / *Eman iezaiozu* |
-| Segðu honum/hen | *Esaiozu* / *Esan iezaiozu* |
-| Gef oss! | *Emaguzu* |
-| Gefðu mér (með fleiri þig) | *Emadazue* |
+| Gefðu honum eða henni | *Emaiozu* / *Eman iezaiozu* |
+| Segðu honum eða henni | *Esaiozu* / *Esan iezaiozu* |
+| Gefðu okkur | *Emaguzu* |
+| Gefið mér | *Emadazue* |
 
-Þessar eyðublöð eru langar að læra; á A2 stigi er nóg að þekkja **emadazu / esadazu / emaiozu / esaiozu** og skilja að þær koma frá verkunum *eman* / *esan*.
+Á A2-stigi er nóg að læra **emadazu / esadazu / emaiozu / esaiozu** og tengja þær við sagnirnar *eman* og *esan*.
 
-## "Vinsamlegast" og mýkingar
+## Kurteisi í boðhætti
 
-Álaginu á basknesku ** hljómar ekki harðlega ** ef þú leggur við venjulegt orð:
+Kurteisisorð mýkja tóninn í boðhætti á basknesku.
 
-- *Mesedez* — Gerðu það.
+- *Mesedez* — vinsamlegast
 - *Ahal baduzu* — ef þú getur
-- *Faborez* ( samræmisbreyting)
+- *Faborez* (afbrigði í daglegu tali)
 - *Eskerrik asko aldez aurretik* — takk fyrirfram
 
 > *Emadazu ogia, **mesedez**.*
 > *Itxoin pixka bat, **ahal baduzu**.*
 
-## Leiðbeiningar (tákn, merki, kennslustofa)
+## Boðháttur í leiðbeiningum
 
-Það skiptir miklu máli að vera venjulegur.
+Boðháttur er algengur á eftirfarandi stöðum:
 
-- **europe. kgm:** *Moztu tipula. Bota olioa zartaginera. Frijitu bost minutuz.*
-- **Einkenni:** *Itxi atea. Ez ukitu. Erabili maskara.*
-- **Klukka:** *Ireki liburua. Idatzi koadernoan. Errepikatu nirekin.*
-- **Læknisstofa:** *Hartu pilula bat. Edan ur asko. Hartu atseden.*
+- **Í uppskriftum** — *Moztu tipula. Bota olioa zartaginera. Frijitu bost minutuz.*
+- **Á skiltum** — *Itxi atea. Ez ukitu. Erabili maskara.*
+- **Í skólastofunni** — *Ireki liburua. Idatzi koadernoan. Errepikatu nirekin.*
+- **Hjá lækni** — *Hartu pilula bat. Edan ur asko. Hartu atseden.*
 
-## Mini-texti
+## Stuttur texti
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Kultúrleg viðmerking:** á baska, **bossy** tónur á forráðinu er mjúkt með innbrögð og samhengi, ekki svo oft með frásögn ("gættu.."). Að fylgja skipuninni með *mesedez* eða bros er yfirleitt nóg. Ef þú vilt eitthvað venjulegra, segi *eman ahal didazu...?* ( geturðu gefið mér..?).
+> **Menning:** Í basknesku ráða tónfall og samhengi miklu um hversu ákveðið fyrirmæli hljóma. Oft nægir að bæta við *mesedez* eða brosa. Ef þú vilt orða beiðnina kurteislega geturðu sagt *eman ahal didazu...?* („geturðu gefið mér …?“).

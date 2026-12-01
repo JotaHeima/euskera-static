@@ -5,7 +5,7 @@ code: 04-bidaia-prestatzen
 unit: 07-bidaiak-eta-garraioa
 level: a2
 order: 4
-title: Bidaia prestatzen — ferðaundirbúningur í framtíð
+title: Bidaia prestatzen — að undirbúa ferð
 estimatedMinutes: 13
 covers:
 - a2-travel-planning
@@ -74,7 +74,7 @@ exercises:
   - eu: prestatu
     es: að undirbúa
   - eu: sartu
-    es: að pakka
+    es: að setja í
   - eu: ahaztu
     es: að gleyma
   - eu: bidaia-plana
@@ -100,48 +100,48 @@ exercises:
     es: Að gera fjárhagsáætlun
 ---
 
-Ferð er ánægjuleg tvisvar: þegar þú lifir það og **þegar þú skipuleggur það**. This lesson is pure applied future tense: the plan, the list, and the suitcase — with everything you learned in unit 06 Virkilega í vinnunni.
+Ferðin byrjar með **undirbúningnum**. Hér notarðu framtíð úr 6. kafla til að skipuleggja ferð, skrifa lista og pakka niður.
 
-## Ákvörðun áætlunarinnar
+## Að taka ákvarðanir um ferðina
 
-> ***Nora joango gara**?* — Hvert ætlum við að fara?
+> ***Nora joango gara**?* — Hvert förum við?
 >
-> ***Noiz aterako gara** eta **noiz itzuliko gara**?* — Hvenær förum við og hvenær komum við aftur?
+> ***Noiz aterako gara** eta **noiz itzuliko gara**?* — Hvenær leggjum við af stað og hvenær komum við aftur?
 >
-> ***Non lo egingo dugu**?* — Hvar munum við sofa?
+> ***Non lo egingo dugu**?* — Hvar gistum við?
 >
-> ***Zenbat gastatuko dugu**? Aurrekontua!* — Kostnaðurinn!
+> ***Zenbat gastatuko dugu**? Aurrekontua!* — Hvað eyðum við miklu? Við þurfum að gera fjárhagsáætlun!
 
-## Röð áætlunarinnar (tengingar og framtíðarstreita)
+## Röð áætlana með tengiorðum og framtíð
 
 > ***Lehenengo** helmuga aukeratuko dugu, **gero** txartelak erosiko ditugu, **ondoren** hotela erreserbatuko dugu eta **azkenik** maleta prestatuko dut… bidaia bezperan, beti bezala.* 😄
 
-## Ferðataskan
+## Hvað fer í töskuna?
 
 | Íslenska | Baskneska |
 |---|---|
-| Kúlvanin / baksäkkin | *maleta / motxila* |
-| _Skjöl | *agiriak* |
-| Fragreiðsla / kennitölu | *pasaportea / NANa* |
-| Sundfötin | *bainujantzia* |
-| Sóttvarnavörnin | *eguzkitako krema* |
-| Hleðslutækið | *kargagailua* |
-| (Fragreiðsla) trygging | *(bidaia-)asegurua* |
-| Regnhlífin | *aterkia* |
+| Ferðataska / bakpoki | *maleta / motxila* |
+| Skilríki og önnur skjöl | *agiriak* |
+| Vegabréf / persónuskilríki | *pasaportea / NANa* |
+| Sundföt | *bainujantzia* |
+| Sólarvörn | *eguzkitako krema* |
+| Hleðslutæki | *kargagailua* |
+| Ferðatrygging | *(bidaia-)asegurua* |
+| Regnhlíf | *aterkia* |
 
-> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — Ég pakka sundfötunum, sólarvörninni og regnhlífinni líka. Euskal Herria: **bara til öryggis**.
+> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — Ég set sundfötin og sólarvörnina í töskuna … og regnhlífina líka. Ég er frá Baskalandi og tek hana **til öryggis**.
 
-*Badaezpada* = Til vonar og vara.
+*Badaezpada* merkir „til öryggis“ eða „svona ef ske kynni“.
 
-## Vörpur til að undirbúa
+## Sagnir sem tengjast undirbúningi
 
-> *Dena **prestatuko dut** asteazkenean.* — Ég útbũ allt á miðvikudaginn.
+> *Dena **prestatuko dut** asteazkenean.* — Ég undirbý allt á miðvikudaginn.
 >
-> *Ez dut ezer **ahaztuko**… espero!* — Ég vona að ég gleymi engu.
+> *Ez dut ezer **ahaztuko**… espero!* — Ég gleymi engu … vona ég!
 >
-> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Viltu taka hlaðjara? Þú gleymdi það í fyrra. (Bam: fortíð + framtíð í sama setningu, A2 stigur opna.)
+> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Tekurðu hleðslutækið með? Þú gleymdir því í fyrra. Hér notarðu framtíð og þátíð í sömu samræðu.
 
-## Samsíða: hin langa helgiáætlun
+## Samtal um ferð um langa helgi
 
 > *— Aizu, zubian lau egun izango ditugu. **Zer egingo dugu**?*
 >

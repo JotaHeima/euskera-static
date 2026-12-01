@@ -21,29 +21,29 @@ exercises:
   - Hvað ætlarðu að gera á morgun?
   - Hvað er klukkan?
   answer: 1
-  explanation: '"Egin" er þáttinn af "að gera"; "duzu" er ukan form fyrir "þú". Saman = "Þú hefur gert".'
+  explanation: „Egin“ er grunnmynd sagnarinnar „að gera“. „Duzu“ er mynd af *ukan* með „þú“. Saman merkja þau „þú hefur gert“.
 - id: ex-01-zedi-mc2
   type: multiple-choice
-  prompt: 'Samanberðu: "egunero gosaltzen dut" vs "gaur gosaldu dut". Hver er munurinn?'
+  prompt: Hver er munurinn á „egunero gosaltzen dut“ og „gaur gosaldu dut“?
   options:
-  - Fyrsta er nútíð, önnur er framtíð.
-  - Fyrsta er venjulegt (ég borða morgunmat á hverjum degi), önnur er nýlega liðinn (ég hef borðað morgunmat í dag)
-  - Þjóð er ekki rétt
-  - Þeir þau þurfa bæði sama
+  - Fyrri setningin er í nútíð og sú síðari í framtíð
+  - Fyrri setningin lýsir venju (ég borða morgunmat á hverjum degi) og sú síðari lýsir því sem gerðist í dag (ég hef borðað morgunmat í dag)
+  - Síðari setningin er röng
+  - Setningarnar merkja það sama
   answer: 1
-  explanation: 'Þetta er lykillinn: þátturinn + aðstoðarleikur án -tzen er nýleg fortíð. -tzen Það er venjulegt.'
+  explanation: Nýliðin tíð notar grunnmyndina með hjálparsögn. Myndin með „-tzen“ lýsir venju.
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: Ég hef borðað = jan ___ (hjálpar fyrir "I + hlut").
+  prompt: Ég hef borðað = jan ___ (hjálparsögn með „ég“ og andlagi).
   answers:
   - dut
-  explanation: '" Jan " (að borða) er umflutningur: það tekur ukan. " I " → *dut*. Niðurstaða: *jan dut* (ég hef borðað).'
+  explanation: '*Jan* („að borða“) er áhrifssögn sem tekur *ukan*. Með „ég“ er hjálparsögnin *dut*, eins og í *jan dut* (ég hef borðað).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: Ég er farin = joan ___ (hjálpar fyrir "I" án hlut).
+  prompt: Ég hef farið = joan ___ (hjálparsögn með „ég“ án andlags).
   answers:
   - naiz
-  explanation: '" Joan " (að fara) er óþreifanlegt: það tekur izan. " I " → *naiz*. Niðurstaða: *joan naiz* (ég er farin).'
+  explanation: '*Joan* („að fara“) er áhrifslaus sögn sem tekur *izan*. Með „ég“ er hjálparsögnin *naiz*, eins og í *joan naiz* (ég hef farið).'
 - id: ex-01-zedi-fc
   type: flashcards
   cards:
@@ -75,60 +75,60 @@ exercises:
     es: Ég er vöknuð/vaknaður
 ---
 
-In Basque, to talk about what you've done recently — especially today — the **orainaldi burutua** (literally "perfect present") is used, which is equivalent to *I have eaten / I have gone*. This is what's known as the **recent past**.
+Til að segja frá því sem þú hefur gert nýlega, einkum í dag, notarðu **orainaldi burutua**. Það er nýliðin tíð og samsvarar oft íslenskum setningum á borð við „ég hef borðað“ og „ég hef farið“.
 
-## Formúlan er mjög einföld
+## Setningamynstrið
 
-> **Partizipioa + aðstoðarþjónusta (izan eða ukan ) **
+> **Partizipioa (grunnmynd) + hjálparsögn (*izan* eða *ukan*)**
 
-Í samanburði við venjulega þátt sem þú sáð í fyrri einingu, það eina sem breytist er að verkið er notað ** án -tzen / -ten**:
+Í nýliðinni tíð stendur aðalsögnin í grunnmynd án endinganna **-tzen** og **-ten** sem þú notaðir um venjur í síðasta kafla.
 
-| Vanleg | Nýleg fortíð | Íslenska |
+| Venja | Nýliðin tíð | Íslenska |
 |---|---|---|
-| *gosaltzen dut* | **gosaldu dut** | Ég er með morgunmat → Ég hef borðað morgunmat |
+| *gosaltzen dut* | **gosaldu dut** | Ég borða morgunmat → Ég hef borðað morgunmat |
 | *jaten dut* | **jan dut** | Ég borða → Ég hef borðað |
-| *joaten naiz* | **joan naiz** | Ég fer → Ég er farin |
-| *etortzen naiz* | **etorri naiz** | Ég er kominn |
+| *joaten naiz* | **joan naiz** | Ég fer → Ég hef farið |
+| *etortzen naiz* | **etorri naiz** | Ég kem → Ég er komin eða kominn |
 | *ikusten dut* | **ikusi dut** | Ég sé → ég hef séð |
 
-> **Það er sama muninn sem íslensku** milli einfaldrar nútímans og fullkomnar nútímans:
+> Á íslensku sést munurinn til dæmis á „ég fer“ og „ég hef farið“ eða „ég fór“.
 >
-> - *Egunero euskaltegira **joaten naiz**.* — Ég fer á hverjum degi í euskaltegi.
-> - *Gaur goizean euskaltegira **joan naiz**.* Í morgun fór ég í euskaltegi.
+> - *Egunero euskaltegira **joaten naiz**.* — Ég fer á hverjum degi í baskneskuskólann.
+> - *Gaur goizean euskaltegira **joan naiz**.* — Í morgun fór ég í baskneskuskólann.
 
-## Það er eðlilegasta spurningin
+## Algengasta spurningin
 
 > *— **Zer egin duzu gaur?*** — Hvað hefurðu gert í dag?
 >
-> * — Lan egin dut, eta gero zinera joan naiz. * — Ég hef unnið og síðan farið í bíó.
+> *— Lan egin dut, eta gero zinera joan naiz.* — Ég vann og fór svo í bíó.
 
-Athugið tvö eyðublöð: **lan egin dut** (með *dut* vegna þess að "að vinna" tekur hlut í baskneska) og **joan naiz** (með *naiz* vegna þess að "að fara" tekur ekki hlut).
+Í **lan egin dut** er *lan* andlag sem merkir „vinna“, svo hjálparsögnin er *dut*. Sögnin **joan naiz** tekur *naiz* því *joan* hefur ekkert andlag.
 
-## Tveir aðstoðarstofnanir — fljótur yfirlit
+## Yfirlit yfir hjálparsagnirnar tvær
 
 ### Með izan (NOR) — naiz / zara / da / gara / zarete / dira
 
-| Símæli | Hjálparsögn | Dæmi |
+| Fornafn | Hjálparsögn | Dæmi |
 |---|---|---|
-| ni (I) | naiz | *joan **naiz*** (Ég er farin) |
-| zu (þú) | zara | *etorri **zara*** (þú ert kominn) |
-| hura (þessi) | da | *esnatu **da*** (he/she hefur vaknað) |
-| gu (við) | gara | *joan **gara*** (við erum farnir) |
-| zuek (þér, pl.) | zarete | *etorri **zarete*** (þér eruð komnir, pl.) |
-| haiek (þeir) | dira | *joan **dira*** (þeir hafa farið) |
+| ni (ég) | naiz | *joan **naiz*** (ég hef farið) |
+| zu (þú) | zara | *etorri **zara*** (þú ert komin eða kominn) |
+| hura (hann eða hún) | da | *esnatu **da*** (hann eða hún hefur vaknað) |
+| gu (við) | gara | *joan **gara*** (við höfum farið) |
+| zuek (þið) | zarete | *etorri **zarete*** (þið eruð komin) |
+| haiek (þau) | dira | *joan **dira*** (þau hafa farið) |
 
 ### Með ukan (NOR-NORK) — dut / duzu / du / dugu / duzue / dute
 
-| Símæli | Hjálparsögn | Dæmi |
+| Fornafn | Hjálparsögn | Dæmi |
 |---|---|---|
-| nik (I) | dut | *jan **dut*** (Ég hef borðað) |
+| nik (ég) | dut | *jan **dut*** (ég hef borðað) |
 | zuk (þú) | duzu | *ikusi **duzu*** (þú hefur séð) |
-| hark (þessi) | du | *erosi **du*** (þessi hefur keypt) |
+| hark (hann eða hún) | du | *erosi **du*** (hann eða hún hefur keypt) |
 | guk (við) | dugu | *egin **dugu*** (við höfum gert það) |
-| zuek (þér, pl.) | duzue | *jan **duzue*** (þér hafið borðað, pl.) |
-| haiek (þeir) | dute | *ikusi **dute*** (þeir hafa séð) |
+| zuek (þið) | duzue | *jan **duzue*** (þið hafið borðað) |
+| haiek (þau) | dute | *ikusi **dute*** (þau hafa séð) |
 
-## Minniskonversjón
+## Stutt samtal
 
 > *— Kaixo Maialen! Zer moduz?*
 >
@@ -138,4 +138,4 @@ Athugið tvö eyðublöð: **lan egin dut** (með *dut* vegna þess að "að vin
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **Lykilinn:** allt er að vita hvaða aðstoðarorð hvert gengi notar (það sjáum við í næstu tveimur kennslum) og halda þáttinum án venjulegs merkenda *-tzen/-ten*.
+> Í næstu tveimur kennslustundum lærirðu hvaða hjálparsögn fylgir hverri aðalsögn. Í nýliðinni tíð stendur aðalsögnin án venjuendinganna *-tzen* og *-ten*.

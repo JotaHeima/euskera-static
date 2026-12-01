@@ -14,29 +14,29 @@ covers:
 exercises:
 - id: ex-nd-mc1
   type: multiple-choice
-  prompt: Hvernig segirðu "bar er á götunni"?
+  prompt: Hvernig segirðu „Barinn er við götuna“?
   options:
   - Taberna kalea dago
   - Taberna kalean dago
   - Taberna kaleko dago
   - Taberna kalera dago
   answer: 1
-  explanation: 'Fyrir "á + stað" bætum við -an við orð: kale + an = kalean ("í götu").'
+  explanation: Til að lýsa staðsetningu bætist „-an“ við orðið. „Kale“ + „an“ verður „kalean“, sem merkir „við götuna“.
 - id: ex-nd-fb1
   type: fill-in-blank
-  prompt: Donostia + staðsetning (í Donostia) = Donostia___.
+  prompt: Donostia með staðarendingu (í Donostia) = Donostia___.
   answers:
   - n
-  explanation: 'Orðin sem enda á lífrænni -a bæta aðeins við -n: Donostian.'
+  explanation: Þegar loka-a tilheyrir orðinu bætist aðeins „-n“ við. Þannig verður „Donostia“ að „Donostian“.
 - id: ex-nd-fb2
   type: fill-in-blank
-  prompt: Madril (Madrid ) + staðsetning = Madril ___.
+  prompt: Madril (Madríd) með staðarendingu = Madril___.
   answers:
   - en
-  explanation: 'Eftir lokafjarna er -e-: Madril → Madrilen sett inn.'
+  explanation: Á eftir samhljóði kemur „-e-“ á undan staðarendingunni, eins og í „Madril“ → „Madrilen“.
 - id: ex-nd-fb3
   type: fill-in-blank
-  prompt: 'Spurning: "Hvar er apóteka?" = ___ dago botika?'
+  prompt: Hvar er apótekið? = ___ dago botika?
   answers:
   - Non
   - non
@@ -49,7 +49,7 @@ exercises:
   - Ég er í bankanum
   - Ég er að koma úr bankanum.
   answer: 2
-  explanation: '"-an" vísar staðsetningu; "nago" er "ég er" (frá egon).'
+  explanation: „-an“ segir til um staðsetningu og „nago“ merkir „ég er“. Það er mynd af *egon*.
 - id: ex-nd-fc
   type: flashcards
   cards:
@@ -87,18 +87,18 @@ exercises:
     es: þeir/þær/þau eru
 ---
 
-Þú þekkir nú þegar eftirfylgni **`-(e)an`** í kennslunni "Hver þú býrð" (*Bilbon bizi naiz*). Hér munum við beita henni til hverfisins: þar sem allt er.
+Þú hefur séð staðarendinguna **`-(e)an`** í kennslustundinni um búsetu, til dæmis í *Bilbon bizi naiz*. Hér notarðu hana til að segja hvar staðir og hlutir eru í hverfinu.
 
-## Spurningin: Non dago...?
+## Spurt með Non dago...?
 
-Til að spyrja **hvar er...?** notum við:
+Spurningin breytist eftir því um hvern eða hvað er spurt.
 
-- **Non dago...? ** — Hvar er + (einföld fyrirvara)?
-- **Non daude...? ** — Hvar eru + (fjöldihlutfall)?
-- **Non zaude?** Hvar ertu?
-- **Non nago?** Hvar er ég?
+- **Non dago …?** — Hvar er …? (frumlag í eintölu)
+- **Non daude …?** — Hvar eru …? (frumlag í fleirtölu)
+- **Non zaude?** — Hvar ertu?
+- **Non nago?** — Hvar er ég?
 
-Verkið er **egon** ("að vera"), sem þú hefur séð í heilsanum:
+Hér er sögnin **egon** („að vera“), sem þú hefur séð í kveðjum.
 
 | Persóna | Formið |
 |---|---|
@@ -109,33 +109,33 @@ Verkið er **egon** ("að vera"), sem þú hefur séð í heilsanum:
 | zuek | **zaudete** |
 | haiek | **daude** |
 
-## Svarið: staðinn + `-(e)an` + dago
+## Staður + `-(e)an` + dago
 
-Til að segja **þar sem** eitthvað **er**, bæta við fylgjunni **`-(e)an`** í staðinn:
+Bættu endingunni **`-(e)an`** við staðarheitið til að segja **hvar** eitthvað **er**.
 
-| Endur staðsins | Mýstur | Dæmi |
+| Síðasta hljóð orðsins | Ending | Dæmi |
 |---|---|---|
-| -a (e.t.d. lífrænt, *Donostia*) | + n | Donostia → **Donostian** |
-| Vokal án endanlegrar -a (*mendi*, *kale - * ) | + á | mendi → **mendian** |
-| Samhljómsorð (*Madril*, *lur*) | + en (eign nafnorð) / + ean (algengin nafnorð) | Madril → **Madrilen**; lur → **lurrean** |
+| -a sem tilheyrir orðinu (*Donostia*) | + n | Donostia → **Donostian** |
+| Annað sérhljóð (*mendi*, *kale-*) | + an | mendi → **mendian** |
+| Samhljóð (*Madril*, *lur*) | + en (sérnöfn) eða + ean (samnöfn) | Madril → **Madrilen**, lur → **lurrean** |
 
-> Athugasemd við orð eins og *kale* (gatan): þegar þeir taka grein *kalea* ("gatan"), er `-a` úr greininni felldur niður áður en við bætist við fylgjunni: *kalea* → *kale-an* = **kalean** ("á götunni").
+> Ef orðið hefur grein eins og *kalea* („gatan“) fellur greinirinn `-a` brott á undan staðarendingunni. *Kalea* → *kale-an* = **kalean** („á götunni“).
 
-## Fullt dæmi
+## Dæmi í setningum
 
-- **Botika kalean dago.** Apótekurinn er á götunni.
-- **Liburuak mahaian daude.** Bækurnar eru á borðinu.
-- **Ikaslea ikasgelan dago. ** — Nemandinn er í bekknum.
-- **Aita tabernan dago.** Pabbi er í bar.
-- **Ni euskaltegian nago.** — Ég er á euskaltegi.
+- **Botika kalean dago.** — Apótekið er við götuna.
+- **Liburuak mahaian daude.** — Bækurnar eru á borðinu.
+- **Ikaslea ikasgelan dago.** — Nemandinn er í kennslustofunni.
+- **Aita tabernan dago.** — Pabbi er á barnum.
+- **Ni euskaltegian nago.** — Ég er í baskneskuskólanum.
 - **Bilbo Bizkaian dago.** — Bilbao er í Bizkaia.
 
-## Miní-viðræður
+## Stutt samtal
 
-> — *Aupa! **Non dago** liburutegia?* Hvar er bókasafninu?
+> — *Aupa! **Non dago** liburutegia?* — Hæ! Hvar er bókasafnið?
 >
-> — *Liburutegia plazan dago, eskolaren ondoan.* Bókasafnið er á torgi við hliðina á skólann.
+> — *Liburutegia plazan dago, eskolaren ondoan.* — Bókasafnið er við torgið, við hlið skólans.
 >
 > — *Eskerrik asko!*
 
-> **leiðbeining:** *non* = "hvar" á baska. Hver svör við *non...? * tekur nafnorð með `-(e)an` eftirfylgni eða gildi stað (*hemen*, *hor*, *han* — þú munt sjá þá í næsta námskeið).
+> *Non* merkir „hvar“. Þú getur svarað með nafnorði í staðarfalli `-(e)an` eða staðaratviksorði, til dæmis *hemen*, *hor* eða *han*. Þú lærir þau í næstu kennslustund.

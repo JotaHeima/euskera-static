@@ -56,7 +56,7 @@ exercises:
   - eu: geroago
     es: síðar
   - eu: orduan
-    es: síðan
+    es: þá
   - eu: duela X urte
     es: fyrir X árum
   - eu: X-an jaio nintzen
@@ -66,7 +66,7 @@ exercises:
   - eu: ezagutu
     es: að kynnast (einhverjum)
   - eu: oroitzapen
-    es: ég man
+    es: minning
   - eu: bidaiatu
     es: að ferðast
   - eu: ezkondu
@@ -88,74 +88,74 @@ exercises:
     es: hann/hún hætti í vinnunni
 ---
 
-Þetta er.. **Integrative** Lærdómur: Hann sameinar fullkomna fortíð, ófullkomleika og framsækinn þátt svo að þú getir lært að gera það sem er rétt. **& Hreinsa reynslu** með spennunni sem notuð var í Basque.
+Hér notarðu lokið horf, ólokið horf og setningar með *ari* til að **segja frá reynslu** og lýsa því hvað gerðist og hvernig aðstæður voru.
 
-Það sem þú hefur:
+Þú hefur þegar lært eftirfarandi:
 
-- *Iragan burutua* (lærdómur 1 og 2): Sérstakur viðburður.
-- *Iragan ez burutua* (Lexía 4): vana eða lýsingu.
-- Sameinda sagnorð fyrr á tímum (nema í upphafi). 3): Comment
-- Tímamerki fyrri tíma (atzo, joan den astean, duela...).
+- *Iragan burutua* (1. og 2. kennslustund) segir frá afmörkuðum atburði.
+- *Iragan ez burutua* (4. kennslustund) lýsir venju eða aðstæðum.
+- Ósamsettar þátíðarmyndir (3. kennslustund) lýsa meðal annars því sem stóð yfir.
+- Tímaorð eins og *atzo, joan den astean, duela…* staðsetja atburði í þátíð.
 
-Nú lærirðu að **Tengdu þau saman**.
+Nú lærirðu að nota allt þetta í sömu frásögn.
 
-## Ritsendingarinnar
+## Horfið í frásögninni
 
-Týpískur frásagnir frá fortíðinni blanda saman tíma eftir starfsemi þeirra:
+Í frásögn velurðu þátíðarmynd eftir því hvað þú vilt segja:
 
-| Flokkar | TirseName | Dæmi |
+| Hlutverk | Sagnmynd | Dæmi |
 |---|---|---|
-| Tímasetning og rúmlega stilling | Ófullkomið | *Garai hartan Bilbon **bizi ginen*** |
-| Hvernig það var | Ófullkomið | *Iluna **zen** kalea* |
-| Hvað gerðist (tiltekinn atburður) | burutua | *Bat-batean atea **jo zuten*** |
-| Áframhaldandi aðgerð | ari nintzen / Samtengt | *Afaria **prestatzen ari nintzen*** |
-| Niðurstaða | burutua | *Eta gauza guztiak **gertatu ziren*** |
+| Tími og staður | Ólokið horf | *Garai hartan Bilbon **bizi ginen*** |
+| Lýsing á aðstæðum | Ólokið horf | *Iluna **zen** kalea* |
+| Afmarkaður atburður | *Burutua* | *Bat-batean atea **jo zuten*** |
+| Athöfn sem stóð yfir | *ari nintzen* / ósamsett mynd | *Afaria **prestatzen ari nintzen*** |
+| Niðurstaða | *Burutua* | *Eta gauza guztiak **gertatu ziren*** |
 
-## Tímaþættir tenglar
+## Orð sem tengja atburði í tíma
 
-Til að tengja það sem gerðist:
+Notaðu þessi orð til að sýna í hvaða röð atburðir gerðust:
 
 | Íslenska | Baskneska |
 |---|---|
 | Fyrst / í upphafi | *Lehenengo* / *Hasieran* |
-| Næsta | *Ondoren* |
-| Þá | *Gero* |
-| Eftir það | *Geroago* |
+| Því næst | *Ondoren* |
+| Síðan | *Gero* |
+| Síðar | *Geroago* |
 | Seinna | *Beranduago* |
-| Á meðan | *Bitartean* |
+| Á meðan / á meðan á því stendur | *Bitartean* |
 | Skyndilega | *Bat-batean* |
 | Þá | *Orduan* |
 | Loks / á endanum | *Azkenean* |
 
-## Lykilfrásagnir
+## Algengar setningar í ævisögum
 
-Þessar byggingar birtast í allri ævisögu eða persónulegri sögu:
+Eftirfarandi setningagerðir eru algengar í ævisögum og persónulegum frásögnum:
 
 | Íslenska | Baskneska |
 |---|---|
-| Ég fæddist í 1990. | *1990ean **jaio nintzen*** |
+| Ég fæddist árið 1990 | *1990ean **jaio nintzen*** |
 | Ég ólst upp í Tolosa. | *Tolosan **hazi nintzen*** |
-| Ég lærði baska. | *Euskara **ikasi nuen*** |
-| Ég fór að vinna þegar ég var orðinn eldri. 22 | *22 urterekin lanean **hasi nintzen*** |
-| ég kynntist Anboto | *Anboto **ezagutu nuen*** |
-| ég varð ástfangin(n) | *Maitemindu **nintzen*** |
-| Við giftumst í 2015. | *2015ean **ezkondu ginen*** |
-| Við áttum dóttur. | *Alaba bat **izan genuen*** |
-| Ég breytti um vinnu | *Lana **aldatu nuen*** |
-| Við komum aftur til Bilbao. | *Bilbora **itzuli ginen*** |
+| Ég lærði basknesku | *Euskara **ikasi nuen*** |
+| Ég byrjaði að vinna 22 ára | *22 urterekin lanean **hasi nintzen*** |
+| Ég kynntist Anboto | *Anboto **ezagutu nuen*** |
+| Ég varð ástfangin(n) | *Maitemindu **nintzen*** |
+| Við giftumst árið 2015 | *2015ean **ezkondu ginen*** |
+| Við eignuðumst dóttur | *Alaba bat **izan genuen*** |
+| Ég skipti um vinnu | *Lana **aldatu nuen*** |
+| Við snerum aftur til Bilbao | *Bilbora **itzuli ginen*** |
 
-## Lífsfræðilegar merki
+## Tímaorð í ævisögum
 
 | Íslenska | Baskneska |
 |---|---|
-| fyrir X árum | *Duela X urte* |
-| Inn 1985 | *1985ean* |
-| Við aldur X | *X urterekin* |
+| Fyrir X árum | *Duela X urte* |
+| Árið 1985 | *1985ean* |
+| X ára | *X urterekin* |
 | Þegar ég var X ára | *X urte nituenean* |
 | Það ár | *Urte hartan* |
 | Á þeim tíma | *Garai hartan* |
 
-## Fyrirsæta: Stutt ævisaga
+## Dæmi um stutta ævisögu
 
 > *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika tresnak **ikasten hasi zen**.*
 >
@@ -163,32 +163,32 @@ Til að tengja það sem gerðist:
 >
 > *Duela bost urte, **erabaki zuten** Bilbora itzultzea. Han etxe txiki bat **erosi zuten**, eta orain bertan **bizi dira** alaba batekin.*
 
-Sjáðu kóríografið:
+Taktu eftir hvernig myndirnar skiptast:
 
-- *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (sértilteknar aðgerðir).
-- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (senu, bakgrunn, vana).
+- *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (afmarkaðir atburðir).
+- *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez burutua** (aðstæður og venjur).
 
-## Hvernig þú getur byggt upp þína eigin sögu
+## Að semja eigin frásögn
 
-Góð uppskrift fyrir A2:
+Svona geturðu byggt upp stutta frásögn á A2-stigi:
 
-1. **@ info: whatsthis**: byrja með merki (*Duela X urte... / X-ean...*).
-2. **Scene**: lýsa því hvernig allt var í ófullkomlu (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
-3. **Lykilatriði**: Tengdu lykilstig sögunnar með því að nota *burutua* (*ezagutu nuen, joan ginen, hasi nintzen...*).
-4. **Tengjast**Úða í *lehenengo, gero, ondoren, bitartean, azkenean* Til að láta það flæða.
-5. **Hljósa**: enda í nútímanum til að tengjast nútímanum (*eta orain... bizi naiz / ari naiz / nago*).
+1. **Tími** — Byrjaðu með tímatjáningu (*Duela X urte... / X-ean...*).
+2. **Aðstæður** — Lýstu því hvernig hlutirnir voru í óloknu horfi (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
+3. **Lykilatburðir** — Segðu frá helstu atburðum í loknu horfi (*ezagutu nuen, joan ginen, hasi nintzen...*).
+4. **Tengingar** — Notaðu *lehenengo, gero, ondoren, bitartean, azkenean* til að tengja atburðina saman.
+5. **Lok** — Tengdu frásögnina við núið með nútíð (*eta orain... bizi naiz / ari naiz / nago*).
 
-## Spurningar sem þarf að ræða við einhvern
+## Spurningar fyrir viðtal
 
 | Íslenska | Baskneska |
 |---|---|
 | Hvar fæddist þú? | *Non jaio zinen?* |
-| Hvenær byrjaðiðu að vinna? | *Noiz hasi zinen lanean?* |
+| Hvenær byrjaðirðu að vinna? | *Noiz hasi zinen lanean?* |
 | Hvað gerðirðu sem barn? | *Zer egiten zenuen txikitan?* |
-| Hvern hittirðu fyrst? Lander eða Anboto? | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
-| Hvernig var þín borg? | *Nolakoa zen zure herria?* |
-| Af hverju fluttistðu? | *Zergatik aldatu zinen etxez?* |
+| Hvorn hittirðu fyrst, Lander eða Anboto? | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
+| Hvernig var bærinn þinn? | *Nolakoa zen zure herria?* |
+| Af hverju fluttirðu? | *Zergatik aldatu zinen etxez?* |
 
-> **A2 Áskorun:** skrifaðu þína eigin líffræðilega ævi í fimm setningar sem blanda *burutua* og *ez burutua*. Byrjaðu með *jaio nintzen*, áfram með sviðinu af barnabörnum þínum (*bizi ginen, etxean...*), tengja þrjú helstu atburði, og loka í nútíma.
+> **Æfing:** Skrifaðu stutta ævisögu í fimm setningum og notaðu bæði *burutua* og *ez burutua*. Byrjaðu á *jaio nintzen*, lýstu svo æskuárunum (*bizi ginen, etxean...*), nefndu þrjá lykilatburði og endaðu í nútíð.
 
-> **Kultúrleg viðmerking:** ævisögu og *bizipen-kontaketak* eru mjög algeng kynslóð í fullorðinsbaska nám. Nánast allar kennslubækur A2 inniheldur viðtöl við eldri fólk, rithöfundar og íþróttamenn. Það er besti leiðin til að samræma fortíðina og uppgötva menningarlyfjar eins og Bernardo Atxaga, Itziar Ituño eða Mikel Erentxun.
+> **Menning:** Ævisögur og reynslusögur (*bizipen-kontaketak*) eru algengar í baskneskukennslu fyrir fullorðna. Í flestum kennslubókum á A2-stigi eru viðtöl við eldra fólk, rithöfunda eða íþróttafólk. Með þeim geturðu æft þátíð og kynnst menningarpersónum á borð við Bernardo Atxaga, Itziar Ituño og Mikel Erentxun.

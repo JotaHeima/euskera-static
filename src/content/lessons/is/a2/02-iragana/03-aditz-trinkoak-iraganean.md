@@ -82,37 +82,37 @@ exercises:
     es: ég var (einhvers staðar)
 ---
 
-**Synthetic verbs** (*aditz trinkoak*) eru fáir baskíska verbi sem eru samsett ** án aðstoðar**, í einu orði. Þú veist núverandi tímaform þeirra: *noa, nator, nabil, daukat, dakit, nago*. Í fyrri tíma, þeir hafa hliðstæðar former sem eru góð til að þekkja og fyrir algengustu, að ráða.
+Fáeinar baskneskar sagnir geta beygst í einu orði **án hjálparsagnar**. Þær kallast *aditz trinkoak*. Þú þekkir nútíðarmyndirnar *noa, nator, nabil, daukat, dakit, nago*. Hér lærirðu að þekkja þátíðarmyndirnar og nota þær algengustu.
 
 ## Yfirlit
 
-Fyrir sex lykilsköpunarverfin, svona lítur fortíðartíminn út fyrir 1. og 3. manneskju:
+Hér sérðu þátíð algengustu sagnanna í fyrstu og þriðju persónu eintölu:
 
-| Verb | Nútíð (I) | Fyrri (I) | Fyrri (he/he) |
+| Sögn | Nútíð („ég“) | Þátíð („ég“) | Þátíð („hann/hún“) |
 |---|---|---|---|
-| *joan* (til að fara) | noa | **nindoan** | **zihoan** |
-| *etorri* (koma | nator | **nentorren** | **zetorren** |
-| *ibili* (til að ganga) | nabil | **nenbilen** | **zebilen** |
-| *egon* (til að vera) | nago | **nengoen** | **zegoen** |
-| *eduki* (nauðsynleg fyrir | daukat | **neukan** | **zeukan** |
-| *jakin* (til að vita) | dakit | **nekien** | **zekien** |
+| *joan* (að fara) | noa | **nindoan** | **zihoan** |
+| *etorri* (að koma) | nator | **nentorren** | **zetorren** |
+| *ibili* (að ganga) | nabil | **nenbilen** | **zebilen** |
+| *egon* (að vera/dvelja) | nago | **nengoen** | **zegoen** |
+| *eduki* (að hafa/eiga) | daukat | **neukan** | **zeukan** |
+| *jakin* (að vita) | dakit | **nekien** | **zekien** |
 
-> Það sem þeir hafa í sameiningu: þeir byrja með **n-** (I) eða **z-** (3rd manneskja, formell þú, eða allir) og enda í **-en**. Þetta er almenn mynstur fyrir samvinnslu fortíð.
+> Þessar myndir byrja á **n-** („ég“) eða **z-** („þú“, „þið“ eða þriðja persóna) og enda á **-n**, oft **-en**.
 
-## *Joan* (to go) — full past tense
+## *Joan* („að fara“) í þátíð
 
 | Fornafn | Mynd | Íslenska |
 |---|---|---|
-| ni | **nindoan** | Ég var að fara / ég fór |
-| zu | **zindoazen** | Þú varst að fara / þú fór |
-| hura | **zihoan** | Hann var að fara |
-| gu | **gindoazen** | við vorum á leiðinni |
-| zuek | **zindoazten** | þú (pl.) var að fara |
-| haiek | **zihoazen** | þau voru á leiðinni |
+| ni | **nindoan** | ég var á leiðinni / ég fór venjulega |
+| zu | **zindoazen** | þú varst á leiðinni / þú fórst venjulega |
+| hura | **zihoan** | hann/hún var á leiðinni / fór venjulega |
+| gu | **gindoazen** | við vorum á leiðinni / við fórum venjulega |
+| zuek | **zindoazten** | þið voruð á leiðinni / þið fóruð venjulega |
+| haiek | **zihoazen** | þau voru á leiðinni / þau fóru venjulega |
 
 > *Egunero zortzietan lanera **nindoan**.* — Ég fór í vinnuna klukkan átta á hverjum degi.
 
-## *Etorri* (koma
+## *Etorri* („að koma“)
 
 | Fornafn | Mynd | Íslenska |
 |---|---|---|
@@ -120,45 +120,45 @@ Fyrir sex lykilsköpunarverfin, svona lítur fortíðartíminn út fyrir 1. og 3
 | zu | **zentozen** | þú varst að koma |
 | hura | **zetorren** | hann/hún var að koma |
 | gu | **gentozen** | við vorum að koma |
-| zuek | **zentozten** | þú (pl.) var að koma |
+| zuek | **zentozten** | þið voruð að koma |
 | haiek | **zetozen** | þau voru að koma |
 
-> *Lagunak Donostiatik **zetozen**.* — Vinirnir komu frá San Sebastián.
+> *Lagunak Donostiatik **zetozen**.* — Vinirnir voru að koma frá San Sebastián.
 
-## *Ibili* (til að ganga)
+## *Ibili* („að ganga“)
 
 | Fornafn | Mynd | Íslenska |
 |---|---|---|
 | ni | **nenbilen** | ég var á gangi |
 | hura | **zebilen** | hann/hún var á gangi |
-| gu | **genbiltzan** | við gengum |
+| gu | **genbiltzan** | við vorum á gangi |
 | haiek | **zebiltzan** | þau voru á gangi |
 
-> *Garazi mendian **zebilen** lagunekin.* — Garazi var að ganga í fjöllunum með vinum sínum.
+> *Garazi mendian **zebilen** lagunekin.* — Garazi var á fjallgöngu með vinum sínum.
 
-## Hvenær nota ég *nindoan* vs. *joan nintzen*?
+## Hvenær nota ég *nindoan* og hvenær *joan nintzen*?
 
-Það er lykilspurningin.
+Eftirfarandi dæmi sýna muninn:
 
-| Mynd | Tegund liða | Dæmi |
+| Mynd | Notkun í þátíð | Dæmi |
 |---|---|---|
-| **Joan nintzen** (analytic + þáttinn) | Sérstakt, lokið, algjört atvik | *Atzo Bilbora **joan nintzen** zortzietan.* (= í gær fór ég á Bilbao) |
-| **Nindoan** (Samtengt) | • Hvernig er hægt að bregðast við þegar eitthvað gerist? | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= Ég ætlaði í átt að þér. Bilbao þegar ég sá kunningja) |
+| **Joan nintzen** (lýsingarháttur þátíðar og hjálparsögn) | Afmörkuð, lokin athöfn | *Atzo Bilbora **joan nintzen** zortzietan.* (Ég fór til Bilbao klukkan átta í gær.) |
+| **Nindoan** (ósamsett mynd) | Athöfn í gangi, venja eða lýsing | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (Ég var á leið til Bilbao þegar ég sá kunningja.) |
 
-> **Hraðregla:** samsett form (*nindoan, nentorren, nenbilen*) lýsir **scene** í fortíðinni. Forminn með þáttnum (*joan nintzen, etorri nintzen*) segir frá **event** í fortíðinni. Munurinn er mjög líkur á "var að fara" vs 'farði' á íslensku.
+> **Þumalputtaregla:** Ósamsettu myndirnar (*nindoan, nentorren, nenbilen*) lýsa því sem stóð yfir eða var venja. Myndirnar með lýsingarhætti þátíðar (*joan nintzen, etorri nintzen*) segja frá afmörkuðum atburði.
 
-## NOR-NORK samsett verkföll: *neukan*, *nekien*
+## Ósamsettar NOR-NORK-myndir *neukan* og *nekien*
 
-Við minnum þessa tvo frá fyrri kennslunni því þær tilheyra *trinkoak* fjölskyldunni.
+Sagnirnar tvær úr fyrri kennslustund tilheyra líka flokknum *trinkoak*.
 
-> *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz var með rauð hjóli.
+> *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz átti rautt reiðhjól.
 >
-> *Inork ez **zekien** zergatik etorri zen.* — Enginn vissi af hverju hann kom.
+> *Inork ez **zekien** zergatik etorri zen.* — Enginn vissi af hverju hann/hún kom.
 
-Aðrir NOR-NORK samsettir verbi (*ekarri/zekarren*, *eraman/zeraman*) birtast sjaldan í hversdagslegum A2 hæð baska; það er nóg að þekkja þá.
+Aðrar ósamsettar NOR-NORK-myndir (*ekarri/zekarren*, *eraman/zeraman*) eru sjaldgæfari á A2-stigi. Í bili nægir að þekkja þær.
 
-## Mini-texti
+## Stuttur texti
 
 > *Umea nintzenean, oporretan beti aiton-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
-> **Læsi merking:** það er ekki nauðsynlegt að ná yfir öllum syntétisformum á A2 stigi. Það sem skiptir máli er að ** þekkir þá** þegar þeir birtast og geta notað a.m.k. *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Resten mun halda við lestur.
+> **Ábending:** Á A2-stigi nægir að þekkja ósamsettu myndirnar og geta notað þær algengustu: *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Hinar festast með lestri.

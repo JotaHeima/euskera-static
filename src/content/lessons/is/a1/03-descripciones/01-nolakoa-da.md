@@ -13,36 +13,36 @@ covers:
 exercises:
 - id: ex-nlk-mc1
   type: multiple-choice
-  prompt: Hvað þýðir "Nolakoa zara?"
+  prompt: Hvað merkir „Nolakoa zara?“
   options:
   - Hvað heitirðu?
   - Hvernig manneskja ertu?
   - Hvernig hefurðu það?
   - Hvaðan ertu?
   answer: 1
-  explanation: '" Nolakoa " spyr um gæði eða "hvað er eitthvað/hver er eins" — varanlega lýsing, ekki tímabundið ástand.'
+  explanation: „Nolakoa“ spyr um eiginleika manneskju eða hlutar.
 - id: ex-nlk-mc2
   type: multiple-choice
-  prompt: Þú vilt segja "ég er hár". Hvernig segirðu það?
+  prompt: Hvernig segirðu „Ég er hávaxin eða hávaxinn“?
   options:
   - Ni altu naiz
   - Ni altua naiz
   - Ni altuan naiz
   - Ni naiz altu
   answer: 1
-  explanation: 'Í þessu mynstri tekur eignarmerkið grein `-a`: *altu* + *-a* = *altua*.'
+  explanation: Í þessu mynstri fær lýsingarorðið greininn `-a`. Til dæmis verður *altu* að *altua*.
 - id: ex-nlk-fb1
   type: fill-in-blank
-  prompt: Maialen er mjög góður = Maialen oso atsegin___ da.
+  prompt: Maialen er mjög viðkunnanleg = Maialen oso atsegin___ da.
   answers:
   - a
-  explanation: 'Viðfangi + grein `-a` þegar þú lýsir gæðum: * atsegina *.'
+  explanation: Lýsingarorðið fær greininn `-a` þegar það lýsir eiginleika, eins og í *atsegina*.
 - id: ex-nlk-fb2
   type: fill-in-blank
-  prompt: Hura ___ da. (Hann er stuttur) — nota "baxu" + grein.
+  prompt: Hura ___ da. (Hann er lágvaxinn.) Notaðu „baxu“ með greini.
   answers:
   - baxua
-  explanation: 'Stöðug form: Adjective alltaf með `-a` loka.'
+  explanation: Settu greininn `-a` aftan við lýsingarorðið.
 - id: ex-nlk-fc
   type: flashcards
   cards:
@@ -97,52 +97,52 @@ exercises:
     es: ljótur
 ---
 
-When you want to describe what a person or a thing is like in a **stable**way (physically, in general), in Basque we use the question**Nolakoa da?**("what is it like?") and we answer with the verb**izan** + an adjective with the final `-a` marker.
+Til að lýsa almennum einkennum manneskju eða hlutar spyrðu **Nolakoa da?** („Hvernig er hann, hún eða það?“). Í svarinu notarðu sögnina **izan** ásamt lýsingarorði með greininum `-a` í lokin.
 
 ## Spurningin
 
 | Baskneska | Íslenska |
 |---|---|
-| *Nolakoa zara?* | Hvernig ert þú? |
-| *Nolakoa da?* | Hvernig er hann? |
+| *Nolakoa zara?* | Hvernig manneskja ertu? |
+| *Nolakoa da?* | Hvernig er viðkomandi? |
 | *Nolakoak dira?* | Hvernig eru þau? |
 
-> **Nolakoa**= hvað... eins? (í skilningi gæðunnar). Ekki rugla það saman við**nola** ("hvernig" í skilningi staða: *nola dago? * = hvernig er það?). Þú munt sjá muninn á *egon* í námskeiðinu 4.
+> **Nolakoa** spyr um eiginleika. **Nola** getur spurt um líðan, til dæmis *nola dago?* („hvernig hefur viðkomandi það?“). Í fjórðu kennslustund lærirðu um *egon*.
 
-## Stjórn: efnisorð + eignaorð + izan
+## Frumlag + lýsingarorð + izan
 
-Snið er mjög reglulegt. `-a` greinar:
+Lýsingarorðið fær greininn `-a` í eintölu og `-ak` í fleirtölu.
 
-- *Ni **altua** naiz.* Ég er há.
-- *Zu **txikia** zara. * — Þú ert lítill.
-- *Hura **polita** da.* Hann er fallegur.
-- *Gu **gazteak** gara.* — Við erum ungir.plural: `-ak`)
-- *Haiek **lodiak** dira.* — Þeir eru feitur.
+- *Ni **altua** naiz.* — Ég er hávaxin eða hávaxinn.
+- *Zu **txikia** zara.* — Þú ert lítil eða lítill.
+- *Hura **polita** da.* — Viðkomandi er laglegur.
+- *Gu **gazteak** gara.* — Við erum ung (fleirtala með `-ak`).
+- *Haiek **lodiak** dira.* — Þau eru feit.
 
-> Það er engin málfræði kyn á baska. *Altua* þýðir "hæk" óháð kynslagi einstaklingsins.
+> Baskneska hefur engin málfræðileg kyn. *Altua* merkir „hávaxin“ eða „hávaxinn“.
 
-## Algerleg eignaorð fyrir almenn útlit
+## Algeng lýsingarorð um útlit
 
-| Baskneska | Íslenska | Þvert á móti |
+| Baskneska | Íslenska | Andstæða |
 |---|---|---|
-| *altua* | hávaxinn | *baxua* (stytt) |
-| *handia* | stór | *txikia* (smá) |
-| *lodia* | feitur | *argala* (þunn) |
-| *gaztea* | ungur | *zaharra* / *heldua* (aldra/fullorðinn) |
-| *polita* | fallegur, fallegur. | *itsusia* (óþægilegt) |
+| *altua* | hávaxinn | *baxua* (lágvaxinn) |
+| *handia* | stór | *txikia* (lítill) |
+| *lodia* | feitur | *argala* (grannur) |
+| *gaztea* | ungur | *zaharra* / *heldua* (gamall eða fullorðinn) |
+| *polita* | laglegur | *itsusia* (ljótur) |
 | *ederra* | fallegur | — |
-| *dotorea* | elegant | — |
+| *dotorea* | glæsilegur | — |
 
-## Dæmi í notkun
+## Dæmi í setningum
 
-- *Nire ama altua eta argala da.* Mamma mín er há og þunn.
-- *Mikelen anaia gaztea da, baina ni heldua naiz.* Bróðir Mikels er ungur en ég er fullorðinn.
-- *Etxe hau handia da; nire etxea txikia da. * — Þetta hús er stórt; mitt hús er lítið.
+- *Nire ama altua eta argala da.* — Mamma mín er hávaxin og grönn.
+- *Mikelen anaia gaztea da, baina ni heldua naiz.* — Bróðir Mikels er ungur en ég er fullorðin eða fullorðinn.
+- *Etxe hau handia da; nire etxea txikia da.* — Þetta hús er stórt en húsið mitt er lítið.
 
-## Neikning og mikill
+## Neitun og áhersla
 
-- **Ni ez naiz altua.** Ég er ekki há.
-- **Hura oso polita da.** Hann/hon er mjög fallegur.*oso* = mjög)
-- **Ez naiz oso lodia.** Ég er ekki mjög feitur.
+- **Ni ez naiz altua.** — Ég er ekki hávaxin eða hávaxinn.
+- **Hura oso polita da.** — Viðkomandi er mjög laglegur (*oso* = mjög).
+- **Ez naiz oso lodia.** — Ég er ekki mjög feit eða feitur.
 
-> Til að mýkja notaðu **oso**(mikið) eða**nahiko** (alveg/ frekar): *nahiko altua naiz* ("ég er alveg hátt"). Til að neita settu **ez** fyrir gerf, eins og þú hefur séð með *izan*.
+> **Oso** merkir „mjög“ og **nahiko** merkir „frekar“, eins og í *nahiko altua naiz* („ég er frekar hávaxin“). Til að neita seturðu **ez** á undan sögninni *izan*.

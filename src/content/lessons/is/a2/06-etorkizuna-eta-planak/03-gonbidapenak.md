@@ -96,58 +96,58 @@ exercises:
   - eu: Non geratuko gara?
     es: Hvar eigum við að hittast?
   - eu: Plaza Nagusian, zortzietan
-    es: Á Plaza Mayor, klukkan átta
+    es: Á aðaltorginu, klukkan átta
   - eu: Nire kontu afaria
     es: Ég býð í kvöldmat
 ---
 
-Það er gott og gott að þekkja framtíðina en félagslífið krefst einhvers sem er meira steypuefni: **Að bjóðast til, gera áætlanir, mæta og svara** — saying yes, saying no, maybe another day. This lesson is pure conversational muscle.
+Hér notarðu framtíð til að **bjóða fólki, leggja til áætlanir og ákveða hvar þið hittist**. Þú lærir líka að þiggja boð, hafna því og stinga upp á öðrum degi.
 
 ## Að bjóða og leggja til
 
 | Íslenska | Baskneska |
 |---|---|
-| Viltu borða með mér? | *Nirekin afaldu **nahi duzu**?* |
-| Förum í bíó. | ***Zergatik ez** goaz zinemara?* |
-| Langar þig í kaffi? | *Kafe bat **hartuko dugu**?* |
-| ég býð þér | ***Gonbidatzen zaitut*** |
-| Ég er að borga. | ***Nire kontu*** |
+| Viltu borða kvöldmat með mér? | *Nirekin afaldu **nahi duzu**?* |
+| Hvers vegna förum við ekki í bíó? | ***Zergatik ez** goaz zinemara?* |
+| Eigum við að fá okkur kaffi? | *Kafe bat **hartuko dugu**?* |
+| Ég býð þér | ***Gonbidatzen zaitut*** |
+| Ég borga / þetta er í mínu boði | ***Nire kontu*** |
 
-> **Tip:** eðlilegasti leiðin til að benda einhverju á milli vina er einfaldlega að nota framtíðartímann sem spurning : *Kafe bat hartuko dugu?* (smiðum við fá kaffi ?), *Mendira joango gara larunbatean?* (smiðum við í fjallinn á laugardaginn?).
+> Með vinum er eðlilegt að leggja eitthvað til með spurningu í framtíð: *Kafe bat hartuko dugu?* („Eigum við að fá okkur kaffi?“) eða *Mendira joango gara larunbatean?* („Eigum við að fara á fjöll á laugardaginn?“).
 
-## Fundur: Hvar og hvenær
+## Að ákveða stund og stað
 
 | Íslenska | Baskneska |
 |---|---|
 | Eigum við að hittast? | ***Geratuko gara?*** |
 | Hvar eigum við að hittast? | ***Non** geratuko gara?* |
 | Klukkan hvað? | ***Zer ordutan?*** |
-| Á átta á torgi. | *Zortzietan plazan* |
-| ég bíð eftir þér | *Zure **zain egongo naiz*** |
+| Klukkan átta á torginu | *Zortzietan plazan* |
+| Ég bíð eftir þér | *Zure **zain egongo naiz*** |
 
-*Geratu* og *gelditu* eru skiptast á hér. Þú munt heyra bæði eftir svæðinu.
+Hér er bæði hægt að nota *geratu* og *gelditu*. Notkunin fer eftir svæðum.
 
-## Samþykkt
+## Að þiggja boð
 
-> ***Ondo iruditzen zait!*** — hljómar mér vel!
+> ***Ondo iruditzen zait!*** — Mér líst vel á það!
 >
 > ***Primeran!*** — Frábært!
 >
 > ***Ados.*** — Samþykkt.
 >
-> *Bai, noski. **Han egongo naiz**.* — Já, auðvitað. Ég mæti.
+> *Bai, noski. **Han egongo naiz**.* — Já, auðvitað. Ég verð þar.
 
-## Fækkun (með stíl)
+## Að hafna boði kurteislega
 
-> ***Ezin dut**, sentitzen dut. Lana daukat.* — Ég get það því miður ekki, ég þarf að vinna.
+> ***Ezin dut**, sentitzen dut. Lana daukat.* — Því miður kemst ég ekki. Ég þarf að vinna.
 >
-> *Gaur ezin dut, baina **beste egun batean** bai?* — Ég get það ekki í dag, en hvað með annan dag?
+> *Gaur ezin dut, baina **beste egun batean** bai?* — Ég kemst ekki í dag. Eigum við að reyna annan dag?
 >
-> *Eskerrik asko, baina **beste plan bat daukat**.* — Takk, en ég er með önnur áform.
+> *Eskerrik asko, baina **beste plan bat daukat**.* — Takk fyrir, en ég er búin(n) að gera aðrar áætlanir.
 
-> **Menningarbréf:** í Baskalandinu er það opinbera félagsmálaáætlun. ***poteo*** (*potea*): fara frá bar á stiku að hafa *potes* (litla drykki) með *cuarillaCity name (optional, probably does not need a translation)* (hópur vina). Ef einhver spyr þig *«Poteoa egingo dugu?»*, þú kannt að samþykkja: *Primeran!*
+> **Menning:** Í Baskalandi er algengt að vinahópar fari á milli bara og fái sér smádrykki (*potes*). Þetta kallast ***poteo*** (*potea*). Ef einhver spyr *«Poteoa egingo dugu?»* geturðu svarað *Primeran!*
 
-## Fullur samræður
+## Dæmi um samtal
 
 > *— Aizu, Maite! Larunbatean kontzertu bat dago Kafe Antzokian. **Etorri nahi duzu**?*
 >
@@ -161,10 +161,10 @@ exercises:
 >
 > *— **Primeran**! Han **egongo naiz**.*
 
-## Að muna
+## Samantekt
 
-Þrjú brot og þú hefur eitthvað um áætlanir að gera:
+Í samtali um áætlanir geturðu notað eftirfarandi röð:
 
-1. **Própun**: *…nahi duzu?* / *Zergatik ez…?* / Framtíðarstreita sem spurning.
-2. **Skráfræða**: *Non? Zer ordutan? — X-etan, Y-n.*
-3. **Svarandi**: *Ondo iruditzen zait / Ezin dut, sentitzen dut.*
+1. **Leggðu til eitthvað** með *…nahi duzu?*, *Zergatik ez…?* eða spurningu í framtíð.
+2. **Ákveðið stund og stað** með *Non? Zer ordutan? — X-etan, Y-n.*
+3. **Svaraðu boðinu** með *Ondo iruditzen zait / Ezin dut, sentitzen dut.*

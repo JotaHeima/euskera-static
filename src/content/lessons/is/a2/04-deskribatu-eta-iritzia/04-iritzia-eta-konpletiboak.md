@@ -80,107 +80,107 @@ exercises:
     es: það er ljóst að það er erfitt
 ---
 
-Fyrir A2 er að tjá skoðanir eitt af lykilfærum ****.
+Á A2-stigi er mikilvægt að geta látið í ljós skoðun. Hér lærirðu:
 
-1. Formúlur fyrir að koma af stað skoðun.
-2. Samhæft bil með **-ela** (..).
-3. Að koma skoðun á framfæri við **-enik** (Ég held ekki..
-4. Orsakir **-lako** og **zeren** (vegna..).
+1. Setningar til að kynna skoðun þína.
+2. Fyllisetningar með **-ela** („að …“).
+3. Neitun með **-enik** („ég held ekki að …“).
+4. Orsakasetningar með **-lako** og **zeren** („af því að …“).
 
-## Að hefja skoðun
+## Að kynna skoðun
 
 | Íslenska | Baskneska |
 |---|---|
-| Ég held að.. | *Uste dut...* |
-| Mér sýnist.. | *Iruditzen zait...* |
-| Mín skoðun | *Nire ustez* |
-| Fyrir mig | *Niretzat* |
-| Ég veit það. | *Badakit...* |
-| ég er sammála | *Ados nago* |
-| ég er ósammála | *Ez nago ados* |
+| Ég held að … | *Uste dut...* |
+| Mér finnst að … | *Iruditzen zait...* |
+| Að mínu mati | *Nire ustez* |
+| Fyrir mér | *Niretzat* |
+| Ég veit að … | *Badakit...* |
+| Ég er sammála | *Ados nago* |
+| Ég er ósammála | *Ez nago ados* |
 | Þú hefur rétt fyrir þér | *Arrazoia duzu* |
-| Það er satt. | *Egia da* |
+| Það er satt | *Egia da* |
 
-## Samhæft bil með -**ela**
+## Fyllisetningar með -**ela**
 
-Þegar umsögnin kemur inn í aðra skilmála tekur undirlagðarorðinu eftirfylgni **-(e)la** (" sem.."). Breytingin er mjög regluleg:
+Þegar þú bætir við aukasetningu til að segja hvað þér finnst fær beygða sögnin endinguna **-(e)la** („að …“).
 
 | Án endingar | Með -ela | Íslenska |
 |---|---|---|
-| *da* | *dela* | að það sé |
-| *naiz* | *naizela* | að ég er |
+| *da* | *dela* | að hann/hún sé / það sé |
+| *naiz* | *naizela* | að ég sé |
 | *zara* | *zarela* | að þú sért |
-| *du* | *duela* | að hann/hún hefur það |
-| *ditu* | *dituela* | að hann/hún hefur þau |
-| *dut* | *dudala* | að ég sé með það |
-| *zen* | *zela* | að það væri |
-| *nuen* | *nuela* | að ég hefði það |
-| *etorriko da* | *etorriko **dela*** | að hann/hún/það mun koma |
+| *du* | *duela* | að hann/hún hafi það |
+| *ditu* | *dituela* | að hann/hún hafi þá/þær/þau |
+| *dut* | *dudala* | að ég hafi það |
+| *zen* | *zela* | að hann/hún hafi verið |
+| *nuen* | *nuela* | að ég hafi haft það |
+| *etorriko da* | *etorriko **dela*** | að hann/hún komi |
 
-> *Uste dut Anboto pozik **dagoela**.* — Ég held það Anboto er hamingjusamur.
+> *Uste dut Anboto pozik **dagoela**.* — Ég held að Anboto sé glaður.
 >
-> *Badakit gauza zailak gertatu **direla**.* — Ég veit að erfiðir hlutir hafa gerst.
+> *Badakit gauza zailak gertatu **direla**.* — Ég veit að ýmislegt erfitt hefur gerst.
 >
-> *Argi dago euskaraz hobeto hitz egiten **duela**.* — Það er ljóst að hann/hún talar betur í Baska.
+> *Argi dago euskaraz hobeto hitz egiten **duela**.* — Það er ljóst að hann/hún talar betur á basknesku.
 
-## Neikning á umsögn: -**enik**
+## Neitun með -**enik**
 
-Þegar þú segir "**Ég held ekki að ** + verbi", eftirfarandi af undirherji verbi breytir til **-enik**:
+Þegar þú segir **„ég held ekki að …“** tekur beygða sögnin í aukasetningunni **-enik**.
 
 | Íslenska | Baskneska |
 |---|---|
-| Ég held að það sé ekki gott | *Ez dut uste ona **denik*** |
-| Ég held ekki að þeir komi | *Ez dut uste etorriko **direnik*** |
-| Mér sũnist það ekki vera satt | *Ez zait iruditzen egia **denik*** |
+| Ég held ekki að það sé gott | *Ez dut uste ona **denik*** |
+| Ég held ekki að þau komi | *Ez dut uste etorriko **direnik*** |
+| Mér finnst það ekki trúlegt | *Ez zait iruditzen egia **denik*** |
 
-> Þetta er ákveðin tegund af negningu með sagnorðum skoðana.: *uste dut ona **dela***. & Neikvætt: *ez dut uste ona **denik***.
+> Í játun segirðu *uste dut ona **dela*** og í neitun *ez dut uste ona **denik***.
 
-## Aðrar skoðunarstofnanir
+## Fleiri leiðir til að tjá skoðun
 
-Þessar byggingar lýsa + *da* + Myclausen með -ela:
+Eftirfarandi orðasambönd, sem innihalda flest *da*, taka ýmist fyllisetningu með *-(e)la* eða nafnorðsmynd sagnar með *-tzea*.
 
 | Íslenska | Baskneska |
 |---|---|
-| Það er ljóst að.. | *Argi dago + -(e)la* |
-| Það er mikilvægt að.. | *Garrantzitsua da + -tzea* |
-| Það er satt.. | *Egia da + -(e)la* |
-| Það er hægt að.. | *Posible da + -tzea* |
-| Það er rökrétt að.. | *Logikoa da + -(e)la* |
-| Það er áhugavert að.. | *Interesgarria da + -tzea* |
+| Það er ljóst að … | *Argi dago + -(e)la* |
+| Mikilvægt er að … | *Garrantzitsua da + -tzea* |
+| Það er satt að … | *Egia da + -(e)la* |
+| Mögulegt er að … | *Posible da + -tzea* |
+| Það er rökrétt að … | *Logikoa da + -(e)la* |
+| Það er áhugavert að … | *Interesgarria da + -tzea* |
 
-> *Argi dago ikasten ari **zarela**.* — Þú ert greinilega að læra.
+> *Argi dago ikasten ari **zarela**.* — Það er augljóst að þú ert að læra.
 >
-> *Garrantzitsua da euskaraz **hitz egitea**.* — Það er mikilvægt að tala í Baska.
+> *Garrantzitsua da euskaraz **hitz egitea**.* — Það er mikilvægt að tala á basknesku.
 
-## Kúbaafrica. kgm: *-lako* og *zeren*
+## Orsakasetningar með *-lako* og *zeren*
 
-Til að tjá **tilefni** ("vegna"), þú hefur tvo vegu:
+Tvær algengar leiðir til að segja „af því að …“:
 
-### Ending -**lako** (undir, algengustu)
+### Algengasta endingin -**lako**
 
-> **single + -lako**
+> **sögn + -lako**
 
 | Íslenska | Baskneska |
 |---|---|
-| Af því hann/hún/það er kominn | *Etorri **delako*** |
-| Ég er svangur. | *Goseak nagoelako* (o *gose naizelako*) |
-| Því það er mikilvægt. | *Garrantzitsua **delako*** |
-| Því mér líkar það ekki. | *Ez zaidalako gustatzen* |
+| Af því að hann/hún er komin(n) | *Etorri **delako*** |
+| Af því að ég er svöng/svangur | *Goseak nagoelako* (eða *gose naizelako*) |
+| Af því að það er mikilvægt | *Garrantzitsua **delako*** |
+| Af því að mér líkar það ekki | *Ez zaidalako gustatzen* |
 
-> *Etxean nago **gaixorik nagoelako**.* — Ég er heima því ég er veikur.
+> *Etxean nago **gaixorik nagoelako**.* — Ég er heima af því að ég er veik(ur).
 >
-> *Bilbora joaten naiz lana **bertan dudalako**.* — Ég fer til Bilbao Því ég er með starfið mitt þar.
+> *Bilbora joaten naiz lana **bertan dudalako**.* — Ég fer til Bilbao af því að ég vinn þar.
 
-### Tenging *zeren* (í upphafi meðferðar með Myclausen)
+### Samtengingin *zeren* fremst í aukasetningu
 
 | Íslenska | Baskneska |
 |---|---|
-| Því það er mikilvægt. | *…, **zeren** garrantzitsua baita* |
-| .. frá því hann/hún er kominn | *…, **zeren** etorri baita* |
+| Af því að það er mikilvægt | *…, **zeren** garrantzitsua baita* |
+| …, þar sem hann/hún kom | *…, **zeren** etorri baita* |
 
-> Þetta er "Latin-tíska" leiðin til að tjá málstað, formlegri eða fréttamannalegri. *-lako* er ákjósanlegra.
+> *Zeren* er algengara í formlegu máli og fréttatextum. Í daglegu tali er *-lako* algengast.
 
-## Mini-debate
+## Dæmi um stutta umræðu
 
 > *— Olatz, **uste dut** Bilbo Donostia baino interesgarriagoa **dela**.*
 >
@@ -190,24 +190,24 @@ Til að tjá **tilefni** ("vegna"), þú hefur tvo vegu:
 >
 > *— Bai, baina **iruditzen zait** giroa, kalea, jendea... Donostian goxoagoak **direla**. Eta Donostiako pintxoak Bilbokoak **baino hobeak direla** ere bai!*
 
-## Nýtlegar mannvirki í lista
+## Gagnlegar setningagerðir
 
 | Íslenska | Baskneska |
 |---|---|
-| Ég held að það sé mikilvægt. | *Garrantzitsua **dela** uste dut* |
-| Ég veit að hann er rétt. | *Arrazoia **duela** badakit* |
-| Ég held ekki að þeir komi | *Ez dut uste etorriko **direnik*** |
-| Það er augljóst að hann á við vandamál að stríða. | *Argi dago arazoak **dituela*** |
-| Af því hann er veikur. | *Gaixorik **dagoelako*** |
-| Því það er kalt. | *Hotz **egiten duelako*** |
+| Ég held að það sé mikilvægt | *Garrantzitsua **dela** uste dut* |
+| Ég veit að hann/hún hefur rétt fyrir sér | *Arrazoia **duela** badakit* |
+| Ég held ekki að þau komi | *Ez dut uste etorriko **direnik*** |
+| Það er ljóst að hann/hún á í erfiðleikum | *Argi dago arazoak **dituela*** |
+| Af því að hann/hún er veik(ur) | *Gaixorik **dagoelako*** |
+| Af því að það er kalt | *Hotz **egiten duelako*** |
 
-## Algengar tálgryfjur
+## Algeng atriði sem þarf að gæta að
 
-1. **Ekki gleyma báðum hliðum: -ela í staðfestingu, -enik í neikvæðni.**
-2. **Súffiksinn -ela festist við samsett verb**, en ekki þáttinn: *etorriko da → etorriko **dela***.
-3. ** Sumir tungumál (spænskur, til dæmis) skipta yfir á undirorð til að tjá tvívilja**, en í basknesku er ekki svo skarp skilningur: *uste dut ondo dagoela* ( ég held það er í lagi) og *zalantza dut ondo dagoenik* ( ég efast um að það sé í lagi) nota mismunandi eyðublöð, en það er ekki formlegur "undirskrift" standi.
+1. **Notaðu -ela í játun og -enik í neitun með sögnum sem tjá skoðun.**
+2. **-ela bætist við beygðu sögnina.** Berðu saman *etorriko da → etorriko **dela***.
+3. **Skoðun og vafi geta tekið ólíkar endingar.** Berðu saman *uste dut ondo dagoela* („ég held að þetta sé í lagi“) og *zalantza dut ondo dagoenik* („ég efast um að þetta sé í lagi“).
 
-> **Læsi merking:** formúlan *Nire ustez + skilgrein + -lako + skilgrein * er líklega gagnlegasta verkfæri á stigum A2 til að gefa og rökfæra skoðun.
+> **Ábending:** Þú getur kynnt skoðun með *Nire ustez* og notað *-lako* til að rökstyðja hana. Hér er dæmi:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
-> ("Fyrir mér er mikilvægt að læra baska því þetta er tungumál fólks okkar".)
+> „Að mínu mati er mikilvægt að læra basknesku því hún er tungumál þjóðar okkar.“

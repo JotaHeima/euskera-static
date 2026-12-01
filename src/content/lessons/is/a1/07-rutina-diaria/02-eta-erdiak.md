@@ -5,7 +5,7 @@ code: 02-eta-erdiak
 unit: 07-rutina-diaria
 level: a1
 order: 2
-title: Hálftímar, korter og mínútur í heila tímann (eta erdiak, eta laurden, gutxi)
+title: Hálftími, korter og mínútur yfir eða í (eta erdiak, eta laurden, gutxi)
 estimatedMinutes: 12
 covers:
 - time-detail
@@ -13,47 +13,47 @@ covers:
 exercises:
 - id: ex-02-ee-mc1
   type: multiple-choice
-  prompt: Það er hálft fimm. Hvernig segir maður það á baskneska?
+  prompt: Hvernig segirðu „Klukkan er hálfsex“ á basknesku?
   options:
   - Bost eta erdi da
   - Bost eta erdiak dira
   - Bostak erdi dira
   - Bost erdi
   answer: 1
-  explanation: '"Hálf liðinn" notaðueta erdiak" (alvörulega "og hálfleikur"; fleirtækið fer hér).-ak" áður "eta erdiak": "bost eta erdiak".'
+  explanation: Í „bost eta erdiak“ (hálfsex) er aðeins síðasta orðið í fleirtölu. Á undan „eta erdiak“ stendur talan án „-ak“.
 - id: ex-02-ee-mc2
   type: multiple-choice
-  prompt: Það er hálf og þrjú.
+  prompt: Hvernig segirðu „Klukkan er korter yfir þrjú“?
   options:
   - Hiruak eta laurden
   - Hiruak eta laurdenak dira
   - Hirurak eta laurden dira
   - Laurden eta hirurak dira
   answer: 2
-  explanation: '"Eta laurden" þýðir "og fjórðungur"; klukkustund er fjölmennt og *hiru* verður *hirurak* (ekki *hiruak*): *Hirurak eta laurden dira*. *Hiru eta laurdenak* er einnig rétt, með fjölmenni aðeins á * laurdenak *.'
+  explanation: „Eta laurden“ merkir „korter yfir“. *Hiru* verður *hirurak*, svo ein rétt mynd er *Hirurak eta laurden dira*. Önnur er *hiru eta laurdenak*, með greini fleirtölu á *laurdenak*.
 - id: ex-02-ee-mc3
   type: multiple-choice
-  prompt: Það er hálft á níu.
+  prompt: Hvernig segirðu „Klukkan er korter í níu“?
   options:
   - Bederatziak laurden gutxi dira
   - Bederatziak gutxi laurden
   - Laurden bederatziak dira
   - Bederatzi gutxi laurden
   answer: 0
-  explanation: Í baska er "to" útgefið með "gutxi", og það fer í lok.
+  explanation: Í klukkusetningum stendur „gutxi“ síðast og sýnir hversu margar mínútur vantar í næsta tíma.
 - id: ex-02-ee-fb1
   type: fill-in-blank
-  prompt: Það er fimm og sjö = Zazpiak eta ___ dira.
+  prompt: Klukkan er fimm mínútur yfir sjö = Zazpiak eta ___ dira.
   answers:
   - bost
-  explanation: Minuturnar í fyrra eru sagðar með "eta + númer". Fimm = bost.
+  explanation: Mínútur yfir heila klukkustund koma á eftir „eta“. Fimm er „bost“.
 - id: ex-02-ee-fb2
   type: fill-in-blank
-  prompt: Það er tíu til fjögurra = Laurak hamar ___ dira.
+  prompt: Klukkan er tíu mínútur í fjögur = Laurak hamar ___ dira.
   answers:
   - gutxi
   - gutxiago
-  explanation: '"Gutxi" þýðir "að" eða " minna" í tímafrásögnum; einnig er samþykkt "gutxiago".'
+  explanation: „Gutxi“ segir hversu margar mínútur eru í næsta tíma. „Gutxiago“ er einnig leyfilegt.
 - id: ex-02-ee-fc
   type: flashcards
   cards:
@@ -77,13 +77,13 @@ exercises:
     es: Klukkan er hálfsjö
 ---
 
-Í baska eru þrjár byggingar sem fela nánast allt í sér: **eta erdiak**(half liðinn),**eta laurden**(fyrir fjórðung) og**gutxi** (til).
+Þrjú mynstur segja til um mínútur á basknesku. **Eta erdiak** er notað þegar klukkan er hálf, **eta laurden** þegar hún er korter yfir og **gutxi** þegar mínútur vantar í næsta tíma.
 
-## "Hálf liðinn" — sérstakan mál
+## Klukkan hálf
 
-Ólíkt öðrum fer fjölmenni með 'half past' ekki á klukkustundinni heldur á orðinu fyrir 'half': númerinn er ekki *-ak* og það er *erdiak* sem ber hann. Verkið er enn plural (*dira* ), jafnvel um hálft eftir eitt:
+Þegar klukkan er hálf fær **erdiak** („hálf“) fleirtöluendinguna. Talan stendur án *-ak* og sögnin er *dira*, einnig í *ordu bat eta erdiak dira* (klukkan er hálftvö).
 
-| Tíminn | Baskneska |
+| Klukkan | Baskneska |
 |---|---|
 | 1:30 | **Ordu bat eta erdiak dira** |
 | 2:30 | **Ordu bi eta erdiak dira** |
@@ -92,13 +92,13 @@ exercises:
 | 5:30 | **Bost eta erdiak dira** |
 | 7:30 | **Zazpi eta erdiak dira** |
 
-> Notice: with *eta erdiak* the number goes **without the -ak** (*bost eta erdiak*, not *bostak eta erdiak*), because only *erdiak* carries the plural. The same goes for one and two o'clock: *ordu bat eta erdiak*, *ordu bi eta erdiak* (not *ordu bata…* or *ordu biak…*). This is the standard (*batua*) form; in Iparralde you'll hear the plural in both places (*bost orenak eta erdiak*, *bostak eta erdiak*).
+> Með *eta erdiak* fær aðeins síðasta orðið fleirtöluendingu. Í staðalbasknesku er því sagt *bost eta erdiak*. Myndin *bostak eta erdiak* heyrist í norðurhluta Baskalands (*Iparralde*), líkt og *bost orenak eta erdiak*. Klukkan hálftvö og hálfþrjú eru *ordu bat eta erdiak* og *ordu bi eta erdiak*. Myndirnar *ordu bata…* og *ordu biak…* fylgja öðru mynstri.
 
-## "Föri fjórðungi" og síðustu mínútur
+## Korter yfir og aðrar mínútur yfir
 
-Þegar mínútur eru liðnar nákvæmri klukkustundinni, er notuð formúlan **HOUR-ak eta MINUTES**:
+Þegar mínútur eru liðnar frá heilli klukkustund kemur **klukkustund með -ak**, svo **eta** og loks **mínútur**.
 
-| Tíminn | Baskneska |
+| Klukkan | Baskneska |
 |---|---|
 | 3:05 | **Hirurak eta bost dira** |
 | 4:10 | **Laurak eta hamar dira** |
@@ -106,13 +106,13 @@ exercises:
 | 6:20 | **Seiak eta hogei dira** |
 | 7:25 | **Zazpiak eta hogeita bost dira** |
 
-**Laurden**þýðir "fjórðung", svo**eta laurden** = "og fjórðungur".
+**Laurden** merkir „fjórðungur“ og **eta laurden** merkir „korter yfir“.
 
-## "To" — gutxi fer í lokin
+## Mínútur í næsta tíma með *gutxi*
 
-Frá hálfu síðastliðið og áfram tala við í horfingu á næsta tíma með orðinu **gutxi**"til" eða "líður".**TIL klukkustundir + mínútur + gutxi**.
+Eftir hálfan tíma má telja mínúturnar sem vantar í næsta tíma. Nefndu næstu klukkustund með **-ak**, síðan mínúturnar og loks **gutxi**.
 
-| Tíminn | Baskneska |
+| Klukkan | Baskneska |
 |---|---|
 | 6:35 | **Zazpiak hogeita bost gutxi dira** |
 | 7:40 | **Zortziak hogei gutxi dira** |
@@ -120,26 +120,26 @@ Frá hálfu síðastliðið og áfram tala við í horfingu á næsta tíma með
 | 9:50 | **Hamarrak hamar gutxi dira** |
 | 10:55 | **Hamaikak bost gutxi dira** |
 
-> Fyrir íslensku talanda er það skrýtið að **gutxi**fer** eftir ** töluna, ekki áður. *Bederatziak laurden gutxi* er bókstaflega "núið fjórðungur minna".
+> **Gutxi** kemur aftast, eins og í *Bederatziak laurden gutxi*. Orðaröðin er bókstaflega „níurnar korter minna“.
 
-## Samantektatöflu
+## Yfirlit
 
-| Hugmynd | Lykilorð | Stöðu |
+| Tími | Lykilorð | Orðaröð |
 |---|---|---|
-| hálf liðinn | *eta erdiak* | eftir klukkustund; fer með númerinu án -ak |
-| fjórðungur liðinn | *eta laurden* | eftir klukkustund með -ak |
-| X mínútur í fyrri stund | *eta + númer * | eftir klukkustund með -ak |
-| fjórðungur til | *laurden gutxi* | eftir næsta klukkustund með -ak |
-| X mínútur til | * númer + gutxi* | eftir næsta klukkustund með -ak |
+| hálf | *eta erdiak* | á eftir klukkustund án *-ak* |
+| korter yfir | *eta laurden* | á eftir klukkustund með *-ak* |
+| mínútur yfir | *eta + tala* | á eftir klukkustund með *-ak* |
+| korter í | *laurden gutxi* | á eftir næstu klukkustund með *-ak* |
+| mínútur í | *tala + gutxi* | á eftir næstu klukkustund með *-ak* |
 
-## Samræðuefnið
+## Stutt samtal
 
 > *— Zer ordu da?*
 >
-> * **Zazpiak eta laurden dira. *** (Það er fjórðungur eftir sjö.)
+> — ***Zazpiak eta laurden dira.*** (Klukkan er korter yfir sjö.)
 >
 > *— Eta orain?*
 >
-> * **Zortziak laurden gutxi dira. *** (Það er fjórðungur til átta.)
+> — ***Zortziak laurden gutxi dira.*** (Klukkan er korter í átta.)
 
-> **Menningarmerki:** í mörgum baska borgum hringir kirkjunarbjöllin enn á klukkustundum og hverfum. Ef þú hættir að hlusta á þá mun eyrað þín venjast mynstrinum áður en munninn gerir það sjálfkrafa.
+> **Menning.** Í mörgum baskneskum bæjum hringja kirkjuklukkur á heilum tímum og korterum. Prófaðu að segja tímann á basknesku þegar þú heyrir hringinguna.

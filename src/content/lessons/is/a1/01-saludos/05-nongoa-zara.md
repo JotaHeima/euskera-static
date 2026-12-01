@@ -22,30 +22,30 @@ exercises:
   - Hvað ertu gömul/gamall?
   - Hvar býrðu?
   answer: 1
-  explanation: '"Nongoa" samanstendur af "non" (hvar) + eftirfylgni fyrir uppruna.'
+  explanation: „Nongoa“ er sett saman úr „non“ (hvar) og endingu sem gefur til kynna uppruna.
 - id: ex-05-nz-fb1
   type: fill-in-blank
-  prompt: Bilbo + -koa = ___ (á frá Bilbao).
+  prompt: Bilbo + -koa = ___ (frá Bilbao).
   answers:
   - Bilbokoa
   - bilbokoa
-  explanation: Eftirfylgni "-ko" gefur til kynna uppruna/aðhöfn; með greininni "-a" verður hún "-koa".
+  explanation: Endingin „-ko“ segir til um uppruna eða tilheyrslu. Með greininum „-a“ verður endingin „-koa“.
 - id: ex-05-nz-fb2
   type: fill-in-blank
   prompt: Ég bý í Donostia = Donostia___ bizi naiz.
   answers:
   - n
-  explanation: Til búsetu, staðsetningarviðfylgjandi `-(e)n` ("in") er notað. Donostia + -n = Donostian (endur "a" er geymdur).
+  explanation: Búseta er gefin upp með staðarendingunni `-(e)n`. Donostia + -n = Donostian. Loka-a helst.
 - id: ex-05-nz-mc2
   type: multiple-choice
-  prompt: Hvernig segir maður "Hvar býrð þú?"
+  prompt: Hvernig segirðu „Hvar býrðu?“
   options:
   - Nongoa zara?
   - Non bizi zara?
   - Nor zara?
   - Zer egiten duzu?
   answer: 1
-  explanation: '"Non" er "hvar", "bizi zara" er "þú býrð" — bókstaflega: "Hvar býður þú?"'
+  explanation: „Non“ merkir „hvar“ og „bizi zara“ merkir „þú býrð“. Saman merkja þau „Hvar býrðu?“
 - id: ex-05-nz-fc
   type: flashcards
   cards:
@@ -67,13 +67,13 @@ exercises:
     es: Ég bý í Madríd
 ---
 
-Í þessari kennslu eru tvær spurningar sem oft verða rugluðar: **þar sem þú ert frá** ( uppruna) og **þar sem þú býrð** (núverandi búsetu).
+Á basknesku notarðu ólíkar endingar þegar þú segir **hvaðan þú ert** og **hvar þú býrð núna**.
 
-## Útgangur: Nongoa zara? → ...koa naiz
+## Uppruni — Nongoa zara? → ...koa naiz
 
-Til uppruna skal nota **Nongoa zara? **og svara með staðnum + eftirfylgni**`-(e)ko`** (með greininni: `-koa` ):
+Þegar spurt er **Nongoa zara?** svararðu með staðarheitinu og endingunni **`-(e)ko`**. Með greininum `-a` verður endingin `-koa`.
 
-| Staður | Útkomur |
+| Staður | Uppruni |
 |---|---|
 | Bilbo | Bilbo**koa** naiz (ég er frá Bilbao) |
 | Donostia | Donostia**koa** naiz (ég er frá Donostia) |
@@ -82,35 +82,35 @@ Til uppruna skal nota **Nongoa zara? **og svara með staðnum + eftirfylgni**`-(
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Eftir samhljómsorð er eftirfylgni aðlagað stafsetningu (*Madril* → *Madrilgoa*).
+> Endingin getur breyst á eftir samhljóði, eins og í *Madril* → *Madrilgoa*.
 
-## Íbúð: Non bizi zara? → ...n bizi naiz
+## Búseta — Non bizi zara? → ...n bizi naiz
 
-Fyrir það hvar þú býrð núna, notaðu **Non bizi zara? **("hvar býðir þú?") + staðinn með staðsetningarviðfylgjunni**`-(e)n`**:
+Spurningin **Non bizi zara?** merkir „Hvar býrðu?“ Í svarinu fær staðarheitið endinguna **`-(e)n`**.
 
-| Staður | Íbúð |
+| Staður | Búseta |
 |---|---|
 | Bilbo | Bilbo**n** bizi naiz |
 | Donostia | Donostia**n** bizi naiz |
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Orðin sem enda með lífrænni `-a` (Donostia) halda `a`. Orð sem enda með samhljóða (Madril) setja inn `-e-`.
+> Loka-`a` sem tilheyrir nafninu helst, eins og í Donostia. Á eftir samhljóði kemur `-e-` á undan endingunni, eins og í Madril.
 
-## Báðir í einu samtali
+## Uppruni og búseta í sama samtali
 
-> — *Kaixo! Zein da zure izena?* Hvað heitirðu?
+> — *Kaixo! Zein da zure izena?* — Hæ! Hvað heitirðu?
 >
-> — *Ni Maialen naiz. Eta zu?* Ég er MaialenOg þú?
+> — *Ni Maialen naiz. Eta zu?* — Ég er Maialen. En þú?
 >
-> — *Egoitz naiz. **Nongoa zara?*** Ég er EgoitzHvað ertu af?
+> — *Egoitz naiz. **Nongoa zara?*** — Ég er Egoitz. Hvaðan ertu?
 >
-> — ***Iruñekoa naiz**, baina **Bilbon bizi naiz** orain.* Ég er frá PamplonaEn ég bý í Bilbao - Ég er ekki með.
+> — ***Iruñekoa naiz**, baina **Bilbon bizi naiz** orain.* — Ég er frá Pamplona en bý núna í Bilbao.
 
-## gagnlegt orðasafn
+## Gagnlegur orðaforði
 
-- **herri** — bæ/byggð
+- **herri** — bær eða byggð
 - **hiri** — borg
 - **herrialde** — landssvæði / hérað
 - **estatu** — ríki / land
-- **norekin bizi zara? ** — með hvern býrðu? → *Bakarrik bizi naiz* (ég bý einn) / *Gurasoekin bizi naiz* (ég bý hjá foreldrum mínum)
+- **norekin bizi zara?** — með hverjum býrðu? → *Bakarrik bizi naiz* (ég bý ein eða einn) / *Gurasoekin bizi naiz* (ég bý hjá foreldrum mínum)

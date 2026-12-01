@@ -16,37 +16,37 @@ covers:
 exercises:
 - id: ex-05-gze-mc1
   type: multiple-choice
-  prompt: Hver er rétta þýðing á orðinu "ég vaknaði seint í morgun"?
+  prompt: Hvernig segirðu „Ég vaknaði seint í morgun“?
   options:
   - Gaur goizean berandu esnatu dut
   - Gaur goizean berandu esnatu naiz
   - Atzo goizean berandu esnatu naiz
   - Bihar goizean berandu esnatzen naiz
   answer: 1
-  explanation: '*Esnatu* er óþinglegt (það tekur *izan* ); "I" → *naiz*. "Þessa morgun" → *gaur goizean*.'
+  explanation: '*Esnatu* er áhrifslaus sögn og tekur *izan*. Með „ég“ er myndin *naiz*. „Í morgun“ er *gaur goizean*.'
 - id: ex-05-gze-mc2
   type: multiple-choice
-  prompt: Í setningunni *Mikelek egunkaria irakurri du*, af hverju gerir *Mikelek* hafa -k?
+  prompt: Hvers vegna fær „Mikelek“ endinguna „-k“ í *Mikelek egunkaria irakurri du*?
   options:
-  - Því það er baska nafn.
-  - Af því að það er fyrirvara umföngusagnarorð (NORK)
-  - Því það þýðir fleiri
-  - Það er mistök, það ætti bara að vera Mikel
+  - Af því að það er baskneskt nafn
+  - Af því að það er frumlag áhrifssagnar og stendur í NORK-falli
+  - Af því að það merkir fleirtölu
+  - Þetta er villa, orðið ætti að vera Mikel
   answer: 1
-  explanation: 'Á baska er efnisorðinu um yfirgangsverfa NORK merkingar (-k): *Mikel**ek*** hefur lesið blaðið.'
+  explanation: Frumlag áhrifssagnar stendur í NORK-falli. Í *Mikel**ek*** sést fallendingin.
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'Ég var með rúsbrauð og kaffi fyrir morgunmat = *Tostadak eta kafea* ___ ___ (fylltu inn: þáttinn + aðstoðarmannur fyrir "I").'
+  prompt: Ég fékk mér ristað brauð og kaffi í morgunmat = *Tostadak eta kafea* ___ ___ (skrifaðu grunnmynd og hjálparsögn með „ég“).
   answers:
   - hartu ditut
   - jan ditut
-  explanation: 'Til að "eða/eta ýmislegt" er notað *ditut* (fjöldi aðstoðarorð *ukan*): *hartu/jan ditut*.'
+  explanation: Þegar andlagið er í fleirtölu notarðu *ditut*, eins og í *hartu/jan ditut*.
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Ég gekk til euskaltegi = *Euskaltegira oinez* ___ ___ (fylltu inn: þáttinn + aðstoðar).'
+  prompt: Ég gekk í baskneskuskólann = *Euskaltegira oinez* ___ ___ (skrifaðu grunnmynd og hjálparsögn).
   answers:
   - joan naiz
-  explanation: '*Joan* (ófær) + *naiz* fyrir fyrsta manneskju = *joan naiz*.'
+  explanation: '*Joan* er áhrifslaus sögn og tekur *naiz* með „ég“. Settu orðin saman í *joan naiz*.'
 - id: ex-05-gze-fc
   type: flashcards
   cards:
@@ -76,20 +76,20 @@ exercises:
     es: Ég lærði mikið
 ---
 
-Í þessari kennslu er allt efni úr einingunni saman: nýlega fortíð með bæði aðstoðarbúnaði, tímamerki, hluta daga og daglegu verbi. Markmiðið er að þú getir getað sagt upp allan daginn.
+Í þessari upprifjun segirðu frá deginum þínum. Þú notar nýliðna tíð með báðum hjálparsögnunum, tímaorð og sagnir um daglegar athafnir.
 
-## Hugskonarmyndin
+## Setningamynstur
 
-Til að tala um daginn þinn, fara eftir þessari leið:
+Þú getur sagt frá deginum í þessari röð.
 
-1. **Þegar þú vaknar** → *Gaur ___etan esnatu naiz. *
-2. **Hvað gerðirðu í morgun** → *Goizean... *
-3. **Hvernig fórstu einhversstaðar** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz. *
-4. **Hvað þú borðaðir / drakkir** → *Bazkaltzeko ___ jan dut. ___ edan dut. *
-5. **Hvað gerðirðu síðdegis** → *Arratsaldean... *
-6. **Hvenær og hvernig þú fórst í rúm** → *Gauean ___etan oheratu naiz. *
+1. **Hvenær vaknaðirðu?** *Gaur ___etan esnatu naiz.*
+2. **Hvað gerðirðu í morgun?** *Goizean ...*
+3. **Hvernig fórstu á áfangastaðinn?** *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
+4. **Hvað borðaðirðu og drakkstu?** *Bazkaltzeko ___ jan dut. ___ edan dut.*
+5. **Hvað gerðirðu síðdegis?** *Arratsaldean ...*
+6. **Hvenær fórstu að hátta?** *Gauean ___etan oheratu naiz.*
 
-## Dæmi: Dag Maialen
+## Dæmi um dag Maialen
 
 > *Gaur goizeko zazpietan esnatu naiz. Berehala jaiki naiz eta dutxatu naiz. Gosaltzeko, kafesnea hartu dut eta tostadak jan ditut. Ondoren, etxetik atera naiz eta euskaltegira oinez joan naiz. Goizean euskara ikasi dut eta lagunekin hitz egin dut.*
 >
@@ -99,41 +99,41 @@ Til að tala um daginn þinn, fara eftir þessari leið:
 >
 > *Etxean afaldu dut, telebista pixka bat ikusi dut eta hamaiketan oheratu naiz.*
 
-Gróf þýðing:
-> Today I woke up at seven in the morning. I got up right away and took a shower. For breakfast, I had coffee with milk and ate toast. Then I left home and walked to the euskaltegi. In the morning, I studied Basque and talked with classmates.
+Íslensk þýðing
+> *Í dag vaknaði ég klukkan sjö. Ég fór strax á fætur og í sturtu. Í morgunmat drakk ég kaffi með mjólk og borðaði ristað brauð. Síðan fór ég að heiman og gekk í skólann. Um morguninn lærði ég basknesku og talaði við bekkjarfélaga.*
 >
-> Um hádegi kom ég heim, borði salat og fisk í hádeginu og svaf svo.
+> *Um hádegi kom ég heim. Í hádegismat borðaði ég salat og fisk. Síðan fékk ég mér lúr.*
 >
-> Eftir hádegi fór ég í verslanir, keypti brauð, ávext og mjólk og drakk síðan kaffi með vinum hjá bar.
+> *Síðdegis fór ég að versla. Ég keypti brauð, ávexti og mjólk. Síðan drakk ég kaffi með vini á barnum.*
 >
-> Ég borðaði kvöldmat heima, horfði á sjónvarp og fór í rúm kl. 11.
+> *Ég borðaði kvöldmat heima, horfði aðeins á sjónvarpið og fór að sofa klukkan ellefu.*
 
-## Þú ert kominn
+## Nú reynir þú
 
-Fylgdu sama sniðinu en með raunverulegum upplýsingum:
+Notaðu sama mynstur til að lýsa þínum degi og athugaðu eftirfarandi atriði.
 
-1. **Er verkið færri eða ófærri?** Ef það hefur hlut *dut/duzu/du…* (með -k ef ekki → *naiz/zara/da…*
-2. **Er aðgerðin venjuleg eða nýleg fortíð?** Venjuleg = *-tzen/-ten + aðstoðarflokk *. Nýleg fortíð = þátt án eftirfylgni + aðstoðarflokk.
+1. **Tekur sögnin andlag?** Ef svo er notarðu *dut/duzu/du…* og frumlag með *-k*. Áhrifslaus sögn tekur *naiz/zara/da…*.
+2. **Ertu að lýsa venju eða því sem gerðist í dag?** Venja tekur *-tzen/-ten* og hjálparsögn. Nýliðin tíð tekur grunnmynd og hjálparsögn.
 
-## Algengir mistök sem þarf að forðast
+## Algeng mistök
 
-| Órétt | Rétt | Af hverju? |
+| Rangt | Rétt | Skýring |
 |---|---|---|
-| *Goizean joan dut* | *Goizean joan naiz* | *Joan* er óþreifanlegt, það fer með *izan* (*naiz*). |
-| *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* er yfirgangsmaður: hlutinn með -k, aðstoðarmaður *du*. |
-| *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Ef þú vilt sjá nýlega fortíðina, notaðu ekki *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (einfalt fortíð) | Með *atzo* og öðrum fullbúnum tímabili er notað hið einfalda fortíð; nýlega fortíð er fyrir dagana. |
+| *Goizean joan dut* | *Goizean joan naiz* | *Joan* er áhrifslaus sögn sem tekur *izan* (*naiz*). |
+| *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* er áhrifssögn. Frumlagið fær *-k* og hjálparsögnin er *du*. |
+| *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Nýliðin tíð notar grunnmyndina *gosaldu*. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (einföld þátíð) | *Atzo* vísar til liðins tímabils og tekur einfalda þátíð. |
 
-> **Note:** for yesterday's actions, the simple past is used (*joan nintzen*, *jan nuen*), which is typical of the A2 level. At A1, focus on talking about **today** with the recent past; if you ever say *atzo joan naiz* you will be understood, but the standard is *atzo joan nintzen*.
+> Um það sem gerðist í gær er notuð einföld þátíð, til dæmis *joan nintzen* og *jan nuen*. Þú lærir hana á A2-stigi. Æfðu þig hér í að lýsa því sem gerðist **í dag**. Fólk skilur *atzo joan naiz*, en staðalmyndin er *atzo joan nintzen*.
 
-## Að sameina það við venjulega
+## Að tala bæði um venjur og það sem gerðist í dag
 
-Þetta er lykillinn: tvö kerfi lifa saman og eru oft blandað í sömu samtali.
+Þú getur talað um venju og sagt frá því sem gerðist í dag í sömu setningu.
 
-> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* Ég vakna á sjö hvern dag en í dag er ég vakinn klukkan sjö og hálf.
+> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — Ég vakna klukkan sjö á hverjum degi en í dag vaknaði ég klukkan hálfátta.
 >
-> *Normalean kafea hartzen dut, baina gaur tea hartu dut.* Ég hef oft kaffi en í dag var ég búin að drekka. tea.
+> *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — Ég fæ mér venjulega kaffi en í dag fékk ég mér te.
 
-Að vita hvernig á að skipta er grunnur A1 stigsins: ef þú færð bæði form og báða aðstoðarföng, þá hefurðu þegar ryggstöngina í hversdagslegum baska.
+Æfðu þig í að skipta um tíð og velja rétta hjálparsögn þegar þú segir frá venjum og nýliðnum atburðum.
 
-> **To finish:** the best way to solidify all this is to *recount your day out loud every night before going to bed* for a week. If you're missing a word, look it up — but the mental exercise of putting it all into Basque is what automates the NOR/NOR-NORK system. Aurrera!
+> Segðu frá deginum upphátt á hverju kvöldi í viku áður en þú ferð að sofa. Flettu upp orðum sem vantar. Með æfingunni verður auðveldara að velja á milli NOR og NOR-NORK. Aurrera!

@@ -5,19 +5,19 @@ code: 01-natura
 unit: 09-natura-kirola-aisia
 level: a2
 order: 1
-title: Natura — fjöllin, hafið og landslagið
+title: Natura — fjöll, sjór og landslag
 estimatedMinutes: 12
 covers:
 - a2-nature-vocab
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: Hvert fórstu upp ef þú segir „Gailurrera igo gara“?
+  prompt: Hvert fóruð þið samkvæmt setningunni „Gailurrera igo gara“?
   options:
-  - Að lestinni
+  - Upp í lestina
   - Á fjallstindinn
-  - Að lyftunni
-  - Að trénu
+  - Inn í lyftuna
+  - Upp í tréð
   answer: 1
   explanation: '*Gailurra* er fjallstindurinn. *Gailurrera igo* merkir „að ganga upp á tindinn“.'
 - id: ex-a2-na1-mc2
@@ -26,22 +26,22 @@ exercises:
   options:
   - Brú
   - Hraðbraut
-  - Stígur / gönguleið
+  - Göngustígur
   - Á
   answer: 2
   explanation: '*Bidezidorra* er stígur eða gönguleið (*bide* + *zidor*, þröngur stígur). *Mendizale* er sá sem hefur gaman af fjallgöngum.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
-  prompt: Áin rennur um dalinn = ibaia ___ -tik pasatzen da. (harana)
+  prompt: Skrifaðu stofn orðsins „harana“ (dalurinn). Áin rennur um dalinn = ibaia ___etik pasatzen da.
   answers:
   - haran
-  explanation: '*Harana* merkir „dalurinn“. Með endingunni *-tik* verður það *haranetik*. Skrifaðu þann hluta orðsins sem kemur á undan endingunni.'
+  explanation: Stofninn er *haran*. Með endingunni *-etik* verður það *haranetik* („um dalinn“).
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: Við komum niður af tindinum = gailurretik ___ gara.
   answers:
   - jaitsi
-  explanation: '*Igo* merkir „fara upp“ og *jaitsi* „fara niður“: *gailurrera igo* (fara upp á tindinn) og *gailurretik jaitsi* (koma niður af tindinum).'
+  explanation: '*Igo* merkir „fara upp“ og *jaitsi* „fara niður“. *Gailurrera igo* er að ganga upp á tindinn og *gailurretik jaitsi* að koma niður af honum.'
 - id: ex-a2-na1-fc
   type: flashcards
   cards:
@@ -70,7 +70,7 @@ exercises:
   - eu: lorea
     es: blómið
   - eu: bidezidorra
-    es: stígurinn / gönguleiðin
+    es: göngustígurinn
   - eu: paisaia
     es: landslagið
 - id: ex-a2-na1-mp
@@ -83,55 +83,55 @@ exercises:
   - eu: basoan barrena ibili
     es: að ganga um skóginn
   - eu: ibaian bainatu
-    es: að synda í ánni
+    es: að baða sig í ánni
   - eu: itsasoari begira egon
     es: að horfa út á sjó
   - eu: argazkia atera
     es: að taka myndina
 ---
 
-Nýtt hlutverk: **aðuríbúðin**. Við byrjum á landslaginu fjöll, skógi, ánni og sjó sem í Baska-landi er ekki bara skreyting: það er sunnudagskrá, jarðfræga trúarbrögð og endalaus umræðuefni.
+Þessi námseining fjallar um **útivist**. Við byrjum á fjöllum, skógum, ám og sjó. Í Baskalandi er náttúran vettvangur sunnudagsferða, fjallgöngur eru næstum eins og trúarbrögð og fólk fær seint nóg af því að tala um þær.
 
 ## Fjöllin
 
 | Íslenska | Baskneska |
 |---|---|
 | Fjallið | *mendia* |
-| Hæðsteinn / toppurinn | *gailurra* |
-| Hlið / fjallshlíf | *magala* |
+| Tindurinn | *gailurra* |
+| Fjallshlíðin | *magala* |
 | Skógurinn | *basoa* |
 | Tréð | *zuhaitza* |
-| Vegurinn / göngurinn | *bidezidorra* |
-| Steinninn / kletturinn | *harkaitza* |
+| Göngustígurinn | *bidezidorra* |
+| Kletturinn | *harkaitza* |
 | Dalurinn | *harana* |
 
-> *Bidezidorretik gora, bi ordutan **gailurrera iritsiko gara**.* — Upp stíginn komumst við á fund eftir tvo tíma.
+> *Bidezidorretik gora, bi ordutan **gailurrera iritsiko gara**.* — Við fylgjum stígnum upp og verðum komin á tindinn eftir tvo tíma.
 >
-> *Basoan barrena **ibili ginen**, eta ez genuen inor ikusi. Bakea.* — Við gengum í gegnum skóginn og sáum engan.
+> *Basoan barrena **ibili ginen**, eta ez genuen inor ikusi. Bakea.* — Við gengum um skóginn og sáum engan. Þar var friður.
 
 ## Vatn
 
 | Íslenska | Baskneska |
 |---|---|
 | Áin | *ibaia* |
-| Vatnsstöðin / damminn | *urtegia* |
-| fossinn | *ur-jauzia* |
+| Uppistöðulónið | *urtegia* |
+| Fossinn | *ur-jauzia* |
 | Hafið | *itsasoa* |
 | Ströndin | *hondartza* |
-| Bylgjur | *olatuak* |
-| Steinninn | *labarra* |
+| Öldurnar | *olatuak* |
+| Sæbjargið | *labarra* |
 
-> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — Í sumar syndum við í ánni því það eru of margir á ströndinni. *-egi* Viðskeyti og orsakasamband *eta*, erfið í vinnunni.)
+> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — Í sumar böðum við okkur í ánni því það er of margt fólk á ströndinni. Hér sérðu viðskeytið *-egi* og orsakatenginguna *eta* í notkun.
 
-## Lýsing landslagsins
+## Að lýsa landslaginu
 
-> *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — Hér frá er stórkostlegur útsýni: dalurinn, skóginn og í fjarlægð hafið.
+> *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — Héðan er stórkostlegt útsýni yfir dalinn og skóginn og í fjarska sést til sjávar.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Í haust er skógurinn með fallega liti.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Á haustin skartar skógurinn fögrum litum.
 >
-> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Tréð er mjög gamalt: meira en hundrað ár. (Fjölskyldur frá einingu 04.)
+> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Þetta tré er mjög gamalt, meira en hundrað ára. Hér kemur miðstigið úr námseiningu 04 við sögu.
 
-## Samræður: áætlun sunnudagsins
+## Samtal um sunnudagsferð
 
 > *— Igandean **mendira joango gara**? Anbotora, adibidez.*
 >
@@ -141,4 +141,4 @@ Nýtt hlutverk: **aðuríbúðin**. Við byrjum á landslaginu fjöll, skógi, �
 >
 > *— Hamaiketakoarekin **konbentzitu nauzu**.* 😄
 
-> **Athugasemd:** *mendizaletasuna* (Ást á fjöllunum) er hrein og hrein sjálfsmynd: Hver bær hefur sitt "fjall" og leiðtogamark með póstkassa. *hamaiketakoa*Klukkan ellefu er ástæða þess að margir klifra.
+> **Menning.** Áhugi á fjallgöngum (*mendizaletasuna*) er rótgróinn í Baskalandi. Hver bær á sitt „eigið“ fjall og á tindinum er póstkassi. Margir ganga þó aðallega til að fá sér *hamaiketakoa*, hressinguna klukkan ellefu. Hafðu það lágt.

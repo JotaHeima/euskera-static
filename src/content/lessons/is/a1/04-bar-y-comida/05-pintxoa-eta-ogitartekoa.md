@@ -21,31 +21,31 @@ exercises:
   - réttur með ýmsu meðlæti
   - eftirréttur
   answer: 1
-  explanation: '*ogitartekoa* kemur frá *ogi* (brauð) + *arte* (með milli): "aðgerðin á milli tveggja brauða" — sendvíg.'
+  explanation: '*Ogitartekoa* er sett saman úr *ogi* („brauð“) og *arte* („á milli“). Orðið vísar til samloku, þar sem fyllingin er á milli brauðsneiða.'
 - id: ex-pin-mc2
   type: multiple-choice
-  prompt: Hvernig pantað þið tortilla pintxo?
+  prompt: Hvernig pantarðu pintxo með kartöflueggjaköku?
   options:
   - Tortillaren pintxoa
   - Tortilla pintxoa bat
   - Tortilla pintxo bat
   - Pintxoa tortilla
   answer: 2
-  explanation: '" Pintxo bat " missir `-a` þegar það fer með *bat*; lýsandi (*tortilla* ) fer fyrst.'
+  explanation: Í *pintxo bat* fellur greinirinn `-a` af *pintxoa*. Fyllingin (*tortilla*) kemur fremst.
 - id: ex-pin-fb1
   type: fill-in-blank
-  prompt: '" Plato combinado " á baska er ___ ___.'
+  prompt: „Réttur með ýmsu meðlæti“ á basknesku = ___ ___.
   answers:
   - plater konbinatua
   - plater konbinatu
-  explanation: '*plater konbinatua* — tekinn úr spænsku "plato combinado" með varla einhverju aðlögun.'
+  explanation: '*Plater konbinatua* er réttur með ýmsu meðlæti. Heitið er svipað spænska heitinu „plato combinado“.'
 - id: ex-pin-fb2
   type: fill-in-blank
-  prompt: Fyrir mig er öskuljós Niretzat ___ ___
+  prompt: „Fyrir mig einn skammt af osti“ = Niretzat ___ ___.
   answers:
   - gazta razioa
   - gazta razio bat
-  explanation: '*razioa* = hlutfall; með *bat* það missir `-a`" Formið "gazta razioa" (hluti ostsins) er einnig gild.'
+  explanation: '*Razioa* merkir „skammtur“. Greinirinn `-a` fellur af þegar *bat* fylgir. Þú getur líka sagt *gazta razioa* („ostaskammturinn“).'
 - id: ex-pin-fc
   type: flashcards
   cards:
@@ -60,7 +60,7 @@ exercises:
   - eu: tortilla pintxoa
     es: pintxo með kartöflueggjaköku
   - eu: gilda
-    es: gilda (hefðbundinn pinnamatur)
+    es: gilda (hefðbundinn biti á pinna)
   - eu: tortilla ogitartekoa
     es: samloka með kartöflueggjaköku
   - eu: gazta ogitartekoa
@@ -95,77 +95,77 @@ exercises:
   - eu: gazta
     es: ostur
   - eu: tortilla
-    es: tortilla
+    es: kartöflueggjakaka
 ---
 
-Stórbáska bar menningin snýr sér um þrjá helstu sniði: **pintxo**(smá, borðað á bar ),**ogitarteko**(sandvík) og**plater konbinatua** (samsett plötu). Að vita hvernig hægt er að panta mismunandi gerðir gerir það mögulegt að borða hvar sem er.
+Á baskneskum börum er algengt að panta **pintxo** (lítinn bita), **ogitarteko** (samloku) eða **plater konbinatua** (rétt með ýmsu meðlæti). Hér lærirðu að velja fyllingu eða meðlæti og panta réttinn á basknesku.
 
-## Þrír sniðirnir
+## Helstu réttirnir á barnum
 
-| Baskneska | Íslenska | Stærð |
+| Baskneska | Íslenska | Lýsing |
 |---|---|---|
-| *pintxoa* | pintxo / lítið tapa | litlar, í þjónustu við bar |
-| *ogitartekoa* | samloka | meðaleyð, á brauði |
-| *plater konbinatua* | réttur með ýmsu meðlæti | fullur matur |
-| *razioa* | skammtur | að deila |
+| *pintxoa* | pintxo (lítill tapasréttur) | lítill biti sem fæst við barborðið |
+| *ogitartekoa* | samloka | stærri biti með fyllingu á milli brauðsneiða |
+| *plater konbinatua* | réttur með ýmsu meðlæti | heil máltíð |
+| *razioa* | skammtur | til að deila |
 
-> **Ogitarteko** þýðir bókstaflega "aðurlögð milli brauða": *ogi* (brauð) + *arte* (með) + *-ko*.
+> **Ogitarteko** merkir bókstaflega „það sem er á milli brauðsneiða“. Orðið er sett saman úr *ogi* (brauð), *arte* (á milli) og *-ko*. Á baskneskum börum eru þessar samlokur gjarnan úr góðu brauði og með ríkulegri fyllingu.
 
-## Týpískar fyllingar
+## Algengar fyllingar
 
-Þetta eru algengustu fyllingar sem þú munt sjá á barborði:
+Þessar fyllingar sérðu oft á matseðlinum á töflunni yfir barborðinu.
 
 | Baskneska | Íslenska |
 |---|---|
-| *tortilla* | Spænskur omlettur |
-| *txistorra* | txistorra |
-| *txorizoa* | chorizo |
+| *tortilla* | kartöflueggjakaka |
+| *txistorra* | txistorra-pylsa |
+| *txorizoa* | chorizo-pylsa |
 | *gazta* | ostur |
 | *urdaiazpikoa* | skinka |
 | *antxoa* | ansjósa |
-| *atuna* | tuna |
-| *gilda* | gilda (ankóví + chili pipar + ólíf) |
+| *atuna* | túnfiskur |
+| *gilda* | gilda (ansjósa, chilipipar og ólífa á pinna) |
 
-## Hvernig á að setja saman fyrirskipun
+## Að setja saman pöntun
 
-Formúlan er: **lýsandi + sniði + bat (mesedez )**.
+Algengt mynstur er **fylling + tegund réttar + bat (mesedez)**. Heiti fyllingarinnar kemur þá fyrst.
 
-- *Tortilla **pintxo bat**, mesedez, * — A tortilla pintxo vinsamlegast.
-- *Gazta **ogitartekoa**, mesedez. * — Östsendvix, endilega.
-- *Txistorra **razio bat** hartuko dugu. * — Við fáum hlutann af txistorra.
-- *Ogitarteko **mistoa**, mesedez. * — Hönn og ost smjöskul, vinsamlegast.
+- *Tortilla **pintxo bat**, mesedez.* — Eitt pintxo með kartöflueggjaköku, takk.
+- *Gazta **ogitartekoa**, mesedez.* — Ostasamloku, takk.
+- *Txistorra **razio bat** hartuko dugu.* — Við ætlum að fá einn skammt af txistorra-pylsu.
+- *Ogitarteko **mistoa**, mesedez.* — Skinku- og ostasamloku, takk.
 
-> Þegar þú pantað að deila, notarðu **dugu**("við höfum / við erum með") eða**hartuko dugu** ("við munum hafa"). Í hópi er mjög algengt að panta nokkrar porsjónir fyrir alla.
+> Ef þú pantar fyrir hópinn geturðu notað **dugu** („við höfum“ eða „við fáum okkur“) eða **hartuko dugu** („við ætlum að fá“). Það er algengt að panta nokkra skammta og deila þeim.
 
-## Breytingar og þínir
+## Afbrigði og blæbrigði
 
-- **handia**— stór /**txikia** — lítið:
+- **handia** — stór / **txikia** — lítill:
   - *Garagardo handia* — stór bjór
-  - *Kafe txikia* — smá kaffi (litla bikar)
-- **hotza**— kaldur /**beroa** — heitur:
-  - *Ogitarteko beroa* — heitur sendvíg (grillaður)
-- **eta... ** — og... (til að bæta við einhverju):
-  - *Tortilla pintxoa **eta** ardo gorri bat* — tortilla pintxo og rauðvínið
+  - *Kafe txikia* — lítill kaffibolli
+- **hotza** — kaldur / **beroa** — heitur:
+  - *Ogitarteko beroa* — heit samloka (grilluð)
+- **eta...** — og … (til að bæta einhverju við):
+  - *Tortilla pintxoa **eta** ardo gorri bat* — eitt pintxo með kartöflueggjaköku og glas af rauðvíni
 
-## Borð við vini
+## Með vinum við borðið
 
-> — *Zer hartuko dugu?* — Hvað erum við að fá?
+> — *Zer hartuko dugu?* — Hvað ætlum við að fá okkur?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat, * — Fyrir mig, tortilla pintxo og smá bjór.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Fyrir mig eitt pintxo með kartöflueggjaköku og lítið glas af kranabjór.
 >
-> — *Eta zuretzat?* Og fyrir þig?
+> — *Eta zuretzat?* — Og fyrir þig?
 >
-> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — Ég vil fá part af ost og rauðvín.
+> — *Nik gazta razio bat eta ardo gorri bat hartuko ditut.* — Ég ætla að fá skammt af osti og glas af rauðvíni.
 >
-> — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* Ég vil fá samanbundið máltíð: egg, chorizo, og franskar kartöflur.
+> — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Fyrir mig egg með chorizo-pylsu og frönskum kartöflum.
 >
-> — *Bale, hiru eskaera dira. * — OK, það eru þrjár pöntun.
+> — *Bale, hiru eskaera dira.* — Allt í lagi, þá eru þetta þrjár pantanir.
 
-## Greiðslur
+## Að borga
 
-- **Pagatzera! ** — Það er kominn tími til að borga!
-- **Niri tokatzen zait. ** — Það er mín röðin.
-- **Nik gonbidatzen zaitut.** Ég er að lækna þig.
-- **Erdibana. ** — Við skulum fara hálf / 5050. (að deila)
+- **Pagatzera!** — Borgum!
+- **Niri tokatzen zait.** — Það er komið að mér að borga.
+- **Nik gonbidatzen zaitut.** — Ég býð þér.
+- **Erdibana.** — Skiptum reikningnum til helminga.
 
-> **Cultural note:**pintxos are an especially strong tradition in San Sebastián, Bilbao, and Pamplona. Each bar usually has a house specialty. The custom of**poteo** consists of going from bar to bar having a pintxo and a drink in each one — a very social and very Basque tradition.
+> **Menning.** Það er sterk *pintxo*-hefð í Donostia, Bilbao og Iruñea. Hver bar á yfirleitt sinn sérrétt. Í **poteo** fer fólk saman á milli bara og fær sér einn *pintxo* og drykk á hverjum stað.

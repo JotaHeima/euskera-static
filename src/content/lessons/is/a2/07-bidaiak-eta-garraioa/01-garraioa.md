@@ -90,47 +90,47 @@ exercises:
     es: á hjóli
 ---
 
-Ferðahaldurinn byrjar. Fyrsta stöðva: **meðferðaraðili ** og verfin til að nota þau. Með hljóðfæra *-z* sem þú þekkir þegar frá A1, er það bara viðauka að segja "við lest" eða "við hjól".
+Í þessum kafla lærirðu að tala um ferðalög. Við byrjum á **farartækjum** og sögnum sem tengjast samgöngum. Með endingunni *-z* sem þú þekkir frá A1-stigi geturðu sagt „með lest“ eða „á hjóli“.
 
-## CategoryName
+## Farartæki
 
-| Íslenska | Baskneska | "Við".. (tækið) |
+| Íslenska | Baskneska | Ferðamáti með *-z* |
 |---|---|---|
-| Lestin | *trena* | *trenez* |
-| Rútan | *autobusa* | *autobusez* |
-| Flugvélin | *hegazkina* | *hegazkinez* |
-| Báturinn | *itsasontzia* | *itsasontziz* |
-| Bíllinn | *kotxea / autoa* | *kotxez / autoz* |
-| Hjólið | *bizikleta* | *bizikletaz* |
-| Á fæti | — | *oinez* |
+| Lest | *trena* | *trenez* |
+| Strætisvagn / rúta | *autobusa* | *autobusez* |
+| Flugvél | *hegazkina* | *hegazkinez* |
+| Skip | *itsasontzia* | *itsasontziz* |
+| Bíll | *kotxea / autoa* | *kotxez / autoz* |
+| Reiðhjól | *bizikleta* | *bizikletaz* |
+| Gangandi | — | *oinez* |
 
-## Staðirnir
+## Staðir sem tengjast samgöngum
 
 | Íslenska | Baskneska |
 |---|---|
-| Stöð (þrótt/bíl) | *(tren-/autobus-)geltokia* |
-| Flugvöllurinn | *aireportua* |
-| Gáttin | *portua* |
-| Leigubílstúkan | *taxi-geltokia* |
-| Vegurinn | *errepidea* |
+| Lestar- eða rútustöð | *(tren-/autobus-)geltokia* |
+| Flugvöllur | *aireportua* |
+| Höfn | *portua* |
+| Leigubílastæði | *taxi-geltokia* |
+| Vegur | *errepidea* |
 
-## Ferða sögn
+## Sagnir sem tengjast ferðalögum
 
-> *Trena **hartu** dut.* — Ég hef tekið lestina.
+> *Trena **hartu** dut.* — Ég tók lestina.
 >
-> *Autobusa **galdu** dugu!* — Við höfum misst af rútu!
+> *Autobusa **galdu** dugu!* — Við misstum af vagninum!
 >
-> *Hegazkina berandu **atera da**.* — Vélin er farin seint.
+> *Hegazkina berandu **atera da**.* — Flugvélin fór seint af stað.
 >
 > *Trena Gasteizen **gelditzen da**.* — Lestin stoppar í Vitoria.
 >
-> *Bidaiariak trenera **igo dira**.* — Farþegarnir eru komnir um borð í lestina.
+> *Bidaiariak trenera **igo dira**.* — Farþegarnir fóru um borð í lestina.
 >
-> *Donostian **jaitsiko gara**.* — Við munum stíga niður í Donostia.
+> *Donostian **jaitsiko gara**.* — Við förum út í Donostia.
 
-*Igo* (til að komast á fætur og upp) *jaitsi* (til að komast af/fara niður) eru lyklaparin: *trenera igo* (til að komast um borð í lestina), *trenetik jaitsi* (til að komast úr lestinni). Athugaðu tilfellin.: **-ra** til að fá ON, **-tik** Til að fá F.
+*Igo* merkir „fara upp í“ og *jaitsi* „fara niður úr“. Í *trenera igo* („fara upp í lestina“) sýnir **-ra** hvert farið er. Í *trenetik jaitsi* („fara úr lestinni“) sýnir **-tik** hvaðan farið er.
 
-## Hvernig hefurðu það?
+## Hvernig ferðastu?
 
 > *— **Nola joaten zara** lanera?*
 >
@@ -138,4 +138,4 @@ Ferðahaldurinn byrjar. Fyrsta stöðva: **meðferðaraðili ** og verfin til a�
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Athugasemd:** Í Baskalandi hefur lestin hér um slóðir alltaf verið *topoa* (milli "mole" Donostia og Hendaia, því það fer neðanjarðar) og *Euskotren* Tengir ströndina. *«topoa hartuko dugu»*Þú veist hvað það þũðir, litla græna lestin.
+> **Menning:** Úthverfalestin milli Donostia og Hendaia er kölluð *topoa* („moldvarpan“) því hún fer að hluta um jarðgöng. Euskotren tengir saman bæi við ströndina. *Topoa hartuko dugu* merkir „við tökum þessa lest“.

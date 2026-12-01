@@ -17,43 +17,43 @@ exercises:
   prompt: '"Etxera joan naiz" þýðir...'
   options:
   - Ég er að fara heim
-  - Ég er kominn heim
-  - Ég kem heim
+  - Ég hef farið heim
+  - Ég mun koma heim
   - Ég er heima
   answer: 1
-  explanation: '"Joan" + "naiz" án -tzen merkir nýlega fortíð: "Ég er farinn". Áfangastaðurinn tekur -ra: *etxera* (til húss / heim).'
+  explanation: '*Joan* með *naiz* er nýliðin tíð. Áfangastaðurinn tekur „-ra“, eins og *etxera* (heim).'
 - id: ex-03-jn-mc2
   type: multiple-choice
-  prompt: Af hverju notar joan aðstoðarmanninn naiz en ekki dut?
+  prompt: Af hverju tekur „joan“ hjálparsögnina „naiz“ í stað „dut“?
   options:
-  - Því hún byrjar á J
-  - Því það er óþrífandi verb (það tekur ekki hlut)
-  - Því það er óreglulegt verbi.
-  - Því þetta er fyrsta samsetningargildi
+  - Af því að orðið byrjar á j
+  - Af því að það er áhrifslaus sögn án andlags
+  - Af því að það er óregluleg sögn
+  - Af því að sögnin fylgir fyrstu beygingu
   answer: 1
-  explanation: Orðorð án hlut (að fara, koma, vakna...) taka izan (naiz/zara/da). Þeir sem hafa hlut telja ukan (dut/duzu/du ).
+  explanation: Sagnir án andlags, eins og að fara, koma og vakna, taka *izan* (*naiz, zara, da*). Sagnir með andlagi taka *ukan* (*dut, duzu, du*).
 - id: ex-03-jn-mc3
   type: multiple-choice
-  prompt: Þú vilt segja "Maialen er seinn". Hvernig segirðu það?
+  prompt: Hvernig segirðu „Maialen kom seint“?
   options:
   - Maialenek berandu etorri du
   - Maialen berandu etorri da
   - Maialen berandu etorri du
   - Maialenek berandu etorri da
   answer: 1
-  explanation: '*Etorri* (að koma) er óþægilegt: það tekur *izan*. "Hún" → *da*Án þess að -k Ástæðan: *Maialen berandu etorri da*.'
+  explanation: '*Etorri* („að koma“) er áhrifslaus sögn og tekur *izan*. Frumlagið *Maialen* stendur án „-k“ og hjálparsögnin er *da* í *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: Ég vaknaði seint. Berandu esnatu ___.
+  prompt: Ég vaknaði seint = Berandu esnatu ___.
   answers:
   - naiz
-  explanation: '" Esnatu " (til að vakna) er óþreifanlegt: það tekur izan; "I" → *naiz*.'
+  explanation: '*Esnatu* („að vakna“) er áhrifslaus sögn sem tekur *izan*. Með „ég“ heitir hjálparsögnin *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
   prompt: Þeir hafa farið í bíó = Zinera joan ___.
   answers:
   - dira
-  explanation: '"Joan" tekur izan"þeir" → *dira*Niðurstaða: *haiek zinera joan dira*.'
+  explanation: '*Joan* tekur *izan*. Frumlagið *haiek* („þau“) tekur *dira*, eins og í *haiek zinera joan dira*.'
 - id: ex-03-jn-fc
   type: flashcards
   cards:
@@ -93,96 +93,96 @@ exercises:
     es: Ég hef verið
 ---
 
-**Intransitive verbs**are those that**don't take an object**: you don't *wake something up* or *go something* — you simply *wake up*, *go*, *come*. In Basque, these verbs use the auxiliary **izan** (naiz, zara, da…). In the recent past, the formula is:
+**Áhrifslausar sagnir** taka ekkert beint andlag. Þetta eru til dæmis sagnir eins og að vakna, fara og koma. Á basknesku taka þær hjálparsögnina **izan** (*naiz, zara, da* …). Í nýliðinni tíð notarðu eftirfarandi mynstur.
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
-## Lykilskýrslan: NOR vs NOR-NORK
+## Munurinn á NOR og NOR-NORK
 
-Þetta er **grundvallarreglan** baska og helsta erfiðleikinn við þessa einingu:
+Hjálparsögnin fer eftir því hvort aðalsögnin tekur andlag.
 
-| Týp | Takur hlut | Hjálparsögn | Dæmi |
+| Tegund sagnar | Tekur andlag | Hjálparsögn | Dæmi |
 |---|---|---|---|
-| Ófærslegar (NOR) | Nei, ekki | *izan* (naiz/zara/da…) | *joan naiz* (Ég er farin) |
-| Umsats (NOR-NORK) | Já, já | *ukan* (dut/duzu/du…) | *jan dut* (Ég hef borðað eitthvað) |
+| Áhrifslaus sögn (NOR) | Nei | *izan* (naiz/zara/da…) | *joan naiz* (ég hef farið) |
+| Áhrifssögn (NOR-NORK) | Já | *ukan* (dut/duzu/du…) | *jan dut* (ég hef borðað eitthvað) |
 
-> **Gæða ráð:** ef þú getur spurt "hvað?" eftir verkið (hvað hef ég borðað? hvað hef ég séð?), er það yfirgangsmikil og tekur *dut*. Ef þú getur ekki ("hvað hef ég farið?" virkar ekki), er það óviðgangsmikil og tekur *naiz*.
+> Ef þú getur spurt „hvað?“ um verknaðinn, eins og „hvað borðaði ég?“ eða „hvað sá ég?“, tekur sögnin oft *dut*. Sögnin *joan* („að fara“) tekur *naiz*. Spurningin „hvað fór ég?“ á ekki við.
 
-## Grunnleg óþreifanlegar gerðir
+## Algengar áhrifslausar sagnir
 
-| Þátttakendur | Ég hef... | Íslenska |
+| Grunnmynd | Nýliðin tíð með „ég“ | Íslenska |
 |---|---|---|
 | *joan* | **joan naiz** | Ég hef farið |
 | *etorri* | **etorri naiz** | Ég er komin/kominn |
 | *ibili* | **ibili naiz** | Ég hef gengið / ég hef verið á ferðinni |
 | *sartu* | **sartu naiz** | Ég hef farið inn |
-| *atera* | **atera naiz** | Ég hef farið / farið út |
+| *atera* | **atera naiz** | Ég hef farið út |
 | *igo* | **igo naiz** | Ég hef farið upp |
 | *jaitsi* | **jaitsi naiz** | Ég hef farið niður |
-| *itzuli* | **itzuli naiz** | Ég er kominn aftur |
-| *bueltatu* | **bueltatu naiz** | Ég er kominn aftur (flokka) |
-| *iritsi* | **iritsi naiz** | Ég er kominn |
-| *esnatu* | **esnatu naiz** | Ég er vöknuð/vaknaður |
+| *itzuli* | **itzuli naiz** | Ég er komin eða kominn aftur |
+| *bueltatu* | **bueltatu naiz** | Ég er komin eða kominn aftur (talmál) |
+| *iritsi* | **iritsi naiz** | Ég er komin eða kominn á áfangastað |
+| *esnatu* | **esnatu naiz** | Ég hef vaknað |
 | *jaiki* | **jaiki naiz** | Ég er farin/farinn á fætur |
 | *altxatu* | **altxatu naiz** | Ég er farin/farinn á fætur |
 | *dutxatu* | **dutxatu naiz** | Ég hef farið í sturtu |
 | *jantzi* | **jantzi naiz** | Ég er búin/búinn að klæða mig |
-| *oheratu* | **oheratu naiz** | Ég er farin/farinn að hátta |
+| *oheratu* | **oheratu naiz** | Ég hef farið að hátta |
 | *lokartu* | **lokartu naiz** | Ég hef sofnað |
 | *erori* | **erori naiz** | Ég hef dottið |
 | *eseri* | **eseri naiz** | Ég hef sest niður |
 | *gaixotu* | **gaixotu naiz** | Ég hef veikst |
 | *egon* | **egon naiz** | Ég hef verið |
 
-## Fullur samsetningur
+## Beyging í öllum persónum
 
-Með *joan* (að fara):
+Hér er beyging *joan* („að fara“).
 
-| Símæli | Formið | Íslenska |
+| Fornafn | Sagnmynd | Íslenska |
 |---|---|---|
 | Ni | **joan naiz** | Ég hef farið |
-| Zu | **joan zara** | Þú ert farinn |
-| Hura | **joan da** | Hann er farinn. |
-| Gu | **joan gara** | Við erum farnir |
-| Zuek | **joan zarete** | Þú (pl.) hefur farið |
-| Haiek | **joan dira** | Þeir eru farnir |
+| Zu | **joan zara** | Þú hefur farið |
+| Hura | **joan da** | Hann eða hún hefur farið |
+| Gu | **joan gara** | Við höfum farið |
+| Zuek | **joan zarete** | Þið hafið farið |
+| Haiek | **joan dira** | Þau hafa farið |
 
-> Fullnævnir hér eru ** án -k** (þeir fara með NOR, ekki NORK): *ni*, ekki *nik*; *Maialen*, ekki *Maialenek*. Í þessu mynstri eru eigin nafnorð notaðir eins og þeir eru: *Egoitz etorri da* (Egoitz er kominn), *Maialen joan da* (Maialen er farið).
+> Frumlag áhrifslausrar sagnar stendur í NOR-falli. Berðu saman *ni* og *nik*, eða *Maialen* og *Maialenek*. Sérnafn stendur óbreytt, eins og í *Egoitz etorri da* (Egoitz er kominn) og *Maialen joan da* (Maialen er farin).
 
-## Samræmi milli mála
+## Samanburður
 
-| Ófærslegar (NAIZ) | Umsats (DUT) |
+| Áhrifslaus sögn (NAIZ) | Áhrifssögn (DUT) |
 |---|---|
-| *joan naiz* (Ég er farin) | *eraman dut* (ég hef borið/tekið) |
-| *etorri naiz* (Ég er kominn) | *ekarri dut* (Ég hef borist) |
-| *esnatu naiz* (Ég er vakinn) | *esnatu dut umea* (Ég vaknaði barnið) |
-| *jaiki naiz* (Ég er kominn upp) | *jaso dut* (Ég hef tekið upp) |
+| *joan naiz* (ég hef farið) | *eraman dut* (ég hef tekið með mér) |
+| *etorri naiz* (ég er komin eða kominn) | *ekarri dut* (ég hef komið með) |
+| *esnatu naiz* (ég hef vaknað) | *esnatu dut umea* (ég hef vakið barnið) |
+| *jaiki naiz* (ég hef farið á fætur) | *jaso dut* (ég hef lyft) |
 
-> Sum verbi geta verið óþarfi **eða** þarfi eftir samhengi: *esnatzen naiz* = ég vakna; *umea esnatu dut* = ég hef vaknað barnið. Á A1 stigi, einbeita þér að algengustu parið.
+> Sumar sagnir geta verið bæði áhrifssagnir og áhrifslausar sagnir. *Esnatzen naiz* merkir „ég vakna“ og *umea esnatu dut* merkir „ég hef vakið barnið“. Lærðu algengustu sagnirnar með hjálparsögninni sem fylgir.
 
-## Týpískar setningar
+## Algengar setningar
 
 - *Goizeko zazpietan esnatu naiz.* — Ég vaknaði klukkan sjö á morgnana.
-- *Lanera autobusez joan naiz. * — Ég fór í rútu til vinnu.
-- *Etxera oinez etorri naiz.* Ég kom heim gangandi.
-- *Egoitz berandu jaiki da gaur.* — Egoitz vaknaði seint í dag.
-- *Gu zinera joan gara. * — Við erum farnir í bíó.
-- *Haiek tabernan egon dira.* — Þeir hafa verið á bar.
+- *Lanera autobusez joan naiz.* — Ég fór með rútu í vinnuna.
+- *Etxera oinez etorri naiz.* — Ég kom heim gangandi.
+- *Egoitz berandu jaiki da gaur.* — Egoitz fór seint á fætur í dag.
+- *Gu zinera joan gara.* — Við fórum í bíó.
+- *Haiek tabernan egon dira.* — Þau hafa verið á barnum.
 
-## Neikning
+## Neitun
 
-> *Ez naiz lanera joan.* Ég er ekki kominn í vinnuna.
+> *Ez naiz lanera joan.* — Ég hef ekki farið í vinnuna.
 >
-> *Ez da etorri. * — Hann/hún er ekki kominn.
+> *Ez da etorri.* — Hann eða hún kom ekki.
 >
-> *Ez gara goiz esnatu. * — Við erum ekki vakin snemma.
+> *Ez gara goiz esnatu.* — Við vöknuðum ekki snemma.
 
-## Miní-viðræður
+## Stutt samtal
 
 > *— Gaur zer egin duzu?*
 >
-> *— Goizean kiroldegira **joan naiz**, gero etxera **etorri naiz**eta lasai-lasai**bazkaldu dut**. Arratsaldean lagun batekin **egon naiz**.*
+> *— Goizean kiroldegira **joan naiz**, gero etxera **etorri naiz** eta lasai-lasai **bazkaldu dut**. Arratsaldean lagun batekin **egon naiz**.*
 
-Athugið hvernig aðstoðarverkin breytast milli verba: *joan **naiz*** (ófærð) vs *bazkaldu **dut*** (þétt). Það er stöðug koreografi baska.
+Taktu eftir hjálparsögnunum í *joan **naiz*** (áhrifslaus sögn) og *bazkaldu **dut*** (áhrifssögn).
 
-> **Til að gera það fest:**minnast "joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz"eins og blokk.**NAIZ**Hinn liðsmaður.jan, edan, ikusi, hartu, egin, erosi... nær allir falla í**DUT** Liðið.
+> Lærðu sagnir með hjálparsögninni **NAIZ** saman, til dæmis *joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz*. Sagnir á borð við *jan, edan, ikusi, hartu, egin, erosi* taka **DUT**.

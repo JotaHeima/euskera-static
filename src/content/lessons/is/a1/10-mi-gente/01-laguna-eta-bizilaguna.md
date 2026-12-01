@@ -27,30 +27,30 @@ exercises:
     es: koadrila / vinahópur
 - id: ex-10-01-mc1
   type: multiple-choice
-  prompt: Hver er "bizilaguna" þinn?
+  prompt: Hver er *bizilaguna* þinn?
   options:
   - Bróðir þinn
-  - Stjóra þín
+  - Yfirmaður þinn
   - Nágranninn þinn
   - Kennarinn þinn
   answer: 2
-  explanation: '" Bizi " (að búa) + " laguna " (félaga) = "lífandi félagi" → nágran (í byggingu eða hverfinu).'
+  explanation: '*Bizi* merkir „að búa“ og *laguna* merkir „félagi“. Saman mynda þau *bizilaguna*, það er nágranni í húsinu eða hverfinu.'
 - id: ex-10-01-mc2
   type: multiple-choice
-  prompt: '"Lankidea" er gert af...'
+  prompt: Úr hvaða hlutum er *lankidea* myndað?
   options:
-  - lan (starf) + kide (samfélag)
-  - lan (starf) + hugmynd (hugmynd)
+  - lan (vinna) + kide (félagi)
+  - lan (vinna) + idea (hugmynd)
   - la + nike (heppni)
-  - lan (þús) + kide (tilhlutfall)
+  - lan (mikið) + kide (ættingi)
   answer: 0
-  explanation: '"Lan" (starf) + "kide" (liðsmaður/félaga) = "starfélagi".'
+  explanation: '*Lan* („vinna“) og *kide* („félagi“) mynda orðið *lankidea*, „vinnufélagi“.'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: koadrila = nire ___ mín.
+  prompt: „Vinahópurinn minn“ = nire ___.
   answers:
   - koadrila
-  explanation: '"Koadrila" er lánorð frá spænsku "quadrilla", og í Baska landi er það aðalhlutverki félagslífsins.'
+  explanation: '*Koadrila* er tökuorð úr spænsku (*cuadrilla*). Fastir vinahópar gegna mikilvægu hlutverki í félagslífi Baskalands.'
 - id: ex-10-01-fc
   type: flashcards
   cards:
@@ -84,47 +84,47 @@ exercises:
     es: vinahópur unga fólksins
 ---
 
-In this unit we focus on the people around you: **bizilagunak**(neighbors),**lagunak**(friends), people from work and from class. Basque has precise words to distinguish these types of relationships, and many share the suffix**`-kide`** ("companion/member").
+Í þessum kafla lærirðu að tala um fólkið í kringum þig, til dæmis **bizilagunak** (nágranna), **lagunak** (vini), samstarfsfólk og bekkjarfélaga. Mörg basknesk orð um tengsl fólks enda á **`-kide`**, sem merkir „félagi“ eða „meðlimur“.
 
 ## Lykilorð
 
-| Baskneska | Íslenska | Hvernig samband |
+| Baskneska | Íslenska | Tengsl |
 |---|---|---|
-| *laguna* | vinur | persónulegt traust |
-| *lagun mina* | náinn vinur | hámarks treyst |
-| *bizilaguna* | nágranni | deilir húsnæði / inngangi |
+| *laguna* | vinur | náin persónuleg tengsl |
+| *lagun mina* | náinn vinur | vinur sem þú treystir mjög vel |
+| *bizilaguna* | nágranni | býr í sama húsi eða stigagangi |
 | *auzokidea* | nágranni | úr nágrenninu |
-| *ikaskidea* | bekkjarfélagi | euskaltegi, framhaldsskóli, háskóla |
-| *lankidea* | samstarfsmaður | úr skrifstofunni |
-| *ezaguna* | kunningi | Þú þekkir þá en ekki vel |
-| *ezezaguna* | ókunnug manneskja | Þú þekkir þá ekki. |
+| *ikaskidea* | bekkjarfélagi | í baskneskuskóla (*euskaltegi*), framhaldsskóla eða háskóla |
+| *lankidea* | samstarfsmaður | á vinnustaðnum |
+| *ezaguna* | kunningi | einhver sem þú þekkir lauslega |
+| *ezezaguna* | ókunnug manneskja | einhver sem þú þekkir ekki |
 
-## -kide eftirfylgni
+## Endingin -kide
 
-Mjög frágangur á baska. Það þýðir "aðili/félaga":
+Endingin er algeng í baskneskri orðmyndun og merkir „félagi“ eða „meðlimur“:
 
-- **ikaskidea** = *ikas - * (til rannsókna) + *kide* → námsfélagi
+- **ikaskidea** = *ikas-* (að læra) + *kide* → námsfélagi
 - **lankidea** = *lan* (starf) + *kide* → samstarfsmaður
-- **bikotekidea** = *bikote* (par) + *kide* → félagi (í par)
-- **bizikide** = *bizi* (íbúð) + *kide* → heimilisfélagi
-- **pisukidea** = *pisu* (íbúð/íbúð) + *kide* → íbúðarfélagi / herbergi
+- **bikotekidea** = *bikote* (par) + *kide* → maki
+- **bizikide** = *bizi* (að búa) + *kide* → heimilisfélagi
+- **pisukidea** = *pisu* (íbúð) + *kide* → íbúðarfélagi
 
-> Ef þú getur ekki munað ákveðið orð, *X-kidea* virkar sem neyðarlausn: "liðsmaður/félagi hópsins X".
+> Ef þú manst ekki tiltekið orð getur *X-kidea* komið að gagni: „félagi í hópi X“.
 
-## Bizilaguna vs auzokidea
+## Munurinn á *bizilaguna* og *auzokidea*
 
-Báðir þýða "nákvæm", en það er smá nuans:
+Bæði orðin merkja „nágranni“, en áherslan er ólík:
 
-- **bizilaguna** → einhver sem býr í sama húsinu / inngangi. Þú sérð þá í lyftinu, á trappunum.
-- **auzokidea** → nágrann úr hverfinu, í víðara merkingu.
+- **bizilaguna** → einhver sem býr í sama húsi eða stigagangi og þú. Þið hittist til dæmis í lyftunni eða stiganum.
+- **auzokidea** → einhver úr hverfinu í víðari merkingu.
 
-Í daglegu samtali eru þau notaðir saman en í formlegum samhengi (fundir félags húsveitenda, tilkynningar á inngöngu byggingar) er **bizilaguna** oftast notað.
+Í daglegu tali skarast merkingarnar. Á húsfundum og í tilkynningum í stigaganginum sérðu oftar **bizilaguna**.
 
-## Koadrila — meira en einungis hópur vini
+## *Koadrila* — fastur vinahópur
 
-**koadrila** er félagsleg stofnun sem einkennir Baska-land: náin vinarhópur sem myndast yfirleitt á unglingsáratíma og verður haldið uppi í áratugi.
+**Koadrila** er rótgróið fyrirbæri í Baskalandi. Vinahópurinn myndast gjarnan á unglingsárunum og heldur saman áratugum saman.
 
-- **Nire koadrilarekin afaltzera noa.** Ég ætla að borða með mínum koadrila.
-- **Bera nire koadrilakidea da.** — Hann/hon er meðlimur í mínum koadrila.
+- **Nire koadrilarekin afaltzera noa.** — Ég fer út að borða með vinahópnum mínum.
+- **Bera nire koadrilakidea da.** — Við erum í sama vinahópi.
 
-> **Cultural note:**the difference between "friends" and a "koadrila" is that the koadrila meets**regularly** (week in, week out), has its own rituals (Sunday lunch, town festivals, rounds at specific bars) and is often inherited: sons and daughters get to know each other and form their own koadrila, following their parents' one.
+> **Menning.** *Koadrila* er vinahópur sem hittist **reglulega** og á sér sínar hefðir, til dæmis að borða saman á sunnudögum, sækja bæjarhátíðir eða fara á sömu barina. Börn hópsins kynnast oft og mynda sinn eigin vinahóp.

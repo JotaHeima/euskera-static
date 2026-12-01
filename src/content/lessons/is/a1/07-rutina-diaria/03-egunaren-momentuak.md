@@ -21,31 +21,31 @@ exercises:
   - um hádegi
   - akkúrat núna
   answer: 1
-  explanation: '"Goiz" = morgun; með staðsetningu "-ean": "á morgnana".'
+  explanation: „Goiz“ merkir „morgunn“. Með staðarendingunni „-ean“ verður það „goizean“ (að morgni).
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: Þú vilt segja átta á morgnana. Hvernig segirðu það?
+  prompt: Hvernig segirðu „klukkan átta að morgni“?
   options:
   - zortziak goizean
   - goizeko zortziak
   - goiz zortziak
   - zortzi goizeko
   answer: 1
-  explanation: 'Til að tilgreina morgun/ síðdegis er dagsins hluti með fylgjunni " -(e)ko " settur fyrir tíma: *goizeko zortziak* ( átta á morgnana).'
+  explanation: Orðið fyrir hluta dags fær endinguna „-(e)ko“ og stendur á undan klukkustundinni, eins og *goizeko zortziak* (klukkan átta að morgni).
 - id: ex-03-em-fb1
   type: fill-in-blank
-  prompt: Um hádegi = ___ (fylltu í heildarkort).
+  prompt: Síðdegis = ___ (skrifaðu allt orðið).
   answers:
   - arratsaldean
   - Arratsaldean
-  explanation: '"Arratsalde" = síðdegis; með staðsetningu " -(e)an": *arratsaldean* (að síðdegis).'
+  explanation: „Arratsalde“ merkir „síðdegi“. Með staðarendingunni „-(e)an“ verður það *arratsaldean* („síðdegis“).
 - id: ex-03-em-fb2
   type: fill-in-blank
-  prompt: Núna á nótt = ___ (fylltu í heildarkort).
+  prompt: Að nóttu = ___ (skrifaðu allt orðið).
   answers:
   - gauean
   - Gauean
-  explanation: '"Gau" = nótt; með staðsetningu " -ean": *gauean*.'
+  explanation: „Gau“ merkir „nótt“. Með staðarendingunni „-ean“ verður það *gauean* („að nóttu“).
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
@@ -102,9 +102,9 @@ exercises:
     es: á morgun (næsta dag)
 ---
 
-Dagsins hluti í baskneska er með tveimur lykilviðræðum: **`-(e)an`**("í/á") og**`-(e)ko`** ("av") eftir því hvernig þú notar þá.
+Tvær endingar koma fyrir með hlutum sólarhringsins. **`-(e)an`** segir á hvaða hluta dags eitthvað gerist og **`-(e)ko`** tengir þann hluta við ákveðna klukkustund.
 
-## Orðstaða
+## Grunnorðin
 
 | Baskneska | Íslenska |
 |---|---|
@@ -114,11 +114,11 @@ Dagsins hluti í baskneska er með tveimur lykilviðræðum: **`-(e)an`**("í/á
 | *iluntzea* | rökkrið |
 | *gaua* | nóttin |
 
-## "Á morgnana / síðdegis" — staðsetning `-(e)an`
+## Almenn tímasetning með staðarendingunni `-(e)an`
 
-Til að segja hvenær (á hvaða tíma dagsins) eitthvað gerist, bæta **-(e)an** við ræturinn:
+Bættu **-(e)an** við stofninn til að segja á hvaða hluta dags eitthvað gerist.
 
-| Þegar | Baskneska |
+| Íslenska | Baskneska |
 |---|---|
 | að morgni | **goizean** |
 | um hádegi | **eguerdian** |
@@ -126,49 +126,49 @@ Til að segja hvenær (á hvaða tíma dagsins) eitthvað gerist, bæta **-(e)an
 | í rökkri | **iluntzean** |
 | að nóttu | **gauean** |
 
-> *Goizean kafea hartzen dut. * — Á morgnana er ég með kaffi.
+> *Goizean kafea hartzen dut.* — Á morgnana fæ ég mér kaffi.
 >
-> *Arratsaldean lagunekin egoten naiz. * — Á eftir hádegi er ég með vinum.
+> *Arratsaldean lagunekin egoten naiz.* — Síðdegis er ég með vinum mínum.
 >
-> *Gauean lo egiten dut. * — Á nóttunni sof ég.
+> *Gauean lo egiten dut.* — Á nóttunni sef ég.
 
-## "Á morgni / síðdegis" — eftirfylgjandi `-(e)ko`
+## Tími dags með klukkustund og endingunni `-(e)ko`
 
-Til að skýra **hvaða tíma dagsins er**, setur þú orðið með **-(e)ko** fyrir tímann:
+Til að skýra hvort klukkustundin sé að morgni, síðdegis eða að kvöldi seturðu orðið með **-(e)ko** á undan klukkustundinni.
 
-| Nákvæm tími | Baskneska |
+| Klukkan | Baskneska |
 |---|---|
-| 8 á morgnana | **goizeko zortziak** |
-| 12 á miðdegi | **eguerdiko hamabiak** |
-| 5 á eftir hádegi | **arratsaldeko bostak** |
-| 9 á nóttunni | **gaueko bederatziak** |
+| klukkan átta að morgni | **goizeko zortziak** |
+| klukkan tólf á hádegi | **eguerdiko hamabiak** |
+| klukkan fimm síðdegis | **arratsaldeko bostak** |
+| klukkan níu að kvöldi | **gaueko bederatziak** |
 
 > *Goizeko zazpietan esnatzen naiz.* — Ég vakna klukkan sjö á morgnana.
 >
-> *Arratsaldeko hirurak dira.* — Það er þrjú á eftirdegi.
+> *Arratsaldeko hirurak dira.* — Klukkan er þrjú síðdegis.
 
-## Grundleg tímamerki
+## Algeng tímaorð
 
-Þú kemur á þessa daglega:
+Þessi orð koma oft fyrir í daglegu tali.
 
 | Baskneska | Íslenska |
 |---|---|
 | *gaur* | í dag |
 | *atzo* | í gær |
 | *bihar* | á morgun (næsta dag) |
-| *etzi* | á hinn daginn |
+| *etzi* | á hinn, daginn eftir morgundaginn |
 | *orain* | núna |
 | *gero* | seinna, á eftir |
 | *lehen* | áður |
 
-> Athugasemdir: farðu vel með **bihar**("morgun", daginn eftir) og**goiza** ("morguninn"). Þetta eru tvö mismunandi orð, rétt eins og * "morgun" * og * "morgun" * á íslensku.
+> **Bihar** merkir „á morgun“, næsta dag. **Goiza** er morgunninn, hluti sólarhringsins.
 
-## Ég samanbreiði allt
+## Samsett dæmi
 
-> *Bihar goizean lanera joango naiz.* Ég ætla í vinnuna á morgun.
+> *Bihar goizean lanera joango naiz.* — Ég fer í vinnuna á morgun fyrir hádegi.
 >
-> *Atzo arratsaldean zinemara joan ginen.* Í gær síðdegis fórum við í bíó.
+> *Atzo arratsaldean zinemara joan ginen.* — Við fórum í bíó í gær síðdegis.
 >
-> *Gaur gaueko hamarretan afalduko dut.* Ég verð í kvöld kl. 22.
+> *Gaur gaueko hamarretan afalduko dut.* — Ég borða kvöldmat klukkan tíu í kvöld.
 
-> **Cultural note:** The Basque Country is famous for its *iluntze* — that time around dusk when groups of friends (*cuadrillas*) go out for a *poteo* (a round of small drinks). It's not the afternoon or the night: it's a time of day with its own identity.
+> **Menning.** *Iluntze* merkir rökkur. Um þetta leyti hittast vinahópar í Baskalandi oft í *poteo*, þar sem þeir ganga á milli bara og fá sér litla drykki.

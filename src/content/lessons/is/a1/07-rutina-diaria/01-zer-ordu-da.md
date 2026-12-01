@@ -20,33 +20,33 @@ exercises:
   - Hvenær vaknarðu?
   - Hvaðan ertu?
   answer: 1
-  explanation: '"Zer" = hvað; "ordu" = klukkustund; "da" = er.'
+  explanation: „Zer“ merkir „hvað“, „ordu“ merkir „klukkustund“ og „da“ merkir „er“. Spurningin er „Hvað er klukkan?“
 - id: ex-01-zod-mc2
   type: multiple-choice
-  prompt: Það er klukkan eitt.
+  prompt: Hvernig segirðu „Klukkan er eitt“?
   options:
   - Bata da
   - Ordu bata da
   - Bat da
   - Hamabiak dira
   answer: 1
-  explanation: 'klukkan er sérstakt: þú segir " ordu bata da" (singular, með greininni " -a ").'
+  explanation: Klukkan eitt er sögð í eintölu með greininum „-a“, í „ordu bata da“.
 - id: ex-01-zod-mc3
   type: multiple-choice
-  prompt: Klukkan er fimm, hvernig segirðu það?
+  prompt: Hvernig segirðu „Klukkan er fimm“?
   options:
   - Bost da
   - Bostak da
   - Bostak dira
   - Bost dira
   answer: 2
-  explanation: 'Frá klukkan tvö og framundan eru tímarnir á baska plural: "bostak dira " (orðabirgða: "þeir eru fimm").'
+  explanation: Frá klukkan tvö eru klukkustundirnar í fleirtölu. „Bostak dira“ merkir „klukkan er fimm“.
 - id: ex-01-zod-fb1
   type: fill-in-blank
-  prompt: Það er átta klukkan = Zortziak ___.
+  prompt: Klukkan er átta = Zortziak ___.
   answers:
   - dira
-  explanation: '" Dira " er 3. persónuspil í gerfi " izan ". Tímarnir (nema klukkan einn) eru fjölmenn.'
+  explanation: „Dira“ er þriðja persóna fleirtölu af „izan“. Klukkustundirnar eru í fleirtölu nema klukkan eitt.
 - id: ex-01-zod-fc
   type: flashcards
   cards:
@@ -80,19 +80,19 @@ exercises:
     es: klukkustund
 ---
 
-In Basque, the time is constructed with the verb **izan**(to be) and, except for 'one o'clock', the hour is always**in the plural**. Literally: *"they are the fives"*, *"they are the eights"*. It sounds strange at first, but the pattern is very regular.
+Þegar klukkan er sögð á basknesku er notuð sögnin **izan** („að vera“). Klukkustundin er **í fleirtölu** í öllum tilvikum nema þegar klukkan er eitt. Átta og fimm hljóma því bókstaflega eins og „átturnar“ og „fimmurnar“.
 
 ## Spurningin
 
-Til að spyrja klukkan notaðu **Zer ordu da? ** ("hver tími er?").
+Spurningin **Zer ordu da?** merkir „Hvað er klukkan?“
 
 > *— Zer ordu da?*
 >
-> * Zazpiak dira. * (Það er sjö klukkan.)
+> — *Zazpiak dira.* (Klukkan er sjö.)
 
-## Á klukkutíma
+## Heilar klukkustundir
 
-| Tíminn | Baskneska |
+| Klukkan | Baskneska |
 |---|---|
 | 1:00 | **Ordu bata da** |
 | 2:00 | **Ordu biak dira** |
@@ -107,17 +107,17 @@ Til að spyrja klukkan notaðu **Zer ordu da? ** ("hver tími er?").
 | 11:00 | **Hamaikak dira** |
 | 12:00 | **Hamabiak dira** |
 
-## Af hverju eru klukkan eitt og tvö sérstök
+## Klukkan eitt og tvö
 
-- **Ordu bata**(tíma) er** einangur **, svo þú segir það með **da**: *Ordu bata da*.
-- **Ordu biak** (two o'clock) also has *ordu* in front: on its own, *biak* can also mean "the two / both". This is the usual form in standard Basque (*batua*), although plain *biak* is accepted too. From three o'clock onwards, *ordu* is dropped: *hirurak*, *laurak*, *bostak*… (not *hiru orduak*).
+- **Ordu bata** (klukkan eitt) er í eintölu. Sögnin er því **da** í *Ordu bata da*.
+- Í **Ordu biak** (klukkan tvö) stendur *ordu* líka á undan tölunni. Orðið *biak* eitt og sér getur líka merkt „bæði“. *Ordu biak* er venjuleg mynd í staðalbasknesku (*batua*) og *biak* eitt og sér er einnig leyfilegt. Frá klukkan þrjú er *ordu* sleppt og sagt *hirurak*, *laurak*, *bostak* og svo framvegis. Myndin *hiru orduak* er röng.
 
-## `-ak` eftirfylgni
+## Endingin `-ak`
 
-Hvar kemur það **-ak** frá? Það er baska fjölmennisorð (þú sá það í *gurasoak*, *aiton-amonak*). Hér líka: *bost* (fimm) → *bostak* ("fimm") + *dira* ("er").
+**-ak** er fleirtöluending, eins og í *gurasoak* og *aiton-amonak*. *Bost* (fimm) verður *bostak* og tekur fleirtölusögnina *dira* („eru“).
 
-> **Note:** many people tell time using the 12-hour clock, just like in English. To distinguish between morning and afternoon, you just add *goizeko* (of the morning) or *arratsaldeko* (of the afternoon) before the time: *goizeko zortziak* (eight in the morning). We'll see this in lesson 3.
+> Margir miða við tólf tíma klukku. Til að skýra hvort átt er við morgun eða síðdegi er *goizeko* eða *arratsaldeko* sett fyrir framan klukkustundina, til dæmis *goizeko zortziak* (klukkan átta að morgni). Þú lærir meira um þetta í þriðju kennslustund.
 
 ## Æfing
 
-Horfðu á klukkuna í símanum núna og segiðu tímað hátt. Ef það er einni: *hamaikak dira*. Ef það er einn: *ordu bata da*. Gerðu þetta alla vikuna þegar þú horfir á klukkuna — það er besta leiðin til að gera hana sjálfvirka.
+Líttu á klukkuna í símanum og segðu tímann upphátt. Klukkan ellefu er *hamaikak dira* og klukkan eitt er *ordu bata da*. Prófaðu þetta næstu daga í hvert sinn sem þú lítur á klukkuna.

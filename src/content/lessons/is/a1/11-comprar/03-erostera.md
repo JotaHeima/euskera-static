@@ -14,38 +14,38 @@ covers:
 exercises:
 - id: ex-erostera-mc1
   type: multiple-choice
-  prompt: Hvernig væri að biðja um eitthvað venjulega í búð?
+  prompt: Hvernig biðurðu kurteislega um eitthvað í búð?
   options:
   - Eskerrik asko!
   - Jarriko al didazu kilo bat sagar, mesedez?
   - Agur!
   - Nor zara?
   answer: 1
-  explanation: '"Jarriko al didazu… mesedez?" = "Geturðu gefið mér..., vinsamlegast?" Höfðileg og algengur uppbygging.'
+  explanation: '*Jarriko al didazu… mesedez?* merkir „má ég fá …, takk?“ Þetta er algengt og kurteist orðalag.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" þýðir...'
   options:
-  - Ég skal taka það (ég er að kaupa það)
-  - Ég vil ekki hafa hann.
-  - Ertu með hana?
+  - Ég tek það (ég kaupi það)
+  - Ég vil það ekki
+  - Áttu það til?
   - Þetta er dýrt
   answer: 0
-  explanation: '*Hartuko dut* — framtíðar tíma af *hartu* (að taka). Það er notað til að staðfesta kaup.'
+  explanation: '*Hartuko dut* er framtíðarmynd af *hartu* („að taka“). Þannig staðfestirðu að þú ætlir að kaupa vöruna.'
 - id: ex-erostera-fb1
   type: fill-in-blank
-  prompt: 'Til að spyrja um sinn: "Hver er síðasti, vinsamlegast?" → ___, mesedez?'
+  prompt: „Hver er síðastur í röðinni?“ → ___, mesedez?
   answers:
   - Azkena
   - azkena
-  explanation: '*Azkena, mesedez? * er alþjóðleg formúla til að spyrja hver er síðasti í röð.'
+  explanation: '*Azkena, mesedez?* er venjuleg spurning til að finna síðasta manneskjuna í röðinni.'
 - id: ex-erostera-fb2
   type: fill-in-blank
-  prompt: 'Verslunarmaður: "Einnhverju öðru?" á baska = "___?"'
+  prompt: Afgreiðslufólkið spyr „eitthvað fleira?“ Á basknesku er það „___?“
   answers:
   - Besterik
   - besterik
-  explanation: '*Besterik? * eða *Besterik nahi duzu? * — "eitthvað annað?" / "viltu eitthvað annað?"'
+  explanation: '*Besterik?* merkir „eitthvað fleira?“ og *Besterik nahi duzu?* merkir „viltu eitthvað fleira?“'
 - id: ex-erostera-fc
   type: flashcards
   cards:
@@ -71,47 +71,47 @@ exercises:
     es: Sömuleiðis! (svar við þökk)
 ---
 
-Í þessari námskeið er kennt um orðalag sem eru endurteknir í versluninni.
+Hér lærirðu setningar sem þú heyrir oft í verslunum. Fjórar eða fimm þeirra duga þér við flestar aðstæður.
 
-## Þvert á Ritual
+## Að bíða eftir röðinni
 
-Í smærri verslunum eru menn skiptir á. Grunnformulinn er:
+Í litlum verslunum bíða allir eftir röðinni. Þegar þú kemur inn geturðu spurt:
 
-- **Azkena, mesedez?** Hver er síðasti, vinsamlegast?
+- **Azkena, mesedez?** — Hver er síðastur í röðinni?
 
-Þegar þínur er kominn á sinn munu þeir segja:
+Þegar kemur að þér segir afgreiðslufólkið til dæmis:
 
 - **Zer nahi duzu?** — Hvað viltu?
-- **Esan!** Sagðu mér það!
+- **Esan!** — Hvað má bjóða þér?
 
-## Bið um það sem þú vilt
+## Að biðja um það sem þig vantar
 
-Þrír algengar leiðir, frá meira samræmdum til venjulegri:
+Þú getur beðið beint, mýkt beiðnina eða staðfest valið:
 
-| Baskneska | Íslenska | Tón |
+| Baskneska | Íslenska | Notkun |
 |---|---|---|
-| **Eman kilo bat sagar, mesedez.** | Gefðu mér kilo epli, endilega. | beina, hlutlaus |
-| **Jarriko al didazu kilo bat sagar?** | Geturðu gefið mér kilo epli? | venjulegt (framtíðarþræði + venjulegt) |
-| **Hartuko dut kilo bat sagar.** | Ég tek kilo af eplum. | staðfesting val |
+| **Eman kilo bat sagar, mesedez.** | Láttu mig fá kíló af eplum, takk. | bein beiðni |
+| **Jarriko al didazu kilo bat sagar?** | Get ég fengið kíló af eplum? | kurteis beiðni (framtíðarmynd) |
+| **Hartuko dut kilo bat sagar.** | Ég tek kíló af eplum. | staðfestir valið |
 
-> *-Ko / -go* er framtíðarþröggumerkjan: *jarri → jarriko*, *hartu → hartuko*, sem er mjög oft notað til að mýkja beiðni.
+> Endingarnar *-ko / -go* mynda framtíð: *jarri → jarriko*, *hartu → hartuko*. Framtíðarmyndin er oft notuð til að mýkja beiðni.
 
-## Spurnir verslunarmannsins
+## Spurningar afgreiðslufólks
 
-- **Nolakoa nahi duzu? ** — Hvaða tegund vilt þú? (hvað gæði / tegund)
-- **Zenbat nahi duzu?** Hversu mikið viltu?
-- **Besterik?**/**Besterik nahi duzu?** — Er eitthvað annað?
+- **Nolakoa nahi duzu?** — Hvernig viltu hafa það? (spurt um gerð eða gæði)
+- **Zenbat nahi duzu?** — Hversu mikið viltu?
+- **Besterik?** / **Besterik nahi duzu?** — Eitthvað fleira?
 - **Pentsatu duzu?** — Hefurðu ákveðið?
 
 Og svo að lokum:
 
-- **Ez, besterik ez. Eskerrik asko.** Nei, ekkert annað.
+- **Ez, besterik ez. Eskerrik asko.** — Nei, ekkert fleira. Takk kærlega.
 
-## Að klára kaupinn
+## Að ljúka kaupunum
 
-- **Zenbat da dena?** Hvað er allt saman?
-- **Tori! ** — Hér er þú go!
-- **Eskerrik asko! Agur!** Takk fyrir!
-- **Zuri! Agur! ** — Þú ert velkomin! Farvæl! (verslunarmanns svar)
+- **Zenbat da dena?** — Hvað kostar þetta allt saman?
+- **Tori!** — Gjörðu svo vel! (þegar þú réttir fram peningana)
+- **Eskerrik asko! Agur!** — Takk kærlega! Bless!
+- **Zuri! Agur!** — Takk sömuleiðis! Bless! (svar afgreiðslufólksins)
 
-> **Menningarmerki:** *Tori* er stutt orð sem oft er notað þegar farið er frá hendi til handa: peninga, poka, lykil. Það er mjög gagnlegt að læra það snemma.
+> **Menning.** *Tori* er algengt orð þegar þú réttir einhverjum eitthvað, til dæmis peninga, poka eða lykil.

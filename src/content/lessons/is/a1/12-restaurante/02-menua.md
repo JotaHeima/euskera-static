@@ -16,34 +16,34 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen platera" þýðir...'
   options:
-  - Eftirrétt
-  - Upphaf
-  - Aðalrétt
-  - Drekktu
+  - Eftirréttur
+  - Fyrsti réttur
+  - Aðalréttur
+  - Drykkur
   answer: 1
-  explanation: '*Lehen platera* — fyrsta gang. *Lehen* þýðir "fyrsta".'
+  explanation: '*Lehen platera* merkir „fyrsti réttur“. *Lehen* merkir „fyrsti“.'
 - id: ex-menu-mc2
   type: multiple-choice
   prompt: '"Postrea" á íslensku er...'
   options:
-  - Drekktu
-  - Áfengi
-  - Eftirrétt
-  - Aðalrétt
+  - Drykkur
+  - Forréttur
+  - Eftirréttur
+  - Aðalréttur
   answer: 2
-  explanation: '*Postrea* — eftirrétt. þýðingin er einföld.'
+  explanation: '*Postrea* merkir „eftirréttur“.'
 - id: ex-menu-fb1
   type: fill-in-blank
-  prompt: '"Menu dagsins" = Eguneko ___'
+  prompt: „Matseðill dagsins“ = Eguneko ___
   answers:
   - menua
-  explanation: '*Eguneko menua* — bókstaflega "menú dagsins" (eguneko = dagsins).'
+  explanation: '*Eguneko menua* merkir „matseðill dagsins“. *Eguneko* merkir „dagsins“.'
 - id: ex-menu-fb2
   type: fill-in-blank
-  prompt: Þú bíður salatu og fisk.Hasteko, entsalada eta bigarrenerako, ___."
+  prompt: 'Þú pantar salat og fisk. Þjónninn endurtekur pöntunina: „Hasteko, entsalada eta bigarrenerako, ___.“'
   answers:
   - arraina
-  explanation: '*Arraina* — fisk. * Bigarrenerako * — "fyrir seinni (gang) ".'
+  explanation: '*Arraina* merkir „fiskur“. *Bigarrenerako* merkir „í annan rétt“.'
 - id: ex-menu-fc
   type: flashcards
   cards:
@@ -76,7 +76,7 @@ exercises:
   - eu: oilaskoa
     es: kjúklingur
   - eu: txuleta
-    es: T-beinssteik
+    es: kóteletta
   - eu: izozkia
     es: ís
   - eu: sagar tarta
@@ -100,71 +100,71 @@ exercises:
     es: matseðill
 ---
 
-Að vita hvernig á að lesa matarskráin opnar dyr. Í flestum jatetxeak sjáir þú klassískt þriggja hluta mannrétt: fyrsta rétt, seinni rétt og eftirrétt.
+Á flestum veitingastöðum (*jatetxeak*) er matseðillinn í þremur hlutum: fyrsti réttur, aðalréttur og eftirréttur.
 
-## Tveir matvörurnar
+## Dagseðill eða réttur af matseðli
 
-| Baskneska | Íslenska | Þegar |
+| Baskneska | Íslenska | Hvernig er pantað? |
 |---|---|---|
-| *eguneko menua* | matseðill dagsins | fast verð, takmörkuð valkost |
-| *karta* | matseðill með stökum réttum | á la carte, þú velur frjáls |
+| *eguneko menua* | matseðill dagsins | fast verð og úrval dagsins |
+| *karta* | matseðill með stökum réttum | þú velur einstaka rétti af seðlinum |
 
-Vörðurinn spyr oftast:
+Þjónninn spyr gjarnan:
 
-- **Menua ala karta nahi duzue?** — Viltu setja upp matseðilinn eða à la - Karta?
+- **Menua ala karta nahi duzue?** — Viljið þið matseðil dagsins eða velja af seðlinum?
 
-## Hluti af matseðlinum
+## Hlutar matseðilsins
 
 | Baskneska | Íslenska |
 |---|---|
-| *hasierakoak* | byrjunar / fyrirmat |
+| *hasierakoak* | forréttir eða smáréttir |
 | *lehen platera* | fyrsti réttur |
 | *bigarren platera* | annar réttur |
 | *postrea* | eftirréttur |
 | *edaria* | drykkur |
 
-> *Lehen* = fyrsta. *Bigarren* = annað. *Postrea* er skýrt lánsorð og notað á sama hátt.
+> *Lehen* merkir „fyrsti“ og *bigarren* merkir „annar“. *Postrea* er tökuorð úr spænsku (*postre*) og hefur sömu merkingu: „eftirréttur“.
 
-## Lehen platera (eðlileg fyrstu námskeið)
+## *Lehen platera* — fyrsti réttur
 
-Salatar, súpur og rækjur eru algengir:
+Salöt, súpur og baunaréttir eru algengir:
 
-- *entsalada mistoa* — blandað salati
-- *errusiar entsalada* — Rússneska salati
+- *entsalada mistoa* — blandað salat
+- *errusiar entsalada* — rússneskt kartöflusalat
 - *zopa* — súpa
-- *porrusalda* — leik og kartöflusoppa
-- *babarrunak* — bónur
+- *porrusalda* — blaðlauks- og kartöflusúpa
+- *babarrunak* — baunir
 - *paella* — paella
 
-## Bigarren platera
+## *Bigarren platera* — aðalréttur
 
-Hér er skipt í **arrainak**(fisk) og**haragiak** (kjöti):
+Aðalréttir skiptast oft í **arrainak** (fiskrétti) og **haragiak** (kjötrétti):
 
 | Arrainak | Haragiak |
 |---|---|
-| *legatza* (hæk) | *oilaskoa* (hjúklingur) |
-| *bakailaoa* (númer) | *txuleta* (T-bone steak) |
-| *antxoak* (ankóvíur) | *xerra* (steik) |
-| *itsas zapoa* (sónfiskur) | *arkume txuletak* (lamb chops) |
+| *legatza* (lýsingur) | *oilaskoa* (kjúklingur) |
+| *bakailaoa* (þorskur) | *txuleta* (kóteletta) |
+| *antxoak* (ansjósur) | *xerra* (steik) |
+| *itsas zapoa* (skötuselur) | *arkume txuletak* (lambakótelettur) |
 
-## Postrea
+## *Postrea* — eftirréttur
 
-Klassískar eftirréttir á baska jatetxeak:
+Hefðbundnir eftirréttir á baskneskum veitingastöðum:
 
-- *flana* — crème caramel (flan )
+- *flana* — karamellubúðingur
 - *izozkia* — ís
-- *sagar tarta* — eplatorti
-- *mamia* — fötlu
-- *arroz-esnea* — hríspudding
-- *gazta eta intxaurrak* — ostur með hnetum
+- *sagar tarta* — eplabaka
+- *mamia* — hleypt mjólk
+- *arroz-esnea* — hrísgrjónagrautur
+- *gazta eta intxaurrak* — ostur og valhnetur
 
-## Edariak (drykkja)
+## *Edariak* — drykkir
 
-- *ardo gorria / beltza* — rauðvíni
+- *ardo gorria / beltza* — rauðvín
 - *ardo zuria* — hvítvín
 - *garagardoa* — bjór
-- *sagardoa* — síður
+- *sagardoa* — eplasíder
 - *ura* — vatn
 - *kafea* — kaffi
 
-> **Menningarmerki:** **arroz-esnea, mamia og gazta-intxaurrak** eru þrjú "heimsætu" eftirréttirnir.
+> **Menning.** Réttirnir **arroz-esnea, mamia og gazta-intxaurrak** eru þrír dæmigerðir baskneskir eftirréttir. Ef þeir eru á seðlinum er líklegt að staðurinn bjóði upp á hefðbundna matargerð.

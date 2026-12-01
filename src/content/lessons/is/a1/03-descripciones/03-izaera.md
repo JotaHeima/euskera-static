@@ -20,30 +20,30 @@ exercises:
   - taugaveiklaður
   - hlédrægur
   answer: 1
-  explanation: '*alaia* er "glæsilegt". Þetta er eitt algengasta persónusagnir.'
+  explanation: '*Alaia* merkir „glaðlyndur“. Það er algengt lýsingarorð um skapgerð.'
 - id: ex-iza-mc2
   type: multiple-choice
-  prompt: Þú vilt segja "Faðir minn er duglegur". Hver er rétti forminn?
+  prompt: Hvernig segirðu „Faðir minn er duglegur“?
   options:
   - Nire aita lan da
   - Nire aita langilea da
   - Nire aita lana du
   - Nire aita langilea du
   answer: 1
-  explanation: '*langilea* (frá *lan*, "starf") = duglegur. Það er í samræmi við *izan*.'
+  explanation: '*Langilea* merkir „duglegur“ og er dregið af *lan* (vinna). Það er notað með *izan*.'
 - id: ex-iza-fb1
   type: fill-in-blank
-  prompt: Maialen oso ___ da. (Maialen er mjög fallegt)
+  prompt: Maialen oso ___ da. (Maialen er mjög viðkunnanleg.)
   answers:
   - atsegina
   - jatorra
-  explanation: '*atsegina* eða *jatorra* virka fyrir "góð" / "vænlegt".'
+  explanation: '*Atsegina* og *jatorra* geta bæði merkt „viðkunnanleg“ eða „vinaleg“.'
 - id: ex-iza-fb2
   type: fill-in-blank
-  prompt: Hura isila da, baina ni ___ naizHann er rólegur en ég er talsæll.
+  prompt: Hura isila da, baina ni ___ naiz. (Hann er þögull en ég er málgefin eða málgefinn.)
   answers:
   - berritsua
-  explanation: '*berritsua* = talavörður — gagnstæða *isila*.'
+  explanation: '*Berritsua* merkir „málgefinn“, andstæðan við *isila* (þögull).'
 - id: ex-iza-fc
   type: flashcards
   cards:
@@ -104,54 +104,54 @@ exercises:
     es: vingjarnlegur
 ---
 
-After describing what someone is like physically, the natural next step is to talk about **what they're like on the inside**: their character, their personality. In Basque, these adjectives are also formed with **izan** + adjective + `-a`, just like physical ones.
+Þegar þú kannt að lýsa útliti fólks geturðu líka sagt frá skapgerð þess og persónueinkennum. Um skapgerð gildir sama regla og um útlit. Þú notar lýsingarorð með `-a` og sögnina **izan**.
 
-## Grunnleg orðasafn um persónuleika
+## Orðaforði um skapgerð
 
-Viðfjöllunarsögn koma næstum alltaf í báðum andstæðum:
+Mörg lýsingarorð um skapgerð eiga sér andstæðu.
 
-| Euskera | Íslenska | Þvert á móti |
+| Baskneska | Íslenska | Andstæða |
 |---|---|---|
-| *alaia* | glaðlyndur | *triste* (það er sorglegt en varúð, það er staða) |
+| *alaia* | glaðlyndur | *triste* (dapur, lýsir líðan) |
 | *jatorra* | vingjarnlegur | — |
 | *atsegina* | vinalegur, viðkunnanlegur | — |
-| *ona* | góður | *txarra* (hættulegt) |
-| *isila* | hlédrægur | *berritsua* (talka) |
-| *lasaia* | rólyndur | *urduria* (þræðilegt) |
-| *langilea* | duglegur | *alferra* (látt) |
-| *ausarta* | hugrakkur | *beldurtia* (ógnvekjandi) |
-| *zintzoa* | prúður, heiðarlegur | *bihurria* (sjúk, ófræg) |
+| *ona* | góður | *txarra* (vondur) |
+| *isila* | þögull | *berritsua* (málgefinn) |
+| *lasaia* | rólyndur | *urduria* (taugaveiklaður) |
+| *langilea* | duglegur | *alferra* (latur) |
+| *ausarta* | hugrakkur | *beldurtia* (hræddur) |
+| *zintzoa* | prúður, heiðarlegur | *bihurria* (prakkaralegur) |
 | *serioa* | alvarlegur | — |
 | *lotsatia* | feiminn | — |
 | *bikaina* | framúrskarandi | — |
 
-> Margir þessara eignarmerkja koma frá nafnorð + viðauka. Til dæmis kemur *langile* frá *lan* ("starf"); *beldurti* kemur frá *beldur* ("hrædd"). Þú þarft ekki að læra innri rökræði á A1, en það hjálpar þér að minnast.
+> Mörg þessara lýsingarorða eru mynduð úr nafnorði og endingu. *Langile* er dregið af *lan* („vinna“) og *beldurti* af *beldur* („ótti“).
 
-## Stjórn: Sama og fyrir líkamlega eiginleika
+## Sama setningamynstur og fyrir útlit
 
-- *Maialen oso **alaia** da.* — Maialen er mjög glaður.
-- *Egoitz **isila eta serioa** da.* — Egoitz er rólegt og alvarlegt.
+- *Maialen oso **alaia** da.* — Maialen er mjög glaðlynd.
+- *Egoitz **isila eta serioa** da.* — Egoitz er þögull og alvarlegur.
 - *Gu **langileak** gara.* — Við erum dugleg.
-- *Haiek **bihurriak** dira.* — Þeir eru misbundið.
-- *Ni ez naiz oso **lotsatia**.* Ég er ekki mjög skömmulegur.
+- *Haiek **bihurriak** dira.* — Þau eru prakkarar.
+- *Ni ez naiz oso **lotsatia**.* — Ég er ekki mjög feimin eða feiminn.
 
-## Að setja saman nokkur eignaorð
+## Nokkur lýsingarorð í sömu setningu
 
-Það er eðlilegt að setja 3-4 einkenni í röð og Basque gerir það með samsetningu **eta** ("og") aðeins fyrir síðasta:
+Til að lýsa mörgum eiginleikum í sömu setningu seturðu **eta** („og“) á undan síðasta atriðinu.
 
 > *Nire arreba alaia, jatorra **eta** langilea da.*
 >
-> Systir mín er glað, góð og dugleg.
+> Systir mín er glaðlynd, viðkunnanleg og dugleg.
 
-## Með " oso " og " nahiko " til að ná í kjör
+## Blæbrigði með *oso* og *nahiko*
 
 - **oso** alaia → mjög glaður
-- **nahiko** isila → alveg rólegt
-- **ez** oso urduria → ekki mjög örgjörlegur
-- **ez** zara batere alferra → þú ert alls ekki lausar (*batere* styrkir neikninguna)
+- **nahiko** isila → frekar þögull
+- **ez** oso urduria → ekki mjög taugaveiklaður
+- **ez** zara batere alferra → þú ert alls ekki löt eða latur (*batere* styrkir neitunina)
 
-## Fullt dæmi
+## Dæmi í heild
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> Mamma mín er mjög góð og góð, róleg en pabbi minn er taugur, bróðir minn er grimmur en ég hef góða hegðun.
+> Mamma mín er mjög viðkunnanleg og góð. Hún er rólynd en pabbi minn er taugaveiklaður. Bróðir minn er mikill prakkari en ég er prúð eða prúður!

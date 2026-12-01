@@ -14,38 +14,38 @@ covers:
 exercises:
 - id: ex-fut-mc1
   type: multiple-choice
-  prompt: '"Ég fer go til Bilbao á morgun" er...'
+  prompt: Hvernig segirðu „ég fer til Bilbao á morgun“?
   options:
   - Bihar Bilbora joaten naiz
   - Bihar Bilbora joango naiz
   - Bihar Bilbora joan naiz
   - Bilbora bihar dut
   answer: 1
-  explanation: '*Joango naiz* — framtíðar *joan* (til go ): hlutfall *-go* + aðstoðarflokk *naiz*.'
+  explanation: '*Joango naiz* er framtíðarmynd af *joan* („að fara“). Sögnin fær endinguna *-go* og hjálparsögnin er *naiz*.'
 - id: ex-fut-mc2
   type: multiple-choice
-  prompt: Hver er framtíð " ikusi "?
+  prompt: Hver er framtíðarmynd af *ikusi* („að sjá“)?
   options:
   - ikusten
   - ikusiko
   - ikusten dut
   - ikuste
   answer: 1
-  explanation: 'Verbar sem enda á *-i* bæta við *-ko*: *ikusi → ikusiko*.'
+  explanation: 'Sagnir sem enda á *-i* bæta við *-ko*: *ikusi → ikusiko*.'
 - id: ex-fut-fb1
   type: fill-in-blank
-  prompt: '"Húmorðan mun ég sjá það" = Bihar ikusi___ dut.'
+  prompt: „Ég sé það á morgun“ = Bihar ikusi___ dut.
   answers:
   - ko
   - KO
-  explanation: '*Ikusi* + *-ko* = *ikusiko*- Stjörnunnar. *-ko* Hann er framtíðin.'
+  explanation: '*Ikusi* + *-ko* verður *ikusiko*. Endingin *-ko* táknar framtíð.'
 - id: ex-fut-fb2
   type: fill-in-blank
-  prompt: '"Ég mun taka go með þér" = Zuekin joan___ naiz.'
+  prompt: „Ég fer með ykkur“ = Zuekin joan___ naiz.
   answers:
   - go
   - GO
-  explanation: '*Joan* + *-go* (því að það endar í -n) = *joango*- Stjörnunnar. *-go* er notað eftir nefssamband.'
+  explanation: '*Joan* + *-go* verður *joango*. Endingin *-go* kemur á eftir *-n*.'
 - id: ex-fut-fc
   type: flashcards
   cards:
@@ -75,28 +75,28 @@ exercises:
     es: ég kem með það
 ---
 
-The **future tense** in Basque is very regular: you add a particle to the verb's base form and keep the auxiliary verb conjugated in the present. With this lesson, you'll be able to form almost any "I will do, I will go, I will see...".
+**Framtíð** myndast reglulega á basknesku. Þú bætir endingu við grunnmynd aðalsagnarinnar og beygir hjálparsögnina í nútíð. Þannig geturðu sagt „ég ætla að gera“, „ég ætla að fara“ eða „ég ætla að sjá“.
 
-## Reglan í einu línu
+## Reglan í einni línu
 
-> **Grunnvirki + `-ko` eða `-go` + aðstoðarvirki (núverandi)**
+> **Grunnmynd sagnar + -ko eða -go + hjálparsögn í nútíð**
 
-| Sögn | Grunnmynd | Framtíðin | Dæmi |
+| Sögn | Grunnmynd | Framtíðarmynd | Dæmi |
 |---|---|---|---|
-| *joan* (til go) | joan | joan**go** | *Bilbora **joango naiz*** (ég vil go til Bilbao) |
-| *etorri* (á framhaldi) | etorri | etorri**ko** | *Bihar **etorriko da*** (Hann kemur á morgun) |
-| *ikusi* (sjá) | ikusi | ikusi**ko** | *Filma **ikusiko dut*** (Ég mun sjá film) |
-| *jan* (til að borða) | jan | jan**go** | *Pizza **jango dugu*** (Við borðum pizza ) |
-| *eskatu* (til panta) | eskatu | eskatu**ko** | *Kafea **eskatuko dut*** (Ég fer að panta kaffi) |
+| *joan* (að fara) | joan | joan**go** | *Bilbora **joango naiz*** (ég fer til Bilbao) |
+| *etorri* (að koma) | etorri | etorri**ko** | *Bihar **etorriko da*** (hann eða hún kemur á morgun) |
+| *ikusi* (að sjá) | ikusi | ikusi**ko** | *Filma **ikusiko dut*** (ég ætla að sjá myndina) |
+| *jan* (að borða) | jan | jan**go** | *Pizza **jango dugu*** (við ætlum að borða pítsu) |
+| *eskatu* (að panta) | eskatu | eskatu**ko** | *Kafea **eskatuko dut*** (ég ætla að panta kaffi) |
 
-## Regluna `-ko` vs `-go`
+## Endingarnar `-ko` og `-go`
 
-Það er hreint hljóðræna val:
+Valið fer eftir síðasta hljóði sagnarinnar:
 
-- **-go**eftir**n** (það er gert fyrir gerf sem enda á -n: *joan, jan, izan, egon, eraman*).
-- **-ko** eftir allt annað.
+- **-go** á eftir **n** (til dæmis *joan, jan, izan, egon, eraman*).
+- **-ko** á eftir öðrum hljóðum.
 
-Dæmi um:
+Dæmi:
 
 - *joa**n*** → *joa**ngo*** (n + go)
 - *ja**n*** → *ja**ngo*** (n + go)
@@ -105,13 +105,13 @@ Dæmi um:
 - *erosi* → *erosi**ko*** (i + ko)
 - *eskatu* → *eskatu**ko*** (u + ko)
 
-> Ef þú gerir mistök og segir *joan-ko* mun allir skilja en rétt og eðlilegt form er *joan**go***.
+> Þótt flestir skilji *joan-ko* er rétta myndin *joan**go***.
 
-## Hjálparinn er í **núverandi**
+## Hjálparsögnin er í **nútíð**
 
-Þó að setningin vísar til framtíðar, breytir aðstoðarvirkið **ekki**:
+Þótt setningin vísi til framtíðar er hjálparsögnin beygð í nútíð:
 
-| Persóna | Hjálparþjónusta (NOR) | Dæmi |
+| Persóna | Hjálparsögn (NOR) | Dæmi |
 |---|---|---|
 | ni | naiz | Bilbora joa**ngo naiz** |
 | zu | zara | Bilbora joa**ngo zara** |
@@ -120,9 +120,9 @@ Dæmi um:
 | zuek | zarete | Bilbora joa**ngo zarete** |
 | haiek | dira | Bilbora joa**ngo dira** |
 
-Sama gildir um umflutningslega aðstoðarmann (*ukan*) þegar það er fyrirbæri:
+Sama gildir um hjálparsögnina *ukan* þegar aðalsögnin tekur andlag:
 
-| Persóna | Hjálparþjónusta (NOR-NORK) | Dæmi |
+| Persóna | Hjálparsögn (NOR-NORK) | Dæmi |
 |---|---|---|
 | nik | dut | Filma ikusi**ko dut** |
 | zuk | duzu | Filma ikusi**ko duzu** |
@@ -133,22 +133,22 @@ Sama gildir um umflutningslega aðstoðarmann (*ukan*) þegar það er fyrirbær
 
 ## Dæmi í samhengi
 
-- *Bihar mendira **joango naiz**.* - Á morgun ætla ég. go Á fjallinn.
-- *Datorren astean klasera **etorriko zara**?* — Ætlarðu að koma í námskeið í næstu viku?
-- *Asteburuan film bat **ikusiko dugu**.* — Um helgina munum við horfa á film.
-- *Etzi familia **etorriko da**.* Önnur morgni kemur fjölskyldan.
-- *Larunbatean **lan egingo dut**. * — Á laugardag mun ég vinna.
+- *Bihar mendira **joango naiz**.* — Á morgun fer ég upp á fjall.
+- *Datorren astean klasera **etorriko zara**?* — Kemurðu í tíma í næstu viku?
+- *Asteburuan film bat **ikusiko dugu**.* — Um helgina ætlum við að horfa á bíómynd.
+- *Etzi familia **etorriko da**.* — Fjölskyldan kemur eftir tvo daga.
+- *Larunbatean **lan egingo dut**.* — Ég vinn á laugardaginn.
 
-## Neikning
+## Neitun
 
-Til að neita bætir *ez* við fyrir aðstoðargildið sem færst síðan á undan helstu gerð:
+Í neitun kemur *ez* á undan hjálparsögninni, sem færist fram fyrir aðalsögnina:
 
-- *Bihar **ez naiz**Bilbora**joango**.* - Á morgun ætla ég ekki. go að Bilbao.
-- *Filma **ez dut** ikusi**ko**.* — I mun ekki fylgjast með film.
+- *Bihar **ez naiz** Bilbora **joango**.* — Ég fer ekki til Bilbao á morgun.
+- *Filma **ez dut** ikusi**ko**.* — Ég ætla ekki að horfa á myndina.
 
-Og fyrir spurningar:
+Dæmi um spurningar:
 
-- ***Etorriko al zara**?* — Viltu koma?
-- ***Joango al gara** mendira?* — Ætlum við go á fjall?
+- ***Etorriko al zara**?* — Kemurðu?
+- ***Joango al gara** mendira?* — Förum við upp á fjall?
 
-> **Cultural note:** In Basque, the future tense with *-ko/-go* is often used in situations such as ordering at a bar. For an English speaker, this usage feels quite natural: *Zer hartuko duzu?* translates to "What will you have?" or "What are you having?". It's one of the most characteristic features of the language; the sooner your ear gets used to it, the better.
+> Á basknesku er framtíðarendingin *-ko/-go* algeng þegar fólk pantar á bar. Spurninguna *Zer hartuko duzu?* mætti þýða „Hvað ætlarðu að fá þér?“

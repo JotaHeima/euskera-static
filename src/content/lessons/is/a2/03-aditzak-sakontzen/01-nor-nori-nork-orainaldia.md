@@ -32,10 +32,10 @@ exercises:
   explanation: '*Diot* merkir „ég geri henni/honum það“. Miðhlutinn *-o-* táknar NORI í þriðju persónu.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: Ég hef keypt gjöf handa Ainöru = Ainarari opari bat erosi ___ .
+  prompt: Ég hef keypt Ainara gjöf = Ainarari opari bat erosi ___ .
   answers:
   - diot
-  explanation: '*Diot* er NOR-NORI-NORK með geranda í fyrstu persónu og viðtakanda í þriðju persónu. *Ainarari* tekur NORI-endinguna *-ari*.'
+  explanation: '*Diot* er NOR-NORI-NORK með geranda í fyrstu persónu og viðtakanda í þriðju persónu. Viðtakandinn *Ainara* fær endinguna *-ri*: *Ainarari*.'
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
@@ -84,101 +84,101 @@ exercises:
     es: hann/hún hefur sýnt mér það
 ---
 
-The **NOR-NORI-NORK** er **þrisvar á ári** sögn: einhver (NORK) gerir eitthvað eitthvað (NOR) **einhverjum** (NORI). In English, this corresponds to constructions with two objects — *Ég gef þér hann.*, *Ég sagði honum það.*, *Hann sũndi mér það.*.
+Í **NOR-NORI-NORK** eru **þrír liðir**: einhver (NORK) gerir eitthvað (NOR) fyrir eða við einhvern (NORI). Þetta samsvarar setningum með beinu og óbeinu andlagi á íslensku, til dæmis „ég gef þér það“, „ég sagði honum það“ og „hún sýndi mér það“.
 
-Það er flókna sögn í Bask, en á A2 Jæja, það er nóg til að ná tökum á **algengustu mynstur**.
+Á A2-stigi er nóg að kunna algengustu myndirnar.
 
-## Formúla
+## Myndun hjálparsagnarinnar
 
 > **partizipioa + d-i-NORI-NORK**
 
-Aðstoðarmaðurinn hefur þrjú innri merki:
+Þú finnur eftirfarandi merki í hjálparsögninni:
 
-- **d-** í upphafi (þrétt).
-- **-i-** í miðjunni (það er "root" NOR-NORI-NORK).
-- **-NORI-** sem innlegg (það til hvers).
-- **-NORK** við endann (sem gerir það).
+- **d-** fremst gefur til kynna nútíð.
+- **-i-** er í miðjunni og tilheyrir stofninum.
+- **-NORI-** er innskot sem sýnir hver fær eitthvað.
+- **-NORK** kemur síðast og sýnir hver gerir eitthvað.
 
-## Gagnlegasta formið fyrir A2
+## Algengustu myndirnar á A2-stigi
 
-Tafla með einföldum NOR ("it"). Reiðir = þeim (NORI), dálkar = þeim er gert það (NORK):
+Taflan sýnir myndir með NOR í eintölu („það“). Línurnar sýna viðtakanda (NORI) og dálkarnir sýna geranda (NORK).
 
-| NORI ↓ / NORK → | nik (I) | zuk (þú) | hark (hann/hún | guk (við) | zuek (Þú, lp.) | haiek (þeim) |
+| NORI ↓ / NORK → | nik (ég) | zuk (þú) | hark (hann/hún) | guk (við) | zuek (þið) | haiek (þau) |
 |---|---|---|---|---|---|---|
-| niri (við mig) | — | **didazu** | **dit** | — | **didazue** | **didate** |
-| zuri (fyrir þig) | **dizut** | — | **dizu** | **dizugu** | — | **dizute** |
-| hari (honum/hen | **diot** | **diozu** | **dio** | **diogu** | **diozue** | **diote** |
-| guri (fyrir okkur) | — | **diguzu** | **digu** | — | **diguzue** | **digute** |
-| zuei (til þín, Skjöldur.) | **dizuet** | — | **dizue** | **dizuegu** | — | **dizuete** |
+| niri (mér) | — | **didazu** | **dit** | — | **didazue** | **didate** |
+| zuri (þér) | **dizut** | — | **dizu** | **dizugu** | — | **dizute** |
+| hari (honum/henni) | **diot** | **diozu** | **dio** | **diogu** | **diozue** | **diote** |
+| guri (okkur) | — | **diguzu** | **digu** | — | **diguzue** | **digute** |
+| zuei (ykkur) | **dizuet** | — | **dizue** | **dizuegu** | — | **dizuete** |
 | haiei (þeim) | **diet** | **diezu** | **die** | **diegu** | **diezue** | **diete** |
 
-> **Ekki minnast alla töfluna ** í einu. fyrir A2, einbeita fyrst að fjórum frumur : **dizut, diot, dit, dio**. Með þeim fjórum og afleiðum þeirra (digu, dizu, didate, diote), þú verður þektur 80% tíma.
+> Byrjaðu á fjórum algengum myndum: **dizut, diot, dit, dio**. Bættu síðan við *digu, dizu, didate* og *diote*.
 
-## Minnismynstur: stafirnir þrír.
+## Að lesa merkin í hjálparsögninni
 
-Lestu eyðublöðin sem fylgja þessari innri röð:
+Lesið frá vinstri til hægri eru merkin:
 
 > **d** + **i** + (NORI) + (NORK)
 
-| Mynd | Les | Merking |
+| Mynd | Merki | Merking með „gefa“ |
 |---|---|---|
-| **d-i-zu-t** | "framlag + [i] + til þín + I" | I.. það þér. |
-| **d-i-o-t** | "framlag + [i] + honum + I" | Ég.. það til hans / hennar |
-| **d-i-t** | "Sending + [i] + við mig + (he) " | ..hann fyrir mér |
-| **d-i-o** | "Sending + [i] +" við hann + (he) " | Hann.. hann til hans/hers |
-| **d-i-gu-te** | "Síðan ++" + við okkur + þeir" | Þeir.. það til okkar. |
+| **d-i-zu-t** | nútíð + [i] + þér + ég | ég gef þér það |
+| **d-i-o-t** | nútíð + [i] + honum/henni + ég | ég gef honum/henni það |
+| **d-i-t** | nútíð + [i] + mér + (hann/hún) | hann/hún gefur mér það |
+| **d-i-o** | nútíð + [i] + honum/henni + (hann/hún) | hann/hún gefur honum/henni það |
+| **d-i-gu-te** | nútíð + [i] + okkur + þau | þau gefa okkur það |
 
-> Merkin NORI eru **-da- ( til mín), -zu- ( til þín), -o- ( til hans), -gu- ( til okkur), -zue- ( til ykkar allra), -e- ( til þeirra)**.
+> NORI-merkin eru **-da-** („mér“), **-zu-** („þér“), **-o-** („honum/henni“), **-gu-** („okkur“), **-zue-** („ykkur“) og **-e-** („þeim“).
 
-## Samsvörun við bestu grunnmeðferð (NOR)
+## Samræmi við beina andlagið (NOR)
 
-Ef hlutinn er **plural** ("þeir"), breytist form. Fyrir A2, það er gagnlegt að þekkja parið:
+Hjálparsögnin breytist þegar beina andlagið fer úr **eintölu í fleirtölu**. Berðu saman eftirfarandi pör:
 
-| Single | Fleirtala | Íslenska |
+| Andlag í eintölu | Andlag í fleirtölu | Íslenska |
 |---|---|---|
-| dizut | **dizkizut** | Það til þín / þeir til þín |
-| diot | **dizkiot** | honum/húni / þeim til hans/hennar |
-| dit | **dizkit** | Það til mín / þeir til mín |
-| digute | **dizkigute** | Það til okkar / þeir til okkar |
+| dizut | **dizkizut** | þér það / þér þau |
+| diot | **dizkiot** | honum/henni það / honum/henni þau |
+| dit | **dizkit** | mér það / mér þau |
+| digute | **dizkigute** | okkur það / okkur þau |
 
 > *Eman dizkizut bi liburuak.* — Ég hef látið þig fá bækurnar tvær.
 
-## Og, auðvitað, **NORK** tökur -k
+## Frumlagið (NORK) fær -k
 
-Efni NOR-NORI-NORK er argative (eins og í NOR-NORK):
+Frumlag NOR-NORI-NORK stendur í gerandafalli, rétt eins og í NOR-NORK.
 
 > *Lander**ek** Ainara**ri** opari bat eman **dio**.* — Lander hefur gefið Ainara gjöf.
 >
 > *Aitona**k** semea**ri** istorioa kontatu **dio**.* — Afi hefur sagt syninum sögu.
 
-## Týpískir NOR-NORI-NORK gerfjum
+## Algengar NOR-NORI-NORK-sagnir
 
-| Verb | Merking | Dæmi |
+| Sögn | Merking | Dæmi |
 |---|---|---|
 | *eman* | að gefa | *Liburua eman dit.* |
-| *esan* | til að segja, | *Egia esan didazu.* |
-| *erakutsi* | að sýna, að kenna | *Argazkia erakutsi diot.* |
+| *esan* | að segja | *Egia esan didazu.* |
+| *erakutsi* | að sýna / kenna | *Argazkia erakutsi diot.* |
 | *oparitu* | að færa að gjöf | *Loreak oparitu dizkiote.* |
 | *erosi* | að kaupa (fyrir einhvern) | *Janaria erosi diot amari.* |
-| *kontatu* | að segja, að segja frá | *Ipuina kontatu digute.* |
+| *kontatu* | að segja frá | *Ipuina kontatu digute.* |
 | *bidali* | að senda | *Mezua bidali dizut.* |
-| *idatzi* | í skrif (í) | *Eskutitz bat idatzi diot.* |
-| *eskaini* | til að bjóða | *Lana eskaini diote.* |
-| *gomendatu* | til að ráðleggja | *Liburua gomendatu didazu.* |
+| *idatzi* | að skrifa (einhverjum) | *Eskutitz bat idatzi diot.* |
+| *eskaini* | að bjóða | *Lana eskaini diote.* |
+| *gomendatu* | að mæla með | *Liburua gomendatu didazu.* |
 
-## Lýsing: gefið **til** einhvern vsgefa **eitthvað**
+## *Eman* með og án viðtakanda
 
-Berðu saman hinar þrjár tegundir "að gefa":
+Berðu saman hvernig *eman* („gefa“) passar við ólíkar setningagerðir:
 
 | Tegund | Gerð | Dæmi |
 |---|---|---|
-| NOR (enginn hlutur): á ekki við *eman* | — | — |
-| NOR-NORK (einföldum yfirgangsmönnum) | *Opari bat eman dut.* | Ég hef gefið þér gjöf. |
-| NOR-NORI-NORK ( með móttakandi) | *Opari bat eman diot Ainarari.* | Ég hef gefið Ainara gjöf. |
+| NOR (án andlags) á ekki við *eman* | — | — |
+| NOR-NORK (beint andlag) | *Opari bat eman dut.* | Ég hef gefið gjöf. |
+| NOR-NORI-NORK (með viðtakanda) | *Opari bat eman diot Ainarari.* | Ég hef gefið Ainara gjöf. |
 
-> Viðtakandi tekur **NORI málinu (-ari/-ei)**. Þú sá þetta í A1; hér er verkið ** ífix**.
+> Viðtakandinn fær **NORI-endinguna -ari/-ei** sem þú þekkir frá A1-stigi. Samsvarandi merki er inni í hjálparsögninni.
 
-## Mini-Viðræður
+## Stutt samtal
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >
@@ -188,10 +188,10 @@ Berðu saman hinar þrjár tegundir "að gefa":
 >
 > *— Ez, oraindik ez **diot esan**. Bihar **kontatuko diot**.*
 
-## Algengar tálgryfjur
+## Algeng atriði sem þarf að gæta að
 
-1. ** Ekki rugla *dut* saman við *diot*.** *Dut* = NOR-NORK ( "það er"). *Diot* = NOR-NORI-NORK (" það til hans/hér". Ef setningin hefur **flutningsgreiðsluna** (til einhverja), þá er hún yfirleitt NOR-NORI-NORK.
-2. **Fólk sem tekur -ri/-ei**: *Anboto**ri** esan diot* ( til Anboto), ekki *Anbotok* ( sem væri fyrirlifandinn).
-3. **Viðfangsefnið er ennþá tekið -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
+1. **Notaðu *dut* með NOR-NORK og *diot* með NOR-NORI-NORK.** Þegar setningin tilgreinir viðtakanda er NOR-NORI-NORK yfirleitt rétta mynstrið.
+2. **Viðtakandinn fær -ri/-ei.** Í *Anboto**ri** esan diot* („ég sagði Anboto það“) er Anboto viðtakandi. Frumlagið væri *Anbotok*.
+3. **Frumlagið fær -k.** *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
-> **Fædræn viðmerking:** NOR-NORI-NORK töflunni er frægur fyrir þéttleika sína. A2 stefna er að ** fyrst innvenja fjórum eða fimm mest notaðar frumur ** og þekkja aðra þegar þú lesir. Þú munt samþætta þær í ræðu þína með tímanum.
+> **Ábending:** Leggðu fjórar eða fimm algengustu myndirnar á minnið og lærðu að þekkja hinar við lestur. Smám saman verða fleiri myndir þér tamar í tali.

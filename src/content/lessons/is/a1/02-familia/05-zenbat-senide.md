@@ -16,13 +16,13 @@ covers:
 exercises:
 - id: ex-zs-fb1
   type: fill-in-blank
-  prompt: Ég á tvo bræður sem eru Bi anaia ___.
+  prompt: Ég á tvo bræður = Bi anaia ___.
   answers:
   - ditut
-  explanation: '" Ditut " = "Ég hef (fjöl) " — form " ukan " (að hafa) NOR-NORK.'
+  explanation: „Ditut“ merkir „ég á“ þegar andlagið er í fleirtölu. Þetta er NOR-NORK-mynd af „ukan“ (að eiga).
 - id: ex-zs-mc1
   type: multiple-choice
-  prompt: Hvernig segir maður "þrjú" á baska?
+  prompt: Hvernig segirðu „þrír“ á basknesku?
   options:
   - bat
   - bi
@@ -58,14 +58,14 @@ exercises:
     es: Hvað ertu gömul/gamall?
 ---
 
-Til að tala um hve margir fjölskyldumeðlimir eru, notum við:
+Hér eru tvær leiðir til að tala um stærð fjölskyldunnar.
 
-- **Zenbat senide zarete? ** → "Hversu margir systkini eru þér?" (spurður í fleiri: heildarfjöldi systkina, þar á meðal þig)
-- **Familia handi/txiki bat dut. ** → "Ég er með stóra/lítil fjölskyldu".
+- **Zenbat senide zarete?** — Hvað eruð þið mörg systkinin? Spurt er um heildarfjöldann, að þér meðtalinni eða meðtöldum.
+- **Familia handi/txiki bat dut.** — Ég á stóra eða litla fjölskyldu.
 
 ## Tölur frá 1 til 10
 
-| Tölur | Baskneska |
+| Tala | Baskneska |
 |---|---|
 | 1 | *bat* |
 | 2 | *bi* |
@@ -78,25 +78,25 @@ Til að tala um hve margir fjölskyldumeðlimir eru, notum við:
 | 9 | *bederatzi* |
 | 10 | *hamar* |
 
-## Að segja hve margir þú hefur
+## Að segja hvað þú átt mörg systkini
 
-Hér er fyrsti form verbsins **ukan** (að hafa), sem við munum skoða ítarlega í næstu kennslum:
+Hér kynnistu sögninni **ukan** („að eiga“), sem þú lærir nánar í komandi kennslustundum.
 
-- **Anaia bat dut.** Ég á einn bróður.
-- **Bi anaia ditut.** Ég á tvo bræður.
-- **Hiru seme ditut.** Ég á þrjá synir.
-- **Ez dut anaiarik. ** — Ég hef ekki bræður.
+- **Anaia bat dut.** — Ég á einn bróður.
+- **Bi anaia ditut.** — Ég á tvo bræður.
+- **Hiru seme ditut.** — Ég á þrjá syni.
+- **Ez dut anaiarik.** — Ég á enga bræður.
 
-> **dut**is used when what you have is**a single thing**or a noun in the singular.**ditut**is used when you have**several things**. It's like the difference between "I have a book" (singular) and "I have books" (plural).
+> Notaðu **dut** þegar það sem þú átt er eitt eða stendur í eintölu. Notaðu **ditut** þegar það er fleira en eitt. Berðu saman „ég á bók“ og „ég á bækur“.
 
-## Týpísk orðalag í innleiðingum
+## Algengar setningar þegar þú kynnir þig
 
-- *Familia handi bat dut: bi anaia eta arreba bat.* — Ég er með stóra fjölskyldu: tvo bræður og eina systur.
-- *Senide bakarra naiz.* Ég er einbjarga barn.
+- *Familia handi bat dut: bi anaia eta arreba bat.* — Ég á stóra fjölskyldu, tvo bræður og eina systur.
+- *Senide bakarra naiz.* — Ég er einkabarn.
 - *Zure familia handia da?* — Er fjölskyldan þín stór?
 
 ## Aldur
 
-- **Zenbat urte dituzu?** Hve gamall ertu?
-- **Hogeita hamar urte ditut.** Ég er þrjátíu ára.
-- **Hirurogeita hamabost urte ditu. ** — Hann/hon er 75 ára gamall.
+- **Zenbat urte dituzu?** — Hvað ertu gömul eða gamall?
+- **Hogeita hamar urte ditut.** — Ég er þrjátíu ára.
+- **Hirurogeita hamabost urte ditu.** — Hann eða hún er sjötíu og fimm ára.

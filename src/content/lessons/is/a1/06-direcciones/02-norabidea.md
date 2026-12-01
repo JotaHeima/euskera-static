@@ -31,14 +31,14 @@ exercises:
     es: snúðu við
 - id: ex-no-mc1
   type: multiple-choice
-  prompt: Hvernig myndirðu segja "festu vinstri við umferðarljósina"?
+  prompt: Hvernig segirðu „Beygðu til vinstri við umferðarljósið“?
   options:
   - Jo ezkerrera semaforora
   - Jo ezkerrera semaforoan
   - Joan semaforoa ezkerrera
   - Semaforora ezkerrera
   answer: 1
-  explanation: '" Jo ezkerrera " (vegar vinstri) + staðsetning með " -an": "semaforoan " (á ljósleiðara).'
+  explanation: „Jo ezkerrera“ merkir „beygðu til vinstri“. Staðarendingin „-an“ gefur *semaforoan*, „við umferðarljósið“.
 - id: ex-no-mc2
   type: multiple-choice
   prompt: '"Zeharkatu" þýðir...'
@@ -48,7 +48,7 @@ exercises:
   - að snúa
   - að fara upp
   answer: 1
-  explanation: '"Zeharkatu kalea / zebrabidea" = að fara yfir götu / göngustöðina.'
+  explanation: „Zeharkatu kalea / zebrabidea“ merkir „farðu yfir götuna / gangbrautina“.
 - id: ex-no-fb1
   type: fill-in-blank
   prompt: Farðu beint = ___ aurrera.
@@ -57,17 +57,17 @@ exercises:
   - segi
   - Jarraitu
   - jarraitu
-  explanation: '" Segi aurrera " eða " jarraitu aurrera " — bæði eru gildandi fyrir " fara beint. "'
+  explanation: Bæði „segi aurrera“ og „jarraitu aurrera“ geta merkt „farðu beint áfram“.
 - id: ex-no-mc3
   type: multiple-choice
-  prompt: Viltu spyrja um leiðbeiningar til sjúkrahússins.
+  prompt: Hvernig spyrðu til vegar að sjúkrahúsinu?
   options:
   - Non dago ospitalea?
   - Nora doa ospitalea?
   - Nondik dator ospitalea?
   - Nongoa da ospitalea?
   answer: 0
-  explanation: '"Non dago...?" spyr hvar eitthvað er; tilvalið til að spyrja um leið.'
+  explanation: „Non dago…?“ merkir „Hvar er …?“ og er algeng spurning þegar beðið er um leiðbeiningar.
 - id: ex-no-fc
   type: flashcards
   cards:
@@ -113,27 +113,27 @@ exercises:
     es: langt í burtu
 ---
 
-Þegar einhver spyr þig hvernig þú kemst einhversstaðar — eða þegar þú villir og þarft að spyrja — þú þarft nokkrar nauðsynlegar gerfisorð og gagnantekningar af leiðinni. Í þessari kennslu munum við fjalla um það sem er mikilvægt.
+Hér lærirðu algengustu boðháttarmyndirnar, stefnuorðin og kennileitin sem þú þarft til að spyrja til vegar eða vísa öðrum veginn.
 
-## Grunnleg kröfur
+## Algengar boðháttarmyndir
 
-Á baska er staðfestingartekning hreyfingarverfa mjög bein:
+Hér eru nokkrar algengar sagnir í boðhætti.
 
-| Formið | Grunnvirki | Merking |
+| Boðháttur | Grunnmynd | Merking |
 |---|---|---|
-| **Jo** | jo | höfuð (jo ezkerrera = vinstri snúningur) |
-| **Segi**/**Jarraitu** | segitu / jarraitu | fylgja, halda áfram |
-| **Hartu** | hartu | Taktu (hartu kale hau = taktu þessa götu) |
+| **Jo** | jo | sláðu eða stefndu (*jo ezkerrera* = beygðu til vinstri) |
+| **Segi** / **Jarraitu** | segitu / jarraitu | haltu áfram |
+| **Hartu** | hartu | taktu (*hartu kale hau* = farðu þessa götu) |
 | **Igo** | igo | Farðu upp |
-| **Jaitsi** | jaitsi | fara niður |
-| **Sartu** | sartu | að koma inn |
-| **Irten** | irten | útgengi |
+| **Jaitsi** | jaitsi | farðu niður |
+| **Sartu** | sartu | komdu inn |
+| **Irten** | irten | farðu út |
 | **Zeharkatu** | zeharkatu | farðu yfir |
-| **Iritsi**/**heldu** | iritsi / heldu | koma (... arte = "til...") |
+| **Iritsi** / **heldu** | iritsi / heldu | komdu á áfangastað (… arte = „þangað til“ eða „að“) |
 
-> *Jo* þýðir bókstaflega "að slá", en það er notað líffræðilega sem "að stefna í átt til": **jo ezkerrera** = " snúa vinstri".
+> Bókstaflega merkir *jo* „að slá“. Það getur líka merkt „að stefna í átt að“, eins og **jo ezkerrera**, „beygðu til vinstri“.
 
-## Tæp og vísbendingar
+## Stefnur og leiðarlýsingar
 
 | Baskneska | Íslenska |
 |---|---|
@@ -142,42 +142,42 @@ exercises:
 | *aurrera* | áfram |
 | *atzera* | aftur á bak |
 | *zuzen* | beint |
-| *gora* | upp á |
+| *gora* | upp |
 | *behera* | niður |
 
-> Athugasemd: Til að benda **átt í átt að** er notuð viðfylgjandi `-ra` (sem þú munt sjá í dýptum í kennslu 03): *ezkerre-ra* (til vinstri), *aurre-ra* (fram), *atze-ra* (til baka). Sama gildir um *gora* og *behera*.
+> Endingin `-ra` gefur til kynna stefnu, til dæmis *ezkerre-ra* (til vinstri), *aurre-ra* (áfram) og *atze-ra* (aftur á bak). Sama ending sést í *gora* og *behera*. Þú lærir meira um hana í þriðju kennslustund.
 
-## Týpískir kennileiti
+## Algeng kennileiti
 
 | Baskneska | Íslenska |
 |---|---|
 | *semaforoa* | umferðarljós |
-| *bidegurutzea* | kross, milliþrenging |
-| *zebrabidea* | gönguþverun |
-| *biribilgunea* / *errotonda* | umferðarleið |
-| *aldapa* | brún, hlið |
-| *eskailerak* | stigi |
-| *zubia* | brún |
+| *bidegurutzea* | gatnamót |
+| *zebrabidea* | gangbraut |
+| *biribilgunea* / *errotonda* | hringtorg |
+| *aldapa* | brekka |
+| *eskailerak* | stigi, tröppur |
+| *zubia* | brú |
 | *errepidea* | vegur |
 | *kalea* | gata |
 
-## Dæmi um orðalag
+## Algengar setningar
 
-- **Jo ezkerrera bidegurutzean. ** — Vanga vinstri við yfirbragð.
-- **Segi aurrera semaforora arte. ** — Farðu beint til umferðarljós.
-- **Zeharkatu zebrabidea. ** — Farið yfir göngustöðina.
-- **Igo eskailerak eta sartu eraikinean. ** — Farðu upp trappurnar og komdu inn í húsinu.
-- **Jaitsi aldapa, eta gero jo eskuinera. ** — Farðu niður bakkann og snúa síðan til hægri.
-- **Egin atzera; gehiegi joan zara.** Farðu aftur, þú hefur farið of langt.
+- **Jo ezkerrera bidegurutzean.** — Beygðu til vinstri á gatnamótunum.
+- **Segi aurrera semaforora arte.** — Farðu beint áfram að umferðarljósinu.
+- **Zeharkatu zebrabidea.** — Farðu yfir gangbrautina.
+- **Igo eskailerak eta sartu eraikinean.** — Farðu upp tröppurnar og inn í húsið.
+- **Jaitsi aldapa, eta gero jo eskuinera.** — Farðu niður brekkuna og beygðu svo til hægri.
+- **Egin atzera; gehiegi joan zara.** — Snúðu við, þú ert komin eða kominn of langt.
 
-## Bið um leiðbeiningar og gef
+## Að spyrja til vegar og vísa öðrum veginn
 
-> — *Barkatu, **non dago** udaletxea?* Afgefðu, hvar er bæjarstjórn?
+> — *Barkatu, **non dago** udaletxea?* — Afsakaðu, hvar er ráðhúsið?
 >
-> — ***Segi aurrera**semaforora arte. Han**jo eskuinera**eta**zeharkatu** plaza. Udaletxea elizaren ondoan dago. * — Farðu beint til umferðarljósins. Þar, snúa hægri og yfir torgið. Ráðhúsið er við hlið kirkjunnar.
+> — ***Segi aurrera** semaforora arte. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Farðu beint áfram að umferðarljósinu. Beygðu þar til hægri og farðu yfir torgið. Ráðhúsið er við hlið kirkjunnar.
 >
-> — *Eta gertu **dago**?* — Og er hún nálægt?
+> — *Eta gertu **dago**?* — Er það nálægt?
 >
-> — *Bai, oso gertu. Bost minutu oinez.* Já, mjög nálægt. Fimm mínútna göngufjarlægð.
+> — *Bai, oso gertu. Bost minutu oinez.* — Já, mjög nálægt. Fimm mínútna gangur.
 
-> **Tilvísun:** margar leiðbeiningar fylgja fastri mynstri: álagandi (*jo*, *segi*, *zeharkatu* ) + stað með eftirfylgni (*ezkerrera*, *semaforora*, *zebrabidea*). Ef þú minnir mynstrið geturðu kjaft langar leiðbeiningar með því að sameina hluti.
+> Í mörgum leiðarlýsingum stendur boðháttur (*jo*, *segi*, *zeharkatu*) með stað eða stefnu (*ezkerrera*, *semaforora*, *zebrabidea*). Tengdu saman fleiri en eina slíka setningu til að lýsa lengri leið.

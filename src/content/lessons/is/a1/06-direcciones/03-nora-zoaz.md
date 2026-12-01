@@ -14,26 +14,26 @@ covers:
 exercises:
 - id: ex-nz-mc1
   type: multiple-choice
-  prompt: Hvernig segirðu "Ég fer í Bilbao"?
+  prompt: Hvernig segirðu „Ég fer til Bilbao“?
   options:
   - Bilbon noa
   - Bilbora noa
   - Bilbotik noa
   - Bilboan noa
   answer: 1
-  explanation: '"Bilbo" + eftirlið -ra (NORA mál) = "Bilbora", "til Bilbao".'
+  explanation: Við „Bilbo“ bætist endingin „-ra“ í NORA-falli. „Bilbora“ merkir „til Bilbao“.
 - id: ex-nz-fb1
   type: fill-in-blank
   prompt: Ég fer heim = Etxe___ noa.
   answers:
   - ra
-  explanation: '"Etxe" + ra = "etxera" (til heimasíðu). -ra eftirfylgni er NORA Málið.'
+  explanation: „Etxe“ með endingunni „-ra“ verður „etxera“ (heim). Endingin vísar til áfangastaðar í NORA-falli.
 - id: ex-nz-fb2
   type: fill-in-blank
-  prompt: Ég fer í Madrid = Madril___ noa.
+  prompt: Ég fer til Madrídar = Madril___ noa.
   answers:
   - era
-  explanation: 'Eftir samhljómsorð bætir viðfylgjandi -e-: "Madril" → "Madrilera ".'
+  explanation: Eftir samhljóð kemur „-e-“ á milli stofns og endingar, eins og í „Madril“ → „Madrilera“.
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Hvað þýðir Eskolara doa?
@@ -43,7 +43,7 @@ exercises:
   - Hann kemur úr skólanum.
   - Hann er frá skólanum.
   answer: 1
-  explanation: '" Eskola" + ra (NORA mál) = " eskolara " (að skólann); " doa " = "hann/hún fer".'
+  explanation: „Eskola“ með NORA-endingunni „-ra“ gefur „eskolara“ („í skólann“). „Doa“ merkir „hann eða hún fer“.
 - id: ex-nz-fb3
   type: fill-in-blank
   prompt: Við förum í garðinn. Parke___ goaz.
@@ -53,12 +53,12 @@ exercises:
   type: multiple-choice
   prompt: Hvað þýðir "Zertara zoaz tabernara?"
   options:
-  - Hver fer í bar?
-  - Hvað bar kemurðu frá?
-  - Af hverju ætlarðu í bar?
+  - Hver fer á barinn?
+  - Af hvaða bar kemurðu?
+  - Í hvaða erindum ferðu á barinn?
   - Hvar er barinn?
   answer: 2
-  explanation: '" Zertara " = hvað fyrir (það gera hvað); þú svarar venjulega með gervi + -tzera: "kafe bat hartzera " (að fá kaffi).'
+  explanation: „Zertara“ spyr um tilgang ferðar. Svaraðu með sögn og endingunni „-tzera“, til dæmis „kafe bat hartzera“ („til að fá sér kaffi“).
 - id: ex-nz-fc
   type: flashcards
   cards:
@@ -111,81 +111,81 @@ exercises:
     es: Til að versla
 ---
 
-The **NORA case** (also called *adlative*) marks the **destination**of a movement: where you are going. In English, it's usually translated with the preposition**"to"** ("I'm going *to* the house", "*to* Bilbao", "*to the* park").
+**Stefnufallið NORA** segir **hvert** einhver eða eitthvað fer. Á íslensku samsvarar það til dæmis „heim“, „til Bilbao“ eða „í garðinn“.
 
-## Spurningin: Nora?
+## Spurt með Nora?
 
 | Spurning | Íslenska |
 |---|---|
 | ***Nora* zoaz?** | Hvert ertu að fara? |
-| ***Nora* doa?** | Hvert ætlar hann? |
+| ***Nora* doa?** | Hvert er hann eða hún að fara? |
 | ***Nora* goaz?** | Hvert erum við að fara? |
-| ***Nora* doaz?** | Hvert eru þeir á að fara? |
+| ***Nora* doaz?** | Hvert eru þau að fara? |
 
-## Sjúfð: -ra
+## Endingin -ra
 
-Til að svara við bætum **`-ra`** við áfangastaðnum:
+Bættu endingunni **`-ra`** við staðarheitið. Form hennar fer eftir síðasta hljóði orðsins.
 
-| Endur staðsins | Mýstur | Dæmi |
+| Síðasta hljóð orðsins | Ending | Dæmi |
 |---|---|---|
-| -a (eign, *eskola* ) | + ra | eskola → **eskolara** |
-| Vokal án loka -a (*Bilbo*, *etxe* ) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Samhljómsorð (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| -a sem tilheyrir orðinu (*eskola*) | + ra | eskola → **eskolara** |
+| Annað sérhljóð (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
+| Samhljóð (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
 
-## Tafla um dæmi
+## Dæmi í setningum
 
-| Staður | form -ra | Dæmi um setning |
+| Staður | Mynd með -ra | Dæmi |
 |---|---|---|
-| etxe (hús) | **etxera** | *Etxera noa. * — Ég fer heim. |
-| eskola | **eskolara** | *Eskolara doaz.* — Þeir fara í skóla. |
-| euskaltegi | **euskaltegira** | *Euskaltegira goaz. * — Við förum í euskaltegi. |
-| taberna | **tabernara** | *Tabernara zoaz?* — Ætlarðu að fara í bar? |
-| lan (starf) | **lanera** | *Lanera nator. * — Ég er að koma í vinnuna. (og einnig -era eftir samhljómsorð) |
-| Bilbo | **Bilbora** | *Bilbora doa. * — Hann / hún fer í Bilbao. |
-| Donostia | **Donostiara** | *Donostiara goaz asteburuan, * — Við förum til Donostia um helgina. |
-| Madril | **Madrilera** | *Madrilera doaz. * — Þeir fara til Madrid. |
-| mendi (fjall) | **mendira** | *Mendira goaz larunbatean. * — Við förum á fjallið á laugardag. |
+| etxe (hús) | **etxera** | *Etxera noa.* — Ég fer heim. |
+| eskola | **eskolara** | *Eskolara doaz.* — Þau fara í skólann. |
+| euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — Við förum í baskneskuskólann. |
+| taberna | **tabernara** | *Tabernara zoaz?* — Ertu að fara á barinn? |
+| lan (vinna) | **lanera** | *Lanera nator.* — Ég kem í vinnuna. Notaðu líka -era hér á eftir samhljóði. |
+| Bilbo | **Bilbora** | *Bilbora doa.* — Hann eða hún fer til Bilbao. |
+| Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — Við förum til Donostia um helgina. |
+| Madril | **Madrilera** | *Madrilera doaz.* — Þau fara til Madrídar. |
+| mendi (fjall) | **mendira** | *Mendira goaz larunbatean.* — Við förum á fjallið á laugardaginn. |
 
-> **Hrað ráð:** *non* → *nora* fylgja sama mynstri og *kale-an* → *kale-ra*. Ef þú veist hvernig á að mynda *Bilbon* (í Bilbao ), þá veist þú þegar hvernig á að forma *Bilbora* (til Bilbao ): bara breyta *-n* til *-ra*. Ef þú veist hvernig á að mynda *Madrilen*, þá veist þú hvernig á að forma *Madrilera*.
+> *Non* og *nora* tengjast eins og *kale-an* og *kale-ra*. Berðu saman *Bilbon* (í Bilbao) og *Bilbora* (til Bilbao), eða *Madrilen* og *Madrilera*. Staðarendingin *-n* víkur fyrir stefnuendingunni *-ra*.
 
-## Zertara"Hvers vegna?"
+## Zertara? — Í hvaða erindum?
 
-Til að spyrja **hvað** þú ert að fara fyrir (með hvaða tilgang), notaðu **Zertara zoaz? **og svaraðu með verbi + eftirfylgni**`-tzera`**:
+Spurðu **Zertara zoaz?** til að vita í hvaða erindum einhver fer. Í svarinu fær sögnin endinguna **`-tzera`**.
 
 | Spurning | Svar |
 |---|---|
-| *Zertara zoaz tabernara?* | *Kafea hartzera. * — Til að fá kaffi. |
-| *Zertara doa Kepa supermerkatura?* | *Erostera. * — Til kaups/verslunar. |
-| *Zertara goaz mendira?* | *Ibiltzera. * — Að ganga. |
-| *Zertara doaz hondartzara?* | *Igeri egitera. * — Til að synda. |
+| *Zertara zoaz tabernara?* | *Kafea hartzera.* — Til að fá mér kaffi. |
+| *Zertara doa Kepa supermerkatura?* | *Erostera.* — Til að versla. |
+| *Zertara goaz mendira?* | *Ibiltzera.* — Til að ganga. |
+| *Zertara doaz hondartzara?* | *Igeri egitera.* — Til að synda. |
 
-> **Snið:** * (virk í þáttformi) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Það er aðallega "to + infinitive" á íslensku.
+> Bættu *-t(z)era* við sögnina, eins og *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera* og *bisitatu → bisitatzera*. Á íslensku er oft sagt „til að“ á undan nafnhætti.
 
-## Minniskonversjón
+## Stutt samtal
 
-> — *Nora zoaz, Maialen?* Hvar ertu að fara? Maialen?
+> — *Nora zoaz, Maialen?* — Hvert ertu að fara, Maialen?
 >
-> — *Euskaltegira noa.* Ég ætla í euskaltegi.
+> — *Euskaltegira noa.* — Ég er að fara í baskneskuskólann.
 >
-> — *Eta zertara?* — Og fyrir hverju?
+> — *Eta zertara?* — Og í hvaða erindum?
 >
-> — *Klasera, noski! Euskara ikastera. * — Til náms, auðvitað!
+> — *Klasera, noski! Euskara ikastera.* — Í tíma, auðvitað! Til að læra basknesku.
 >
 > — *Eta gero?* — Og eftir það?
 >
-> — *Tabernara goaz lagunekin pote bat hartzera.* — Við erum að fara til bar Ég er með vini til að fá drykk.
+> — *Tabernara goaz lagunekin pote bat hartzera.* — Við förum á barinn með vinunum og fáum okkur drykk.
 
-## Tilgangssviðorð
+## Stefnuatviksorð
 
-Sýningarmenn hafa einnig form sitt NORA:
+Staðaratviksorðin hafa líka sérstaka stefnumynd í NORA-falli.
 
-| NON (staða) | NORA (stefna) | Merking |
+| NON (staður) | NORA (stefna) | Merking |
 |---|---|---|
-| hemen | **hona** | til hér |
-| hor | **horra** | til þar (nær þig) |
-| han | **hara** | til þar (á þarna) |
+| hemen | **hona** | hingað |
+| hor | **horra** | þangað til þín |
+| han | **hara** | þangað lengra frá |
 
-- **Hona zatoz?** Ætlarðu að koma hingað?
+- **Hona zatoz?** — Kemurðu hingað?
 - **Hara doaz.** — Þeir fara þangað.
 
-> **Important reminder:** this confuses many people at first: *etxean* (at home) ≠ *etxera* (to home) ≠ *etxetik* (from home, lesson 04). The three look similar because they all talk about "home", but the information is completely different. Make a mental note: **NON = -an (to be somewhere)**, **NORA = -ra (to go somewhere)**, **NONDIK = -tik (to come from somewhere, lesson 4)**.
+> Berðu saman *etxean* (heima), *etxera* (heim) og *etxetik* (að heiman, sjá fjórðu kennslustund). Öll orðin vísa til heimilis en endingarnar svara ólíkum spurningum. **NON = -an** (hvar), **NORA = -ra** (hvert) og **NONDIK = -tik** (hvaðan).

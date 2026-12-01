@@ -93,101 +93,101 @@ exercises:
     es: Hvað sagðirðu?
 ---
 
-Þessi námskeið er að víkja um fortíðartíma til **NOR-NORK** gerfjum (transitive: I it, you it, he/she it). Það er grunnurinn til að segja frá öllum aðgerðum sem hafa hlutverk: * ég borðaði, sá, gerði, sagði, keypti, kallaði..*
+Nú skoðum við **NOR-NORK-sagnir** í þátíð. Þetta eru áhrifssagnir og þær hafa andlag, til dæmis þegar við segjum „ég borðaði“, „ég sá“, „ég gerði“, „ég sagði“, „ég keypti“ eða „ég hringdi“.
 
-## Formúla
+## Myndun þátíðar
 
 > **partizipioa + nuen / zenuen / zuen / genuen / zenuten / zuten**
 
-| Fornafn | Síðasta tími *dut* | Íslenska |
+| Fornafn | Þátíð *dut* | Íslenska |
 |---|---|---|
-| nik | **nuen** | Ég það. |
-| zuk | **zenuen** | þú það |
-| hark | **zuen** | hann/hún |
-| guk | **genuen** | Við það |
-| zuek | **zenuten** | þú (pl.) það |
-| haiek | **zuten** | gera þeir það |
+| nik | **nuen** | ég … það |
+| zuk | **zenuen** | þú … það |
+| hark | **zuen** | hann/hún … það |
+| guk | **genuen** | við … það |
+| zuek | **zenuten** | þið … það |
+| haiek | **zuten** | þau … það |
 
-> Formið ** enda alltaf ** á **-n**, og fyrsta stafið er persónuskilti: **n-** (I), **z-** (you/you pl./they), **g-** (we).
+> Allar myndirnar enda á **-n**. Fyrsti stafurinn gefur til kynna persónu: **n-** („ég“), **z-** („þú“, „þið“, „hann/hún“ eða „þau“) og **g-** („við“).
 
-## Fjölfjarðarefni — *nituen*
+## Andlag í fleirtölu með *nituen*
 
-Ef hlutinn er **plural** (bókarnir, miðar, bjórar) breytast aukaverkanir í röðinni **-itu-**:
+Ef andlagið er í **fleirtölu** (bækurnar, miðarnir, bjórarnir) fær hjálparsögnin **-itu-**.
 
-| Fornafn | Flestfjarðar aðstoðar | Íslenska |
+| Fornafn | Hjálparsögn með fleirtöluandlagi | Íslenska |
 |---|---|---|
-| nik | **nituen** | Ég þá. |
-| zuk | **zenituen** | þú þau |
-| hark | **zituen** | hann/hún |
-| guk | **genituen** | Við þá |
-| zuek | **zenituzten** | þú (pl.) þau |
-| haiek | **zituzten** | þeim |
+| nik | **nituen** | ég … þá/þær/þau |
+| zuk | **zenituen** | þú … þá/þær/þau |
+| hark | **zituen** | hann/hún … þá/þær/þau |
+| guk | **genituen** | við … þá/þær/þau |
+| zuek | **zenituzten** | þið … þá/þær/þau |
+| haiek | **zituzten** | þau … þá/þær/þau |
 
 ## Dæmi
 
 | Íslenska | Baskneska |
 |---|---|
-| Ég át bjór. | *Pintxoak jan **nituen*** |
+| Ég borðaði pintxos | *Pintxoak jan **nituen*** |
 | Ég sá kvikmynd | *Film bat ikusi **nuen*** |
-| Þeir gerðu kvöldmat. | *Afaria egin **zuten*** |
-| Hvað sagði hann? | *Zer esan **zuen**?* |
-| Við keyptum brauð. | *Ogia erosi **genuen*** |
-| Hann/hún seldi tvö mótorhjól | *Bi motoak saldu **zituen*** |
+| Þau útbjuggu kvöldmatinn | *Afaria egin **zuten*** |
+| Hvað sagði hann/hún? | *Zer esan **zuen**?* |
+| Við keyptum brauð | *Ogia erosi **genuen*** |
+| Hann/hún seldi bæði mótorhjólin | *Bi motoak saldu **zituen*** |
 
-## Snúðfræðir : *eduki* og *jakin*
+## Ósamsettar myndir *eduki* og *jakin*
 
-Tveir mjög algengir verbi halda **synthetic** forminu í fortíðinni, rétt eins og í núverandi (*daukat, dakit*):
+Tvær algengar sagnir hafa **ósamsettar** þátíðarmyndir, rétt eins og í nútíð (*daukat, dakit*).
 
-### *Eduki* (að eiga, í eigu)
+### *Eduki* („að hafa“ eða „að eiga“)
 
 | Fornafn | Mynd | Íslenska |
 |---|---|---|
 | ni | **neukan** | ég átti |
-| zu | **zeneukan** | hefur þú |
+| zu | **zeneukan** | þú áttir |
 | hura | **zeukan** | hann/hún átti |
 | gu | **geneukan** | við áttum |
-| zuek | **zeneukaten** | þú (pl.) hefur |
-| haiek | **zeukaten** | höfðu þeir |
+| zuek | **zeneukaten** | þið áttuð |
+| haiek | **zeukaten** | þau áttu |
 
-### *Jakin* (til að vita)
+### *Jakin* („að vita“)
 
 | Fornafn | Mynd | Íslenska |
 |---|---|---|
 | ni | **nekien** | ég vissi |
-| zu | **zenekien** | Vissirðu það? |
+| zu | **zenekien** | þú vissir |
 | hura | **zekien** | hann/hún vissi |
-| gu | **genekien** | vissum við |
-| zuek | **zenekiten** | þú (plan.) vissi |
-| haiek | **zekiten** | vita þeir |
+| gu | **genekien** | við vissum |
+| zuek | **zenekiten** | þið vissuð |
+| haiek | **zekiten** | þau vissu |
 
-> *Anbotok bizikleta gorri bat **zeukan** umetan.* — Anboto átti rautt hjól sem barn.
+> *Anbotok bizikleta gorri bat **zeukan** umetan.* — Anboto átti rautt reiðhjól sem barn.
 >
-> *Ez **zekien** non bizi ginen.* — Hann vissi ekki hvar við bjuggum.
+> *Ez **zekien** non bizi ginen.* — Hann/hún vissi ekki hvar við bjuggum.
 
-## Tvö lykilatriði NOR-NORK í fortíðinni
+## Fall frumlags og samræmi við andlag
 
-**1. -k merkingin á viðfangsefni.** Líkt og nú, þá tekur viðfangsefni sem framkvæmir aðgerðin ergative mál:
+**1. Frumlagið fær -k.** Frumlag áhrifssagnar stendur í gerandafalli, rétt eins og í nútíð.
 
-> *Garazi**k** afaria egin **zuen**.* — Garazi gerði kvöldmat.
+> *Garazi**k** afaria egin **zuen**.* — Garazi útbjó kvöldmatinn.
 >
-> *Lander**rek** sarrerak erosi **zituen**.* — Lander keypti miðlana.
+> *Lander**rek** sarrerak erosi **zituen**.* — Lander keypti miðana.
 
-**2. Samning við hlutinn.** Ef hlutinn er einstæður → *nuen / zuen*; ef hann er fleiri → *nituen / zituen*. Það er sama regla og í nútíma.
+**2. Hjálparsögnin samræmist andlaginu.** Með andlagi í eintölu notarðu *nuen / zuen* og með andlagi í fleirtölu notarðu *nituen / zituen*. Sama regla gildir í nútíð.
 
-## Negrun
+## Neitun
 
-> *Atzo ez nuen filmik ikusi.* — Ég sá enga mynd í gær.
+> *Atzo ez nuen filmik ikusi.* — Ég sá enga kvikmynd í gær.
 >
 > *Ainarak ez zuen ezer esan.* — Ainara sagði ekkert.
 >
 > *Ez genituen sarrerak erosi.* — Við keyptum ekki miðana.
 
-> Þegar hlutinn er neitaður, það birtist oft í deild case: *filmik, ezer, txikirik*. Það er sama *-rik* sem þú sáð í A1.
+> Í neitandi setningum eru myndir eins og *filmik, ezer, txikirik* algengar. Í *filmik* og *txikirik* sérðu sömu hlutdeildarendingu *-rik* og á A1-stigi.
 
-## Mini-Frásögn
+## Stutt frásögn
 
 > *Aurreko larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
-Sjáðu hvernig NOR form (*joan ziren, egon ziren*) og NOR-NORK form (*eman zuten, irakurri zuten, prestatu zuten*) eru blandað saman.
+Hér koma bæði NOR-myndir (*joan ziren, egon ziren*) og NOR-NORK-myndir (*eman zuten, irakurri zuten, prestatu zuten*) fyrir í sömu frásögn.
 
-> **Nota:** í næstu kennslu, þú munt sjá ** synthetic verbs í fortíð ** (*nindoan, nentorren, nenbilen*) sem fylla NOR fortíðartíma.
+> Í næstu kennslustund skoðum við fleiri **ósamsettar þátíðarmyndir** NOR-sagna (*nindoan, nentorren, nenbilen*).

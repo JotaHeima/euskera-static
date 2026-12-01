@@ -19,7 +19,7 @@ exercises:
   - Tvö einstaklingsherbergi
   - Borð fyrir tvo með morgunverði
   answer: 1
-  explanation: '*Gela bikoitza* er tveggja manna herbergi og *gosaria barne* merkir „morgunverður innifalinn“. *Nahi nuke* (mig langar) er kurteis beiðni.'
+  explanation: '*Gela bikoitza* er tveggja manna herbergi og *gosaria barne* merkir „morgunverður innifalinn“. *Nahi nuke* (ég vildi gjarnan fá) er kurteis beiðni.'
 - id: ex-a2-bi3-mc2
   type: multiple-choice
   prompt: Hvar sækirðu lykilinn við komu á hótelið?
@@ -90,31 +90,31 @@ exercises:
     es: Þráðlaust net er ókeypis
 ---
 
-Þú veist þegar hvernig á að komast þangað; nú er kominn tími til **sleep**. Frá hótelinu til landshúsinu (*landetxea* — mjög dæmigerð í Baskalandi), þetta námskeið fjallar um bókun, innritun og spurningar á dvölum þínum.
+Þegar þú ert komin eða kominn á leiðarenda þarftu **gistingu**. Hér lærirðu að bóka herbergi, skrá þig inn og spyrja um það sem þig vantar meðan á dvölinni stendur, hvort sem þú gistir á hóteli eða í sveitagistingu (*landetxea*).
 
-## Hvar á að sofa?
+## Gististaðir
 
 | Íslenska | Baskneska |
 |---|---|
-| Hótelið | *hotela* |
-| Gestahúsið. | *pentsioa* |
-| Sveitahúsið. | *landetxea* |
-| Gehenna | *aterpetxea* |
-| Búðirnar | *kanpina* |
+| Hótel | *hotela* |
+| Gistiheimili | *pentsioa* |
+| Sveitagisting | *landetxea* |
+| Farfuglaheimili | *aterpetxea* |
+| Tjaldsvæði | *kanpina* |
 
-## Pöntun
+## Að bóka gistingu
 
-> *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Mig langar að panta fyrir næstu helgi.
+> *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Halló, mig langar að bóka herbergi fyrir næstu helgi.
 >
-> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — Tvöfalt herbergi í tvær nætur.
+> ***Gela bikoitz bat**, bi gau**etarako**, mesedez.* — Eitt tveggja manna herbergi í tvær nætur, takk.
 >
-> ***Gosaria barne** dago?* — Er morgunmaturinn innifalið?
+> ***Gosaria barne** dago?* — Er morgunmatur innifalinn?
 >
-> ***Zenbat da gaua**?* — Hvað kostar það á kvöldi?
+> ***Zenbat da gaua**?* — Hvað kostar nóttin?
 
-Málfræðiatriði þessarar lexíu er **afkóðunarmál -rako / -etarako** (recurrpage): *gau baterako* (í eina nótt), *astebururako* (Þú sást það á helgi. A1 með *norentzat* (Fyrir hvern - þetta er frændi hans fyrir tíma og hluti.
+Endingarnar **-rako** og **-etarako** segja hvaða tíma bókunin er ætluð, til dæmis *gau baterako* („í eina nótt“) og *astebururako* („fyrir helgina“). Þær gegna svipuðu hlutverki og *norentzat*, sem segir hverjum eitthvað er ætlað.
 
-## Á móttöku.
+## Í móttökunni
 
 > *— Arratsalde on! **Erreserba bat daukat**, Etxeberria izenean.*
 >
@@ -128,14 +128,14 @@ Málfræðiatriði þessarar lexíu er **afkóðunarmál -rako / -etarako** (rec
 >
 > *— Bai, **doan**. Pasahitza giltzarekin batera daukazu.*
 
-## Beiðni og óskir meðan þú ert hér
+## Spurningar meðan á dvöl stendur
 
 | Íslenska | Baskneska |
 |---|---|
-| Hvenær er útvarpið? | *Zer ordutan utzi behar da gela?* |
-| Eru laus herbergi? | *Gelarik badago libre?* |
-| Það er gott útsýni úr herberginu | *Gelak bista ederra du* |
-| Geturðu hringt í mig? 7? | *Zazpietan esnatuko nauzu, mesedez?* |
-| Allt er fullkomið, takk fyrir | *Dena primeran, eskerrik asko* |
+| Klukkan hvað þarf að rýma herbergið? | *Zer ordutan utzi behar da gela?* |
+| Eru einhver herbergi laus? | *Gelarik badago libre?* |
+| Það er fallegt útsýni úr herberginu | *Gelak bista ederra du* |
+| Geturðu vakið mig klukkan sjö, takk? | *Zazpietan esnatuko nauzu, mesedez?* |
+| Allt var frábært, takk fyrir | *Dena primeran, eskerrik asko* |
 
-> **Athugasemd:** e. h. *landetxeak* (Gestahús í dreifbýlinu eru gimsteinn ferðamanna, bændaheimilis, kvöldverður og þögn. *gela bikoitz bat nahi nuke* og fara segja *datorren urtean itzuliko gara*. 😄
+> **Menning:** Í Baskalandi er vinsælt að gista á sveitabæjum (*landetxeak*), fá sér morgunmat úr héraði og njóta kyrrðarinnar. Þú getur bókað með *gela bikoitz bat nahi nuke* og kvatt með *datorren urtean itzuliko gara*.

@@ -58,7 +58,7 @@ exercises:
   - eu: joaten ginen
     es: við fórum venjulega
   - eu: irakasle nintzen
-    es: ég/hann/hún var kennari
+    es: ég var kennari
   - eu: jaten ari nintzen
     es: ég var að borða
   - eu: lanean ari ginen
@@ -86,110 +86,110 @@ exercises:
     es: ég fór til Bilbao í gær
 ---
 
-Baska **imperfect** (*iragan ez burutua*) samsvarar gróflega við íslenska "ég var að borða / ég bjó / ég fór / ég vann". Það er notað til að tala um:
+**Ólokið horf í þátíð** (*iragan ez burutua*) lýsir því sem þú gerðir reglulega, því hvernig eitthvað var og því sem stóð yfir.
 
-- **Gömlu venjur** (það sem þú gerðir).
-- **Descriptions** (hvað var eitthvað eins og, hvar þú bjóst, hvað þú áttir).
-- **Færandi aðgerðir** sem þjóna sem bakgrunnur fyrir aðra sérstaka aðgerð.
+- **Venjur í þátíð** — það sem þú gerðir reglulega.
+- **Lýsingar** — hvernig eitthvað var, hvar þú bjóst eða hvað þú áttir.
+- **Athafnir sem stóðu yfir** þegar annar atburður átti sér stað.
 
-## Formúla
+## Myndun ólokins horfs
 
-> **sögn -tzen / -ten + @ info: tooltip**
+> **sögn með -tzen / -ten + hjálparsögn í þátíð**
 
-Bera saman núverandi vs. ófullkomið:
+Berðu saman venju í nútíð og venju í þátíð:
 
-| Núverandi (ástand í dag) | Ófullkominn (aðferð í gær) |
+| Nútíð | Ólokið horf í þátíð |
 |---|---|
-| *Lan egiten dut* (Ég vinn) | *Lan egiten **nuen*** (I var í starfi) |
-| *Bilbon bizi naiz* (Ég lifi. | *Bilbon bizi **nintzen*** (Ég lifði. |
-| *Filmak ikusten ditut* (Ég horfi á. | *Filmak ikusten **nituen*** (Ég fylgdist með þér. |
-| *Egunero joaten naiz* (Ég fer) | *Egunero **joaten nintzen*** (Ég var vanur að fara) |
+| *Lan egiten dut* (ég vinn) | *Lan egiten **nuen*** (ég vann) |
+| *Bilbon bizi naiz* (ég bý í Bilbao) | *Bilbon bizi **nintzen*** (ég bjó í Bilbao) |
+| *Filmak ikusten ditut* (ég horfi á kvikmyndir) | *Filmak ikusten **nituen*** (ég horfði á kvikmyndir) |
+| *Egunero joaten naiz* (ég fer daglega) | *Egunero **joaten nintzen*** (ég fór daglega) |
 
-> Aðalverfið er í **venjulega** form (-tzen / -ten — sama og frá A1) og aðstoðarorðinu er í **past** (formarnir úr kennslunum 1 og 2).
+> Aðalsögnin tekur **-tzen** eða **-ten** líkt og á A1-stigi. **Hjálparsögnin** tekur þátíðarmyndina úr fyrstu tveimur kennslustundunum.
 
-## Samræming við NOR @ info: tooltip
+## NOR-hjálparsagnir með áhrifslausum sögnum
 
-| Fornafn | Ófullkomið | Íslenska |
+| Fornafn | Ólokið horf í þátíð | Íslenska í dæmi með „fara“ |
 |---|---|---|
-| ni | *…tzen* **nintzen** | Ég var að fara/var/lifði |
-| zu | *…tzen* **zinen** | þú varst á leiðinni |
-| hura | *…tzen* **zen** | Hann var að fara |
-| gu | *…tzen* **ginen** | Við vorum að fara |
-| zuek | *…tzen* **zineten** | þú (pl.) var að fara |
-| haiek | *…tzen* **ziren** | þau voru á leiðinni |
+| ni | *…tzen* **nintzen** | ég fór venjulega |
+| zu | *…tzen* **zinen** | þú fórst venjulega |
+| hura | *…tzen* **zen** | hann/hún fór venjulega |
+| gu | *…tzen* **ginen** | við fórum venjulega |
+| zuek | *…tzen* **zineten** | þið fóruð venjulega |
+| haiek | *…tzen* **ziren** | þau fóru venjulega |
 
 > *Garai hartan Donostian **bizi nintzen**.* — Þá bjó ég í San Sebastián.
 
-## Samræming við NOR-NORK (segar)
+## NOR-NORK-hjálparsagnir með áhrifssögnum
 
-| Fornafn | Ófullkomið | Íslenska |
+| Fornafn | Ólokið horf í þátíð | Íslenska í dæmi með „gera“ |
 |---|---|---|
-| nik | *…tzen* **nuen** | Ég gerði það. |
-| zuk | *…tzen* **zenuen** | Þú varst að gera það |
-| hark | *…tzen* **zuen** | Hann var að gera það. |
-| guk | *…tzen* **genuen** | Við vorum að gera það. |
-| zuek | *…tzen* **zenuten** | Þú (pl.) var að gera það |
-| haiek | *…tzen* **zuten** | Þeir voru að gera það |
+| nik | *…tzen* **nuen** | ég gerði það venjulega |
+| zuk | *…tzen* **zenuen** | þú gerðir það venjulega |
+| hark | *…tzen* **zuen** | hann/hún gerði það venjulega |
+| guk | *…tzen* **genuen** | við gerðum það venjulega |
+| zuek | *…tzen* **zenuten** | þið gerðuð það venjulega |
+| haiek | *…tzen* **zuten** | þau gerðu það venjulega |
 
-> *Aitak afari berezia **prestatzen zuen** igandero.* — Faðirinn var vanur að útbúa sérstaka máltíð á hverjum sunnudegi.
+> *Aitak afari berezia **prestatzen zuen** igandero.* — Pabbi útbjó sérstakan kvöldverð á hverjum sunnudegi.
 
-## Burutua vs ez burutua: lykilandstöðvar
+## Munurinn á loknu og óloknu horfi
 
 | Tegund | Mynd | Merking |
 |---|---|---|
-| Burutua (lokið) | þáttinn + fyrri aðstoðarleikur | sérstakt og lokið viðburður |
-| Ez burutua (Ófullkomin) | -tzen + fyrri aðstoðarbúnaður | venju eða áframt |
+| *Burutua* (lokið horf) | Lýsingarháttur þátíðar + hjálparsögn í þátíð | Afmarkaður, liðinn atburður |
+| *Ez burutua* (ólokið horf) | -tzen + hjálparsögn í þátíð | Venja eða athöfn sem stóð yfir |
 
-Bera saman:
+Berðu saman:
 
 | Íslenska | Baskneska |
 |---|---|
 | Ég fór í vinnuna í gær. | *Atzo lanera **joan nintzen*** |
-| Áður fór ég að vinna á hjóli | *Lehen lanera bizikletaz **joaten nintzen*** |
+| Áður hjólaði ég í vinnuna | *Lehen lanera bizikletaz **joaten nintzen*** |
 | Ég sá mynd á laugardaginn. | *Larunbatean film bat **ikusi nuen*** |
 | Ég horfði á bíómyndir á hverjum laugardegi | *Larunbatero filmak **ikusten nituen*** |
 
-## Framsóknarþætt : *ari nintzen*
+## Athöfn sem stóð yfir með *ari nintzen*
 
-Til að segja "ég var að gera," notarðu perífasar með **ari**:
+Til að segja „ég var að gera“ notarðu setningagerðina með **ari**:
 
-> **-tzen + ari + izan í fortíðinni** (NOR)
+> **-tzen + ari + izan í þátíð** (NOR)
 
 | Íslenska | Baskneska |
 |---|---|
-| ég var að borða | *Jaten **ari nintzen*** |
+| Ég var að borða | *Jaten **ari nintzen*** |
 | Við vorum að vinna | *Lanean **ari ginen*** |
 | Það rigndi | *Euria **ari zuen*** |
 | Hvað varstu að gera? | *Zer **ari zinen** egiten?* |
 
-> Eins og *ari naiz* í nútímanum, er það *ari nintzen* í fortíðinni. Það er notað til að benda á að aðgerð var ** í framfarinu** á ákveðnum tíma.
+> Í nútíð notarðu *ari naiz* og í þátíð *ari nintzen*. Þannig geturðu sagt að athöfn hafi staðið yfir á ákveðnu augnabliki.
 
-## Þeir sem eru ófullkomnir þurfa að fá það.
+## Tímaorð sem gefa til kynna venju
 
-Þessi merki ýta setningunni til ófullkominna/grundvöllra:
+Eftirfarandi tímaorð eru algeng þegar þú lýsir venju eða aðstæðum í þátíð:
 
 | Íslenska | Baskneska |
 |---|---|
 | Sem barn | *Txikitan* |
 | Þegar ég var ungur | *Gaztea nintzenean* |
 | Á þeim tíma | *Garai hartan* |
-| Áður / á gamla daga | *Lehen* / *Lehenago* |
+| Áður / í gamla daga | *Lehen* / *Lehenago* |
 | Ávallt | *Beti* |
 | Daglega | *Egunero* |
 | Oft | *Sarri* / *Askotan* |
 
-## Samanburðar miní-tekstur
+## Samanburðardæmi í samhengi
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Í gær fór ég heim til Irati, fékk mér kaffi og kom aftur klukkan tólf.
 >
-> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Áður fór ég alltaf heim til Irati og þar fengum við okkur kaffi og töluðum lengi saman.
+> **Ez burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Áður fór ég heim til Irati í hverri viku. Þar fengum við okkur kaffi og töluðum lengi saman.
 >
-> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Í gær, á meðan við drukkum kaffi hringdi síminn.
+> **Progresivoa:** *Atzo, kafea **hartzen ari ginela**, telefonoa jo zuen.* — Í gær hringdi síminn á meðan við drukkum kaffi.
 
-## Algengar tálgryfjur
+## Algeng atriði sem þarf að gæta að
 
-1. **Reglulega sögn + -tzen** Virkar næstum alltaf.: *jan → jaten* (ekki *jantzen*), *edan → edaten*, *egin → egiten*. Þessi eru utan að. A1.
-2. ** Ekki þýða bókstaflega "var að vera"**: á basknesku er ófullkominn að dæma mörg notkunar lýsingarfrægra fortíð, án þess að þurfa að bæta við *ari*.
-3. **Hjálparinn er sama ** og með þáttinn (*nintzen, nuen*); það eina sem breytist er forminn af helstu verbi.
+1. **Margar sagnir taka -tzen.** Mundu myndirnar úr A1: *jan → jaten* (ekki *jantzen*), *edan → edaten*, *egin → egiten*.
+2. **Notaðu ólokið horf til að lýsa aðstæðum.** Í slíkri lýsingu þarf yfirleitt ekki að bæta við *ari*.
+3. **Hjálparsögnin** er eins og með lýsingarhætti þátíðar (*nintzen, nuen*). Aðeins mynd aðalsagnarinnar breytist.
 
-> **Sæmilega samantekt:** ef setningin svarar "hvað gerðist?" → * þáttinn + aðstoðarmaður* (burutua). Ef hún svarar "hvað var gert?" eða "hvernig var þetta?" → *-tzen + fyrri aðstoðarmaður* (ez burutua). Ef hún svarar "hvað var að gera á þeim tíma?" → *-tzen ari + izan fyrri* (puntukaria).
+> **Samantekt:** Svar við „hvað gerðist?“ tekur lýsingarhátt þátíðar og hjálparsögn (*burutua*). Svar við „hvað gerðirðu venjulega?“ eða „hvernig var það?“ tekur *-tzen* og hjálparsögn í þátíð (*ez burutua*). Svar við „hvað varstu að gera þá?“ tekur *-tzen ari* og *izan* í þátíð (*puntukaria*).

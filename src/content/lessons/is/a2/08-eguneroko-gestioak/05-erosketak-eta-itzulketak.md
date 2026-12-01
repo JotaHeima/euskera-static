@@ -5,7 +5,7 @@ code: 05-erosketak-eta-itzulketak
 unit: 08-eguneroko-gestioak
 level: a2
 order: 5
-title: Erosketak eta itzulketak — vöruskipti og skil
+title: Erosketak eta itzulketak — að skipta vöru eða skila henni
 estimatedMinutes: 13
 covers:
 - a2-shopping-returns
@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Hvaða lýsing á við um flíkina þegar sagt er „Handiegia da“?
   options:
-  - Of dýrt
-  - Of stórt
-  - Mjög fallegt
-  - Of lítið
+  - Of dýr
+  - Of stór
+  - Mjög falleg
+  - Of lítil
   answer: 1
   explanation: 'Endingunni *-egi* úr námseiningu 04 má bæta við stærðarlýsingar: handi**egi**a (of stórt) og txiki**egi**a (of lítið).'
 - id: ex-a2-ge5-mc2
@@ -48,7 +48,7 @@ exercises:
   explanation: '*Probatu* merkir „að máta“. *Ahalera*-myndin probatu **ditzaket** er í fleirtölu vegna þess að hér er rætt um buxur.'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Þetta er of lítið á mig. Mig langar að skipta því = txikia geratzen zait; ___ nahi dut.
+  prompt: Flíkin er of lítil á mig. Mig langar að skipta henni = txikia geratzen zait; ___ nahi dut.
   answers:
   - aldatu
   explanation: '*Aldatu* merkir „að skipta“. *Geratzen zait* merkir „þetta passar mér“ og tekur NOR-NORI, með flíkina sem NOR og mig sem NORI.'
@@ -100,20 +100,20 @@ exercises:
     es: Það er galli á þessu
 ---
 
-Þú kunnir að versla. A1. Þessi lexía er **borð 2 við innkaupaferð**: trying on clothes, fighting with sizes, and — the final boss — **Skipta um eða skila** Hlutir án þess að brjóta svita, með tveimur gömlum vinum í vinnu: *-egi* viðskeyti (of) og NOR-NORI mál (*geratzen zait*).
+Nú lærirðu að **máta föt, skipta vöru eða skila henni**. Notaðu *-egi* („of“) til að tala um stærðir og NOR-NORI (*geratzen zait*) til að segja hvernig flík fer þér.
 
-## Í klæðingunni.
+## Í mátunarklefanum
 
-| Íslenska | Euskera |
+| Íslenska | Baskneska |
 |---|---|
 | Má ég máta þetta? | *Probatu dezaket?* |
-| Skeldaherbergið | *probalekua* |
-| Stærð | *neurria / talla* |
-| Hvaða stærð ertu í? | *Zein neurri erabiltzen duzu?* |
-| Ég er í góðu / slæmu. | *Ondo / gaizki geratzen zait* |
-| Of stór / lítill | *Handiegia / txikiegia* |
-| Ertu með hann í öðrum lit? | *Beste kolore batean baduzue?* |
-| Og í stærri stærð? | *Eta neurri bat handiagoan?* |
+| Mátunarklefi | *probalekua* |
+| Fatastærð | *neurria / talla* |
+| Hvaða stærð notarðu? | *Zein neurri erabiltzen duzu?* |
+| Þetta fer mér vel / illa | *Ondo / gaizki geratzen zait* |
+| Of stórt / of lítið | *Handiegia / txikiegia* |
+| Eruð þið með þetta í öðrum lit? | *Beste kolore batean baduzue?* |
+| En í einni stærð stærra? | *Eta neurri bat handiagoan?* |
 
 > *— Praka hauek **probatu ditzaket**?*
 >
@@ -123,19 +123,19 @@ exercises:
 >
 > *— Ez… **txikiegiak dira**. **42an baduzue**?*
 
-*Geratzen zait / zaizkizu* — Reint NOR-NORI: klæðningin (NOR) passar mér (NORI). Í fleirtölum: *geratzen zaizkit* (þeir henta mér).
+*Geratzen zait / zaizkizu* er NOR-NORI. Flíkin er NOR og sá sem mátar hana er NORI. Þegar flíkurnar eru í fleirtölu má til dæmis segja *geratzen zaizkit* („þær fara mér“).
 
-## Skipt og skilað
+## Að skipta vörum eða skila þeim
 
-| Íslenska | Euskera |
+| Íslenska | Baskneska |
 |---|---|
-| Ég vil skipta um hann. | *Aldatu nahi dut* |
-| Ég vil skila henni. | *Itzuli nahi dut* |
-| Viltu skila peningunum mínum? | *Dirua itzuliko didazue?* |
-| Móttakan | *tiketa* |
+| Mig langar að skipta þessu | *Aldatu nahi dut* |
+| Mig langar að skila þessu | *Itzuli nahi dut* |
+| Fæ ég peningana endurgreidda? | *Dirua itzuliko didazue?* |
+| Kvittun | *tiketa* |
 | Það er galli á þessu | *Akats bat dauka* |
-| Það er óvant | *Erabili gabe dago* |
-| Tilflutningur | *Itzultzeko epea* |
+| Þetta er ónotað | *Erabili gabe dago* |
+| Skilafrestur | *Itzultzeko epea* |
 
 > *— Egun on. Jertse hau **itzuli nahi nuke**. **Akats bat dauka** hemen, ikusten?*
 >
@@ -147,18 +147,18 @@ exercises:
 >
 > *— Primeran, eskerrik asko.*
 
-Taktu eftir keðjunni NOR-NORI-NORK: *itzuliko didazue* (þú skilar mér henni.), *itzuliko dizugu* (Við skilum því til þín). 03 Vinna í alvörunni.
+Taktu eftir NOR-NORI-NORK í samtalinu: *itzuliko didazue* („þið endurgreiðið mér“) og *itzuliko dizugu* („við endurgreiðum þér“). Þetta eru sömu hjálparsagnir og þú lærðir í 3. kafla.
 
-## Salur og verð (flýtt mat)
+## Útsölur og verð
 
-> ***Merkealdiak** daude: dena **%50ean**!* — Það er útsala. Allt er 50% Af!
+> ***Merkealdiak** daude: dena **%50ean**!* — Það er útsala, allt á hálfvirði!
 >
-> *Deskontuarekin, **19,95 euro** bakarrik.* — Með afsláttinn er hann bara 199,95.
+> *Deskontuarekin, **19,95 euro** bakarrik.* — Með afslættinum kostar þetta aðeins 19,95 evrur.
 >
-> *Bi erosita, **hirugarrena doan**.* — Kaupið tvo, fáið þann þriðja ókeypis.
+> *Bi erosita, **hirugarrena doan**.* — Ef þú kaupir tvö færðu það þriðja ókeypis.
 
-## Hægt að gera það.
+## Samantekt
 
-1. **Til að máta**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* fyrir stærðir.
-2. **Skipta**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
-3. **Að snúa aftur**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*
+1. **Að máta** — *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* til að segja að stærðin sé of mikil eða of lítil.
+2. **Að skipta** — *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
+3. **Að skila** — *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

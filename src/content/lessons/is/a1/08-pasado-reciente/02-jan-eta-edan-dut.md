@@ -16,12 +16,12 @@ exercises:
   type: multiple-choice
   prompt: '"Egunkaria irakurri dut" þýðir...'
   options:
-  - Ég las dagblaðið á hverjum degi
+  - Ég les dagblaðið á hverjum degi
   - Ég hef lesið blaðið
   - Ég ætla að lesa blaðið
-  - Fréttablaðið er að lesa
+  - Dagblaðið er að lesa
   answer: 1
-  explanation: '"Irakurri" (að lesa) + "dut" (I + hlut) = "Ég hef lesið". Utan -tzen er það nýlega fortíð.'
+  explanation: '*Irakurri* („að lesa“) ásamt *dut* („ég“ með andlagi) merkir „ég hef lesið“. Grunnmyndin án „-tzen“ gefur til kynna nýliðna tíð.'
 - id: ex-02-jed-mc2
   type: multiple-choice
   prompt: Hvernig myndir þú segja "Mikel hefur borðað morgunmat heima"?
@@ -31,19 +31,19 @@ exercises:
   - Mikelek etxean gosaltzen du
   - Mikel etxean gosaltzen da
   answer: 1
-  explanation: '*Gosaldu* er umfjöllunarskipti (það tekur óvíst hlut: morgunmat). NORK mál (-k): *Mikelek*; aðstoðarþjónustan er *du*.'
+  explanation: '*Gosaldu* tekur *ukan*. Andlagið, morgunmaturinn, skilst af samhenginu. Frumlagið er *Mikelek* í NORK-falli með „-k“ og hjálparsögnin er *du*.'
 - id: ex-02-jed-fb1
   type: fill-in-blank
   prompt: Við höfum keypt brauð = Ogia erosi ___.
   answers:
   - dugu
-  explanation: '"Erosi" tekur ukan"Við" → *dugu*Umfjöllun: *guk*Niðurstaða: *guk ogia erosi dugu*.'
+  explanation: '*Erosi* tekur *ukan*. Frumlagið er *guk* („við“) og hjálparsögnin *dugu*, eins og í *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
   prompt: Þeir hafa drukkið vín = Ardoa edan ___.
   answers:
   - dute
-  explanation: '"Edan" tekur ukan"þeir" → *dute*Umfjöllun: *haiek*Niðurstaða: *haiek ardoa edan dute*.'
+  explanation: '*Edan* tekur *ukan*. Frumlagið er *haiek* („þau“) og hjálparsögnin *dute*, eins og í *haiek ardoa edan dute*.'
 - id: ex-02-jed-mp
   type: match-pairs
   pairs:
@@ -100,40 +100,40 @@ exercises:
     es: Ég hef sofið
 ---
 
-**Umsendingarverf** eru þeir sem taka hlut: einhver borðar *eitthvað*, sjá *eitthvað*, segir *eitthvað*Á baska eru verkin með aðstoðarorðinu **ukan** (dut, duzu, du...). Í nýlegri fortíð er formúlan:
+**Áhrifssagnir** taka andlag. Þú borðar *eitthvað*, sérð *eitthvað* eða lest *eitthvað*. Á basknesku taka slíkar sagnir hjálparsögnina **ukan** (*dut, duzu, du* …).
 
 > **partizipioa + dut/duzu/du/dugu/duzue/dute**
 
-## Grunnleg yfirgangsverf
+## Algengar áhrifssagnir
 
-| Partizipioa | Ég hef... | Íslenska |
+| Grunnmynd | Nýliðin tíð með „ég“ | Íslenska |
 |---|---|---|
 | *jan* | **jan dut** | Ég hef borðað |
 | *edan* | **edan dut** | Ég hef drukkið |
 | *ikusi* | **ikusi dut** | Ég hef séð |
 | *irakurri* | **irakurri dut** | Ég hef lesið |
-| *entzun* | **entzun dut** | Ég hef hlustað á |
+| *entzun* | **entzun dut** | Ég hef heyrt eða hlustað á |
 | *erosi* | **erosi dut** | Ég hef keypt |
 | *egin* | **egin dut** | Ég hef gert / búið til |
 | *hartu* | **hartu dut** | Ég hef tekið |
 | *ekarri* | **ekarri dut** | Ég hef komið með |
-| *eraman* | **eraman dut** | Ég hef haft með mér |
+| *eraman* | **eraman dut** | Ég hef tekið með mér |
 | *ikasi* | **ikasi dut** | Ég hef lært / stundað nám |
 | *eskatu* | **eskatu dut** | Ég hef beðið um / pantað |
 | *ordaindu* | **ordaindu dut** | Ég hef borgað |
 | *idatzi* | **idatzi dut** | Ég hef skrifað |
-| *prestatu* | **prestatu dut** | Ég er búinn að undirbúa mig |
-| *garbitu* | **garbitu dut** | Ég hef þrífað |
+| *prestatu* | **prestatu dut** | Ég hef undirbúið |
+| *garbitu* | **garbitu dut** | Ég hef þrifið |
 | *gosaldu* | **gosaldu dut** | Ég hef borðað morgunmat |
 | *bazkaldu* | **bazkaldu dut** | Ég hef borðað hádegismat |
 | *afaldu* | **afaldu dut** | Ég hef borðað kvöldmat |
 | *lan egin* | **lan egin dut** | Ég hef unnið |
 
-## Fullur samsetningur með einum verbi
+## Dæmi um beygingu
 
-Við skulum taka *ikusi* (til að sjá) sem dæmi:
+Hér er beyging *ikusi* („að sjá“).
 
-| Fullnæmi + fyrirvara | Formið | Íslenska |
+| Frumlag í NORK-falli | Sagnmynd | Íslenska |
 |---|---|---|
 | Nik | **ikusi dut** | Ég hef séð |
 | Zuk | **ikusi duzu** | Þú hefur séð |
@@ -142,28 +142,28 @@ Við skulum taka *ikusi* (til að sjá) sem dæmi:
 | Zuek | **ikusi duzue** | Þið hafið séð |
 | Haiek | **ikusi dute** | Þeir hafa séð |
 
-> The subject of transitive verbs takes the **NORK** case marker (-k): *nik, zuk, hark, guk, zuek, haiek*. You will see it frequently, especially when the subject is a name: *Mikelek* (Mikel has…), *Maialenek* (Maialen has…). If this is confusing, at A1 level you can omit the pronoun and just use the verb: the context is enough.
+> Frumlag áhrifssagna stendur í **NORK**-falli með endingunni *-k*, eins og í *nik, zuk, hark, guk, zuek, haiek*. Þetta sést oft þegar frumlagið er nafn, til dæmis *Mikelek* (Mikel hefur …) eða *Maialenek* (Maialen hefur …). Á A1-stigi máttu sleppa fornafninu þegar samhengið skýrir hver á í hlut.
 
-## Týpískar setningar
+## Algengar setningar
 
-- *Gaur goizean egunkaria irakurri dut.* Ég las dagblaðið í morgun.
-- *Bazkaltzeko arraina jan dut. * — Til hádeginu hef ég borðað fisk.
+- *Gaur goizean egunkaria irakurri dut.* — Ég las dagblaðið í morgun.
+- *Bazkaltzeko arraina jan dut.* — Ég borðaði fisk í hádegismat.
 - *Lagunekin kafea hartu dut.* — Ég hef drukkið kaffi með vinum.
 - *Mikelek ardoa erosi du.* — Mikel hefur keypt vín.
-- *Guk pelikula bat ikusi dugu. * — Við höfum séð mynd.
-- *Haiek euskara ikasi dute gaur. * — Þeir hafa lært baska í dag.
+- *Guk pelikula bat ikusi dugu.* — Við höfum séð kvikmynd.
+- *Haiek euskara ikasi dute gaur.* — Þau hafa lært basknesku í dag.
 
-## Neikning
+## Neitun
 
-Að segja "Ég hef ekki gert X", **ez** fer fyrir aðstoðarmann:
+Til að neita seturðu **ez** á undan hjálparsögninni.
 
-> *Ez dut bazkaldu. * — Ég hef ekki borðað.
+> *Ez dut bazkaldu.* — Ég hef ekki borðað hádegismat.
 >
-> *Ez du egunkaria irakurri. * — Hann/hon hefur ekki lesið blaðið.
+> *Ez du egunkaria irakurri.* — Hann eða hún hefur ekki lesið blaðið.
 >
-> *Ez dugu ardorik edan. * — Við höfum ekki drukkið vín. (Lítið *ardorik*: í neikvæðum setningum tekur hlutinn oft skiptingu **-rik**.)
+> *Ez dugu ardorik edan.* — Við höfum ekki drukkið vín. Taktu eftir *ardorik*. Óákveðið andlag fær oft deilifallsendinguna **-rik** í neitun.
 
-## Miní-viðræður
+## Stutt samtal
 
 > *— Zer afaldu duzu gaur, Maialen?*
 >
@@ -171,4 +171,4 @@ Að segja "Ég hef ekki gert X", **ez** fer fyrir aðstoðarmann:
 >
 > *— Nik tortilla egin dut, baina ez dut postrerik jan.*
 
-> **Visual summary:**if the action has an explicit or implicit object (eating something, seeing something, doing something), the auxiliary is**dut** (and its forms). Memorize these verb-auxiliary pairs and the rest will follow.
+> Ef verknaðurinn hefur andlag, hvort sem það er sagt berum orðum eða skilst af samhenginu, notarðu **dut** eða aðra mynd sömu hjálparsagnar. Þetta á til dæmis við um að borða eitthvað, sjá eitthvað eða gera eitthvað.

@@ -27,42 +27,42 @@ exercises:
     es: þeirra
 - id: ex-pos-fb1
   type: fill-in-blank
-  prompt: Mamma mín er ___ ama.
+  prompt: Mamma mín = ___ ama.
   answers:
   - nire
   - Nire
 - id: ex-pos-mc1
   type: multiple-choice
-  prompt: Hvernig segir maður "húsið okkar" á baska?
+  prompt: Hvernig segirðu „húsið okkar“ á basknesku?
   options:
   - nire etxea
   - zure etxea
   - gure etxea
   - beren etxea
   answer: 2
-  explanation: '"Gure" er eignarorð fyrir "við".'
+  explanation: „Gure“ er eignarfornafnið sem samsvarar „við“.
 ---
 
-Eignarorð á baska eru sett **fyrir nafnorð**, rétt eins og íslensku. Þeir breyta ekki formi miðað við kyn á hlutinu sem hefur verið eignað (það er engin karlmanns-/ kvenkyns útgáfa, bara *nire* ).
+Á basknesku koma eignarfornöfn **á undan nafnorðum**. Sama mynd er notuð óháð kyni í íslensku. *Nire* getur merkt „minn“, „mín“ eða „mitt“.
 
-## Fullur töflu
+## Yfirlit
 
-| Persóna | Eignarmenn | Dæmi | Íslenska |
+| Persóna | Eignarfornafn | Dæmi | Íslenska |
 |---|---|---|---|
-| ni | **nire** | nire ama | mömmu minni |
-| zu | **zure** | zure aita | föður þinn |
-| hura | **bere** | bere arreba | systur hans |
+| ni | **nire** | nire ama | mamma mín |
+| zu | **zure** | zure aita | faðir þinn |
+| hura | **bere** | bere arreba | systir hans eða hennar |
 | gu | **gure** | gure etxea | húsið okkar |
-| zuek | **zuen** | zuen lagunak | vinur þínir |
-| haiek | **beren** | beren autoa | bílinn þeirra |
+| zuek | **zuen** | zuen lagunak | vinir ykkar |
+| haiek | **beren** | beren autoa | bíllinn þeirra |
 
-> Ólíkt íslensku er nafnorð **heldur greininni `-a`** jafnvel með eignarorð: *gure etxea* (hús okkar), *zuen lagunak* (Fringmenn þínir), *beren autoa* Með orðum sem endar í `-a` (eins og *ama* eða *arreba*), greinin er ekki merkileg: *nire ama*.
+> Nafnorðið heldur greininum í eignarliðnum, eins og í *gure etxea* (húsið okkar), *zuen lagunak* (vinir ykkar) og *beren autoa* (bíllinn þeirra). Ef orðið endar sjálft á `-a`, eins og *ama* eða *arreba*, sést greinirinn ekki sérstaklega. Þannig er sagt *nire ama*.
 
-## Fjölskylda + eignir
+## Fjölskylduorð með eignarfornöfnum
 
 Sameinaðu það sem þú hefur lært til að lýsa fjölskyldu þinni:
 
-- *Nire aita Mattin da.* Faðir minn er Mattin.
-- *Zure ama nongoa da?* Hvað er mamma þín frá?
-- *Bere arreba Donostiakoa da.* Sóðir hans er frá Donostia.
-- *Gure aiton-amonak Bilbon bizi dira.* — Afi og afa okkar búa í Bilbao.
+- *Nire aita Mattin da.* — Faðir minn heitir Mattin.
+- *Zure ama nongoa da?* — Hvaðan er mamma þín?
+- *Bere arreba Donostiakoa da.* — Systir hans eða hennar er frá Donostia.
+- *Gure aiton-amonak Bilbon bizi dira.* — Afi okkar og amma búa í Bilbao.

@@ -30,30 +30,30 @@ exercises:
     es: ísskápur
 - id: ex-09-02-mc1
   type: multiple-choice
-  prompt: Í hvaða herbergi er hozkailua?
+  prompt: Í hvaða herbergi er *hozkailua*?
   options:
   - logelan
   - sukaldean
   - komunean
   - egongelan
   answer: 1
-  explanation: '" Hozkailua " (kyldudeild) er alltaf í eldhúsinu (sukaldean ).'
+  explanation: '*Hozkailua* er „ísskápur“. Hann er í eldhúsinu (*sukaldean*).'
 - id: ex-09-02-mc2
   type: multiple-choice
   prompt: '"Gau-mahaia" þýðir...'
   options:
-  - borðborð
+  - borðstofuborð
   - skrifborð
   - náttborð
-  - kaffibúð
+  - lágt borð
   answer: 2
-  explanation: '"Gau" = nótt, "mahaia" = borð.'
+  explanation: '*Gau* merkir „nótt“ og *mahaia* merkir „borð“. Saman merkja þau „náttborð“.'
 - id: ex-09-02-fb1
   type: fill-in-blank
   prompt: Ég er með tvö rúm í húsi mínu = Bi ohe ___ etxean.
   answers:
   - ditut
-  explanation: '"Ditut" = "Ég hef (fjöllegt)" — verbi " ukan " með fleirtingsgrein.'
+  explanation: '*Ditut* er mynd af *ukan* („að hafa“) sem þú notar þegar þú átt eða hefur fleiri en einn hlut.'
 - id: ex-09-02-fc
   type: flashcards
   cards:
@@ -99,9 +99,9 @@ exercises:
     es: baðkar
 ---
 
-Hver herbergi hefur húsgögn sína. Algengt orð fyrir "húsgögn" er **altzaria** (plural *altzariak*).
+Hvert herbergi hefur sín húsgögn. Almenna orðið yfir eitt húsgagn er **altzaria** og fleirtalan er *altzariak*. Skoðum húsgögn og muni í hverju herbergi fyrir sig.
 
-## Egongelan — Í stofunni
+## Egongelan — í stofunni
 
 | Baskneska | Íslenska |
 |---|---|
@@ -114,18 +114,18 @@ Hver herbergi hefur húsgögn sína. Algengt orð fyrir "húsgögn" er **altzari
 | *telebista* | sjónvarp |
 | *apalategia* | bókahilla |
 
-## Logelan — Í svefnherbergi
+## Logelan — í svefnherberginu
 
 | Baskneska | Íslenska |
 |---|---|
 | *ohea* | rúm |
 | *gau-mahaia* | náttborð |
 | *armairua* | fataskápur |
-| *iratzargailua* | Vakkureyði |
+| *iratzargailua* | vekjaraklukka |
 | *ordenagailua* | tölva |
-| *posterra* | poster |
+| *posterra* | veggspjald |
 
-## Sukaldean — Í eldhúsinu
+## Sukaldean — í eldhúsinu
 
 | Baskneska | Íslenska |
 |---|---|
@@ -133,28 +133,28 @@ Hver herbergi hefur húsgögn sína. Algengt orð fyrir "húsgögn" er **altzari
 | *labea* | ofn |
 | *mikrouhina* | örbylgjuofn |
 | *garbigailua* | þvottavél |
-| *ontzi-garbigailua* | þvottavél |
-| *zartagina* | bráðabreytingar |
-| *edalontzia* | gleri |
-| *koilara / sardexka / labana* | skeið / gaffil / hníf |
+| *ontzi-garbigailua* | uppþvottavél |
+| *zartagina* | steikarpanna |
+| *edalontzia* | drykkjarglas |
+| *koilara / sardexka / labana* | skeið / gaffall / hnífur |
 
-## Komunean — Í baðherbergi
+## Komunean — á baðherberginu
 
 | Baskneska | Íslenska |
 |---|---|
 | *dutxa* | sturta |
 | *bainuontzia* | baðkar |
-| *konketa* | þverstaða |
+| *konketa* | handlaug |
 | *ispilua* | spegill |
 | *eskuoihala* | handklæði |
 | *komuneko papera* | klósettpappír |
 
-## Hvernig á að sameina það í setningu
+## Orðaforðinn í setningum
 
-Munið það sem þið vitið um **ukan** og notuðu það:
+Notaðu það sem þú hefur lært um **ukan** („að hafa“) til að segja hvaða húsgögn og muni þú ert með.
 
-- *Sukaldean hozkailu bat dut.* Ég er með ísskáp í eldhúsinu.
-- *Egongelan bi besaulki ditugu.* — Í stofunni höfum við tvær stólur.
-- *Logelan ez dut posterrik.* Ég er ekki með póstara í svefnherbergi. *(þeim að `-rik`)*
+- *Sukaldean hozkailu bat dut.* — Ég er með ísskáp í eldhúsinu.
+- *Egongelan bi besaulki ditugu.* — Við erum með tvo hægindastóla í stofunni.
+- *Logelan ez dut posterrik.* — Ég er ekki með veggspjöld í svefnherberginu. *(neitun með `-rik`)*
 
-> **Athugasemd:** *garbigailua* (þvottavél) og *ontzi-garbigailua* (tölvuvél) eiga sameiginlega ræturinn *garbi - * (til hreinsunar). Þetta er gott dæmi um hvernig baska byggir mjög gagnsæða samsett orð.
+> **Athugasemd.** Í *garbigailua* (þvottavél) og *ontzi-garbigailua* (uppþvottavél) er sama rót, *garbi-*, sem tengist þrifum. Þetta er dæmi um hvernig baskneskan myndar orð með því að setja saman kunnuglega orðhluta.

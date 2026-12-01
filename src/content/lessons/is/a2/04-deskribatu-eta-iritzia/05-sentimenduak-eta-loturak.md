@@ -88,167 +88,167 @@ exercises:
     es: Ég verð taugaóstyrk(ur)
 ---
 
-Þessi lexía gefur af sér tvö mjög árangursrík A2 blokk:
+Hér lærirðu tvennt sem nýtist á A2-stigi:
 
-1. **Gælir** og stemmningar (þú veist grunninn af A1; hér þú verður að víðka á þeim).
-2. **Tengjast** til að rífast og bæta við nartance: *gainera, hala ere, beraz, alde batetik...*
+1. Fleiri orð til að lýsa **tilfinningum** og líðan.
+2. **Tengiorð** til að rökstyðja eða skýra skoðanir, til dæmis *gainera, hala ere, beraz, alde batetik...*
 
-Með þessu loknarðu einingunni og færðu verkfæri til að fá meira ítarlega skoðun.
+Þú getur notað hvort tveggja til að tjá þig ítarlegar.
 
-## Tilfinningar: formúluna með *egon* + lágþrýstingur,
+## Að lýsa tilfinningum með *egon*
 
-Flestir tímabundnir tilfinningar eru með *egon* + eignaorð eða gagnorð sem benda á að:
+Tímabundnu ástandi og tilfinningum er oft lýst með *egon* ásamt lýsingarorði eða atviksorði:
 
 | Íslenska | Baskneska |
 |---|---|
-| Hamingjusamur | *Pozik nago* |
-| Sorglegt | *Triste nago* |
-| Reiður | *Haserre nago* |
-| Taugaveiklun | *Urduri nago* |
-| Rólegur | *Lasai nago* |
-| Bóð | *Aspertuta nago* |
-| Þreyta | *Nekatuta nago* |
-| Hamað | *Lotsatuta nago* |
-| Með ást. | *Maitemindurik nago* |
+| Ég er glöð/glaður | *Pozik nago* |
+| Ég er döpur/dapur | *Triste nago* |
+| Ég er reið(ur) | *Haserre nago* |
+| Ég er stressuð/stressaður | *Urduri nago* |
+| Ég er róleg(ur) | *Lasai nago* |
+| Mér leiðist | *Aspertuta nago* |
+| Ég er þreytt(ur) | *Nekatuta nago* |
+| Ég skammast mín | *Lotsatuta nago* |
+| Ég er ástfangin(n) | *Maitemindurik nago* |
 
-> Það er sama mynstrið og með A1 (*pozik, triste, lasai*) amhliða notkun með *aspertuta, nekatuta, lotsatuta, maitemindurik*.
+> Þú þekkir mynstrið frá A1 með *pozik, triste, lasai*. Nú bætast við *aspertuta, nekatuta, lotsatuta, maitemindurik*.
 
-## Kynningar með *izan*: *beldur naiz*
+## Föst orðasambönd um líðan með *izan*, *ukan* og *egon*
 
-Tilfinningar fylgja *izan*:
+Sum orðasambönd um tilfinningar taka *izan*, önnur taka *ukan* eða *egon*.
 
 | Íslenska | Baskneska |
 |---|---|
 | Ég er hrædd(ur) | *Beldur naiz* |
 | Þú hefur rétt fyrir þér | *Arrazoia duzu* |
-| Ég er forvitinn. | *Jakin-mina dut* |
-| Mig langar það | *Gogoa dut* / *Gogoz nago* |
-| Ég hef ekki hug til þess. | *Gogorik ez dut* |
+| Ég er forvitin(n) | *Jakin-mina dut* |
+| Mig langar | *Gogoa dut* / *Gogoz nago* |
+| Mig langar ekki | *Gogorik ez dut* |
 
-> *Beldur naiz autoz joateko.* — Ég er hræddur um að fara með bíl.
+> *Beldur naiz autoz joateko.* — Ég er hrædd(ur) við að fara á bíl.
 
-## Kynningar með *NOR-NORI*: *lotsa ematen dit*
+## Tilfinningar með *lotsa ematen dit*
 
-Mjög Baska formúlu: Tilfinningin "gefur manni":
+Með *ematen dit* tjáirðu hvernig eitthvað hefur áhrif á þig:
 
 | Íslenska | Baskneska |
 |---|---|
 | Ég skammast mín | *Lotsa ematen dit* |
-| Það gerir mig dapran | *Pena ematen dit* |
-| Ég er reið. | *Amorrua ematen dit* |
+| Mér þykir það leitt | *Pena ematen dit* |
+| Það gerir mig reiða/reiðan | *Amorrua ematen dit* |
 | Það hræðir mig | *Beldurra ematen dit* |
 
 > *Hori esateak **lotsa ematen dit**.* — Ég skammast mín fyrir að segja það.
 >
-> *Albiste horrek **pena handia ematen dit**.* — Ég verð mjög dapur vegna fréttanna.
+> *Albiste horrek **pena handia ematen dit**.* — Mér þykir mjög leitt að heyra þessar fréttir.
 
 ## *Jartzen naiz / jarri naiz*
 
-Til að tjá á ** breytingu á ástandi** ("að fá taugar, hamingjusamur, sorglegur"):
+Þú notar þessar myndir til að lýsa breytingu á líðan, til dæmis þegar einhver verður kvíðinn, glaður eða dapur.
 
 | Íslenska | Baskneska |
 |---|---|
-| Ég verð taugaóstyrk(ur) | *Urduri **jartzen naiz*** |
-| Hann/hún varð döpur | *Triste **jarri zen*** |
-| Við urðum hamingjusöm | *Pozik **jarri ginen*** |
-| Hann verður reiður yfir engu | *Edozergatik haserretzen da* |
+| Ég verð stressuð/stressaður | *Urduri **jartzen naiz*** |
+| Hann/hún varð döpur/dapur | *Triste **jarri zen*** |
+| Við urðum glöð | *Pozik **jarri ginen*** |
+| Hann/hún reiðist út af engu | *Edozergatik haserretzen da* |
 
-## Flestir sálfræðileg orða
+## Algengar sagnir um tilfinningar
 
-| Verb | Merking |
+| Sögn | Merking |
 |---|---|
-| *gustatu* | til |
-| *maite izan* | til að elska |
-| *gorrotatu* / *higuindu* | til að hata |
-| *beldurtu* | til að verða hrædd |
-| *aspertu* | til að leiðast |
-| *haserretu* | til að reiðast |
-| *lasaitu* | til að róa sig niður. |
-| *poztu* | til að vera hamingjusamur |
-| *triste jarri* / *atsekabetu* | til að verða döpur |
-| *kezkatu* | hafa áhyggjur |
+| *gustatu* | að líka |
+| *maite izan* | að þykja vænt um / að elska |
+| *gorrotatu* / *higuindu* | að hata |
+| *beldurtu* | að verða hrædd(ur) |
+| *aspertu* | að leiðast |
+| *haserretu* | að reiðast |
+| *lasaitu* | að róast |
+| *poztu* | að gleðjast |
+| *triste jarri* / *atsekabetu* | að daprast / verða miður sín |
+| *kezkatu* | að hafa áhyggjur |
 
-> *Asko **maite ditut** nire gurasoak.* — Ég elska foreldra mína mjög heitt.
+> *Asko **maite ditut** nire gurasoak.* — Mér þykir mjög vænt um foreldra mína.
 >
-> *Ez **kezkatu**, dena ondo aterako da.* — Engar áhyggjur, þetta verður allt í lagi.
+> *Ez **kezkatu**, dena ondo aterako da.* — Hafðu engar áhyggjur, allt fer vel.
 
-## Ráðstefnubúnaður
+## Tengiorð í ræðu og riti
 
-Til að tengja saman skoðanir og viðföng:
+Þessi orð hjálpa þér að tengja skoðanir og rök:
 
-### Viðbót
+### Að bæta við
 
 | Íslenska | Baskneska |
 |---|---|
-| Að auki | *gainera* |
+| Þar að auki | *gainera* |
 | Og líka | *eta baita ere* / *...ere* |
-| Einkum | *batez ere* |
+| Umfram allt / sérstaklega | *batez ere* |
 
-> *Gainera, prezioa ere ona da.* — Auk þess er verðið líka gott.
+> *Gainera, prezioa ere ona da.* — Þar að auki er verðið gott.
 
-### Orsaka / afleiðingar
-
-| Íslenska | Baskneska |
-|---|---|
-| Því | *beraz* |
-| Þess vegna.. | *horregatik* |
-| Af þeirri ástæðu | *arrazoi horregatik* |
-
-> *Berandu da; **beraz**, joango naiz.* — Það er seint, því er ég að fara.
-
-### Samræmi / andstöðu
+### Orsök og afleiðing
 
 | Íslenska | Baskneska |
 |---|---|
-| Hins vegar | *hala ere* |
+| Því / þar af leiðandi | *beraz* |
+| Þess vegna | *horregatik* |
+| Af þeim sökum | *arrazoi horregatik* |
+
+> *Berandu da; **beraz**, joango naiz.* — Það er orðið seint og þess vegna fer ég.
+
+### Andstæður
+
+| Íslenska | Baskneska |
+|---|---|
+| Hins vegar / engu að síður | *hala ere* |
 | En | *baina* |
 | Á hinn bóginn | *bestetik* |
-| Í staðinn | *aldiz* / *berriz* |
+| Aftur á móti | *aldiz* / *berriz* |
 
-> *Berandu da; **hala ere**, etorriko naiz.* — Það er seint, en ég mun koma.
+> *Berandu da; **hala ere**, etorriko naiz.* — Það er orðið seint en ég kem samt.
 
-### Skipulag ræðu
+### Að skipuleggja texta eða ræðu
 
 | Íslenska | Baskneska |
 |---|---|
-| Annars vegar.. hins vegar. | *Alde batetik... bestetik...* |
-| Fyrst.. og svo.. | *Lehenengo... gero...* |
+| Annars vegar … hins vegar | *Alde batetik... bestetik...* |
+| Fyrst … síðan … | *Lehenengo... gero...* |
 | Að lokum | *Azkenik* |
-| Samantekt | *Laburbilduz* |
+| Í stuttu máli | *Laburbilduz* |
 
-## A2 samræmdir mannvirki
+## Samtengingar á A2-stigi
 
-Þetta eru byggingar sem birtast í einhverjum þeirra. A2 Próf:
+Eftirfarandi tengingar koma oft fyrir á A2-prófum:
 
 | Íslenska | Baskneska |
 |---|---|
-| Nei.. né.. | *Ez... ez...* |
-| Bæði.. og.. | *Bai... bai...* / *Hala... nola...* |
-| Ekki aðeins.. heldur líka.. | *Ez bakarrik..., baita ere...* |
-| ..og einnig (t.d. | *...ere bai* |
+| Hvorki … né … | *Ez... ez...* |
+| Bæði … og … | *Bai... bai...* / *Hala... nola...* |
+| Ekki aðeins … heldur líka … | *Ez bakarrik..., baita ere...* |
+| … líka / einnig | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Hvorki Anboto né Olatz hafa komið.
 >
-> *Bai goizean, bai arratsaldean, lan egin behar dut.* — Ég þarf að vinna bæði á morgnana og síðdegis.
+> *Bai goizean, bai arratsaldean, lan egin behar dut.* — Ég þarf að vinna bæði fyrir og eftir hádegi.
 
-## Mini-Textaálit
+## Dæmi um skoðun í stuttum texta
 
 > *Niretzat **garrantzitsua** da gauean ondo lo egitea. **Alde batetik**, lasaitu egiten gara. **Bestetik**, hurrengo egunean indartsuago **gaude**. **Gainera**, osasunarentzat ezinbestekoa da: zazpi-zortzi ordu lo egiten ez **baditugu**, gaixotzeko probabilitate **handiagoa** dugu. **Hala ere**, ez da beti erraza izaten: askotan ezin dut lo hartu **kezkatuta nagoelako**. **Beraz**, lo egiten lagunduko didan errutina bat behar dut.*
 
-## A2 Ábending: "Sjónagrind"
+## Að byggja upp rökstudda skoðun
 
-Þegar þú verður beðinn um að gefa umsögn í A2, fylgdu þessari sniðmynda:
+Þegar þú átt að tjá skoðun á A2-stigi geturðu farið eftir þessari röð:
 
-> **1. Nire ustez** + Umfang + **-(e)la**.
+> **1. Nire ustez** + skoðun + **-(e)la**.
 >
-> **2. Alde batetik**, + skýring1 + **-lako**.
+> **2. Alde batetik**, + fyrstu rök + **-lako**.
 >
-> **3. Bestetik**, + rök2.
+> **3. Bestetik**, + önnur rök.
 >
-> **4. Hala ere**, + Kjarni.
+> **4. Hala ere**, + fyrirvari.
 >
-> **5. Beraz**, + Niðurstaðan.
+> **5. Beraz**, + niðurstaða.
 
-Þar með er hægt að byggja heilt A2 málsgrein.
+Þannig geturðu skrifað heila efnisgrein á A2-stigi.
 
-> **Kultúrleg merki:** margir opinberir textar A2 (bréf til ritstjóra, forums, prófrit) biðja um þessa röksemda mannvirki.
+> **Ábending:** Ritverkefni á A2-prófum, til dæmis lesendabréf eða innlegg á spjallsvæði, biðja oft um rökstudda skoðun. Æfðu þig með hversdagslegum viðfangsefnum á borð við íþróttir, mat, samfélagsmiðla, vinnu eða bæjarhátíðir.

@@ -5,7 +5,7 @@ code: 01-biografia
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 1
-title: Biografia — að segja ævisögu
+title: Biografia — að segja frá ævi
 estimatedMinutes: 14
 covers:
 - a2-biography
@@ -58,7 +58,7 @@ exercises:
   - eu: seme-alabak izan
     es: að eignast börn
   - eu: bizi izan
-    es: að lifa (á tilteknu tímabili)
+    es: að búa eða lifa á tilteknu tímabili
   - eu: erretiroa hartu
     es: að fara á eftirlaun
   - eu: hil
@@ -90,26 +90,26 @@ exercises:
     es: Hann/hún fór á eftirlaun árið 2020
 ---
 
-Last unit of the level — the one for **Að binda upp lausa enda**Við byrjum á lokaprófi fortíðar þinnar: **segja heila ævisögu**, Þinn eða neinn annar. það er klassískt A2 Æfa þig og besta leiðin til að kynnast einhverjum.
+Í síðasta kafla A2 tengirðu saman það sem þú hefur lært. Fyrsta verkefnið er að segja **heila ævisögu**, þína eigin eða einhvers annars. Það er dæmigert A2-prófverkefni og góð leið til að kynnast fólki.
 
-## Mikilsteinar lífsins
+## Áfangar í lífinu
 
 | Íslenska | Baskneska |
 |---|---|
 | Að fæðast | *jaio* (jaio nintzen/zen) |
-| Til að fullorðnast | *hazi* |
+| Að alast upp | *hazi* |
 | Að fara í skólann | *eskolara joan* |
-| Til að læra (próf/námskeið) | *ikasketak egin* |
-| Til að byrja að vinna | *lanean hasi* |
+| Að stunda nám | *ikasketak egin* |
+| Að byrja að vinna | *lanean hasi* |
 | Að gifta sig | *ezkondu* |
 | Að eignast börn | *seme-alabak izan* |
-| Færa (hús) | *bizitzera joan / etxez aldatu* |
-| Til að hætta | *erretiroa hartu* |
+| Að flytja | *bizitzera joan / etxez aldatu* |
+| Að fara á eftirlaun | *erretiroa hartu* |
 | Að deyja | *hil* |
 
-## Dagur og dagsetningar
+## Ártöl og æviskeið
 
-> *1990**ean** jaio nintzen.* — Ég fæddist í 1990. (ár) + -ean)
+> *1990**ean** jaio nintzen.* — Ég fæddist árið 1990 (ártal + *-ean*).
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Á æskuárunum bjó hann í Pamplona.
 >
@@ -117,19 +117,19 @@ Last unit of the level — the one for **Að binda upp lausa enda**Við byrjum �
 >
 > ***Urte askoan** irakasle ibili zen.* — Í mörg ár vann hún sem kennari.
 
-## Vel upplýst ævisaga (Exam Model)
+## Dæmi um ævisögu í prófi
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-Athugið heildartengd : *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK og NORI), *zeuden / zegoen* ( lýsingar.. **Heild A2 fortíðartengd í einu málsgrein.**
+Taktu eftir sagnmyndunum: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (með NORK og NORI) og *zeuden / zegoen* (í lýsingum). Hér koma helstu þátíðarmyndir A2 saman í einni málsgrein.
 
-## Þú ert á beinni: Skelið
+## Nú reynir þú — snið fyrir ævisögu
 
 > *Ni **[urtea]n jaio nintzen**, **[herria]n**. **[Herria]n hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtea]n [lana]n hasi nintzen**. Orain **[herria]n bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
-Fortíð → nútíð → framtíð Þrjár tíma, eitt líf: fullkominn svarur á "Segið mér frá þér".
+Byrjaðu í fortíð, færðu þig yfir í nútíð og segðu svo frá áformum þínum. Þannig svararðu vel beiðninni „segðu mér frá þér“.
 
-## Spyrðu um líf einhvers Else
+## Að spyrja aðra um ævi þeirra
 
 > ***Non jaio zinen**?* — Hvar fæddist þú?
 >

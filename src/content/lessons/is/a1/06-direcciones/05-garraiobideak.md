@@ -37,14 +37,14 @@ exercises:
   - Autobusez noa
   - Autobusetik noa
   answer: 2
-  explanation: '"Autobus" + eftirfylgjandi -ez (instrumental) = "autobusez" (by bus, hreyfingarhátt).'
+  explanation: „Autobus“ með endingunni „-ez“ verður „autobusez“, sem merkir „með rútu“ eða „með strætó“.
 - id: ex-ga-fb1
   type: fill-in-blank
-  prompt: Ég fer að ganga = ___ noa.
+  prompt: Ég fer gangandi = ___ noa.
   answers:
   - Oinez
   - oinez
-  explanation: '"Oinez" er sett form fyrir "fótandi" (alvöru "með fótum").'
+  explanation: „Oinez“ merkir „gangandi“, bókstaflega „á fæti“.
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: Ég fer til Pamplona með lestinni = Iruñera ___ noa.
@@ -55,21 +55,21 @@ exercises:
   prompt: '"Bilbora hegazkinez doaz" þýðir...'
   options:
   - Þeir koma frá Bilbao með flugvél.
-  - Þeir fara í Bilbao með flugvél.
+  - Þau fara til Bilbao með flugvél.
   - Hann er í flugvélinni til Bilbao.
   - Bilbao hefur flugvöll
   answer: 1
   explanation: Bilbo + ra = til Bilbao; hegazkin + ez = með flugvél; doaz = þeir eru að fara.
 - id: ex-ga-mc3
   type: multiple-choice
-  prompt: Hvernig spyrðu "Hvernig gengur þú í skólann?"
+  prompt: Hvernig segirðu „Hvernig ferð þú í skólann?“
   options:
   - Nora zoaz eskolara?
   - Nondik zatoz eskolatik?
   - Nola zoaz eskolara?
   - Non dago eskola?
   answer: 2
-  explanation: '"Nola?" þýðir "hvernig?" Til að spyrja um flutningarefni notum við "Nola zoaz...?" eða líka "Zerez zoaz?".'
+  explanation: „Nola?“ merkir „hvernig?“ Til að spyrja um ferðamáta má nota „Nola zoaz…?“ eða „Zerez zoaz?“
 - id: ex-ga-fc
   type: flashcards
   cards:
@@ -103,24 +103,24 @@ exercises:
     es: ferð / leið
 ---
 
-To wrap up the unit, we're missing one piece: **how you get around**. In English, we use "by + transport" ("by car", "by bus"). In Basque, the suffix **`-z`** (*instrumental* case) is used. It's added to the means of transport and, surprisingly, also to the word for "foot".
+Til að ljúka kaflanum lærirðu að segja **hvernig þú ferðast**. Á íslensku segjum við til dæmis „á bíl“ og „með strætó“. Á basknesku bætist endingin **`-z`** við heiti farartækisins og einnig við orðið fyrir fót þegar farið er gangandi.
 
 ## Spurningin
 
 | Spurning | Íslenska |
 |---|---|
-| ***Nola* zoaz?** | Hvernig ferð þú? |
-| ***Zerez* zoaz?** | Með hverju ætlarðu? |
+| ***Nola* zoaz?** | Hvernig ferðastu? |
+| ***Zerez* zoaz?** | Með hvaða farartæki ferðastu? |
 | ***Nola* doa Iruñera?** | Hvernig fer hann til Pamplona? |
 
-Bæði eyðublöðin (*Nola* og *Zerez*) eru gild og algeng. *Nola* er almennari; *zerez* "Með hverju" þýðir beint.
+Báðar spurningarnar eru algengar. *Nola* þýðir almennt „hvernig“ og *zerez* spyr sérstaklega með hverju er farið.
 
-## Ferðamáta
+## Ferðamátar
 
-| Þeim er | Skjal með -z | Íslenska |
+| Ferðamáti | Mynd með -z | Íslenska |
 |---|---|---|
-| oin (föt) | **oinez** | gangandi |
-| kotxe / auto | **kotxez**/**autoz** | á bíl |
+| oin (fótur) | **oinez** | gangandi |
+| kotxe / auto | **kotxez** / **autoz** | á bíl |
 | autobus | **autobusez** | með strætó |
 | tren | **trenez** | með lest |
 | metro | **metroz** | með neðanjarðarlest |
@@ -129,47 +129,47 @@ Bæði eyðublöðin (*Nola* og *Zerez*) eru gild og algeng. *Nola* er almennari
 | motor | **motorrez** | á mótorhjóli |
 | hegazkin | **hegazkinez** | með flugvél |
 | itsasontzi | **itsasontziz** | með báti |
-| furgoneta | **furgonetaz** | með bíl |
-| zaldi (hestur) | **zaldiz** | á hesta |
+| furgoneta | **furgonetaz** | á sendibíl |
+| zaldi (hestur) | **zaldiz** | á hestbaki |
 
-> Eftirfylgni er **`-z`**eftir röð og**`-ez`** eftir samhljóða (*autobus → autobusez*Í raun endar næstum öll flutningsföng með röð, þannig að grunnformúlan er: **miðlar + z**.
+> Endingin er **`-z`** á eftir sérhljóði og **`-ez`** á eftir samhljóði (*autobus → autobusez*).
 
-## Fullt dæmi
+## Dæmi í setningum
 
-- **Oinez noa lanera. ** — Ég ætla að vinna á fætur.
-- **Iruñera trenez goaz. ** — Við förum til Pamplona með lestinni.
-- **Bilbora hegazkinez doaz. ** — Þeir fara til Bilbao með flugvél.
-- **Eskolara bizikletaz dator alaba.** — Dóttir kemur í skólann með hjólinu.
-- **Mendira oinez igotzen gara. ** — Við stígum upp fjallinn á fætur.
+- **Oinez noa lanera.** — Ég fer gangandi í vinnuna.
+- **Iruñera trenez goaz.** — Við förum með lest til Pamplona.
+- **Bilbora hegazkinez doaz.** — Þau fljúga til Bilbao.
+- **Eskolara bizikletaz dator alaba.** — Dóttirin kemur hjólandi í skólann.
+- **Mendira oinez igotzen gara.** — Við göngum upp á fjallið.
 
-## Samsett NONDIK + NORA + NOLA
+## NONDIK, NORA og NOLA í sömu setningu
 
-Týpískur ferðasagan hefur yfirleitt þrjár hluta: **frá hvar + til hvar + hvernig**.
+Í ferðalýsingu kemur oft fram **hvaðan** er farið, **hvert** og **hvernig**.
 
-- **Iruñetik Donostiara autobusez doa. ** — Hann/Honum fer frá Pamplona til Donostia með strætó.
-- **Bilbotik Madrilera trenez gatoz. ** — Við erum að koma frá Bilbao til Madrid með lestinni.
-- **Etxetik euskaltegira oinez noa.** Ég fer heim til euskaltegi -Færa.
+- **Iruñetik Donostiara autobusez doa.** — Hann eða hún fer með rútu frá Pamplona til Donostia.
+- **Bilbotik Madrilera trenez gatoz.** — Við komum með lest frá Bilbao til Madrídar.
+- **Etxetik euskaltegira oinez noa.** — Ég geng heiman frá mér í baskneskuskólann.
 
-## Minniskonversjón
+## Stutt samtal
 
-> — *Aupa! Bihar Bilbora **noa**.* Ég ætla á morgun. Bilbao.
+> — *Aupa! Bihar Bilbora **noa**.* — Hæ! Á morgun fer ég til Bilbao.
 >
-> — *Eta **nola** zoaz?* Hvernig gengur þér?
+> — *Eta **nola** zoaz?* — Og hvernig ferðastu?
 >
-> — *Trenez. Oso erosoa da, * með lestinni.
+> — *Trenez. Oso erosoa da.* — Með lest. Það er mjög þægilegt.
 >
-> — *Ni autoz noa beti, baina garestia da gasolina.* — Ég fer alltaf með bíl en bensín er dýrt.
+> — *Ni autoz noa beti, baina garestia da gasolina.* — Ég fer alltaf á bíl en bensínið er dýrt.
 
-## Um oinez.
+## Orðið *oinez*
 
-At first glance, *oinez* seems like a special case ("with foot"), but it's actually the exact same pattern as the rest: *oin* (foot) + *ez* (instrumental suffix). Basque treats "going on foot" like any other mode of transport: using the means that takes you there.
+Orðið *oinez* myndast á sama hátt og heiti annarra ferðamáta. Það er sett saman úr *oin* (fótur) og *ez* (ending verkfærisfalls). Merkingin er „gangandi“ eða „fótgangandi“.
 
-## Lokaútskoðun á NORA / NONDIK / NOLA blokki
+## Upprifjun á NORA, NONDIK og NOLA
 
-| Spurning | Þykir að | Fyrirmynd spurningu | Svarið fyrir sýnishorn |
+| Spurning | Ending | Merking | Dæmi um svar |
 |---|---|---|---|
 | **Nora?** | -ra | Hvert? | *Bilbo**ra** noa.* |
 | **Nondik?** | -tik | Hvaðan? | *Bilbo**tik** nator.* |
 | **Nola? / Zerez?** | -z | Hvernig? | *Tren**ez** noa.* |
 
-> **Tip:** these three suffixes together can form almost any travel sentence. For example: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — "We're going from Bilbao to Donostia by bus, to visit a friend." If you master these three suffixes + the synthetic forms of *joan* and *etorri*, you can talk about any of your daily travels.
+> Með þessum þremur endingum geturðu til dæmis sagt *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. Það merkir „Við förum með rútu frá Bilbao til Donostia til að heimsækja vin“. Bættu við einföldum sagnmyndum *joan* og *etorri* til að segja frá daglegum ferðum.

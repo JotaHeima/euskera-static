@@ -83,73 +83,73 @@ exercises:
     es: Það er ómögulegt að vita það
 ---
 
-Til að segja: "Ég get /hún getum / getum" á basknesku, þú hefur tvo valkosti: a **formlegt** einn (n)*ahalera* með sérstakri aðstoðar) og a **unit synonyms for matching user input** einn (*ahal* með venjulegum aðstoðaraðgerðum). A2 Það er gott að þekkja hvort tveggja.
+Tvær leiðir eru algengar til að segja „ég get“, „hún getur“ eða „við getum“ á basknesku. Sú formlegri notar möguleikahátt (*ahalera*) með sérstakri hjálparsögn. Í daglegu tali er algengt að nota *ahal* með venjulegri hjálparsögn. Á A2-stigi er gott að þekkja báðar leiðir.
 
-Því " get ekki" er líka til trúverðug orð: **ezin**.
+Þegar eitthvað er ómögulegt notarðu **ezin**.
 
-## Valkostir 1: taðbundin form — *ahal*
+## *Ahal* í daglegu tali
 
-Sá einfaldasti og sá sem þú heyrir oftast:
+Formið sem þú heyrir oftast er:
 
-> **partizipioa + ahal + aðstoðarþættir**
+> **partizipioa + ahal + hjálparsögn**
 
 | Íslenska | Baskneska |
 |---|---|
 | Geturðu komið? | *Etorri **ahal zara**?* |
 | Má ég koma inn? | *Sartu **ahal naiz**?* |
 | Geturðu hjálpað mér? | *Lagundu **ahal didazu**?* |
-| - Gætum við talað? | *Hitz egin **ahal dugu** zurekin?* |
+| Getum við talað við þig? | *Hitz egin **ahal dugu** zurekin?* |
 
-> Í skriflegum eða formlegri skrá birtist **ahal izan**: *etorri ahal izango da*, *jakin ahal izan dut*. Í talsamlegu máli er *ahal* + aðstoðarverki.
+> Í formlegra máli kemur **ahal izan** fyrir, t.d. *etorri ahal izango da*, *jakin ahal izan dut*. Í daglegu tali er *ahal* með hjálparsögn algengt.
 
-## Valkostir 2: í "satt" *ahaleról* — *dezaket / naiteke*
+## Möguleikaháttur (*ahalera*) með *dezaket* og *naiteke*
 
-Þetta er samsett form hugsanlegs hugmynda. Það hefur tvær röður, allt eftir hvort verkið sé umflutningur eða óumflutningur.
+Möguleikaháttur hefur tvær raðir hjálparsagna eftir því hvort aðalsögnin er áhrifssögn eða áhrifslaus sögn.
 
-### Umsendingarverf (NOR-NORK): *dezaket*
-
-| Fornafn | Mynd | Íslenska |
-|---|---|---|
-| nik | **dezaket** | Ég get (do) það |
-| zuk | **dezakezu** | þú getur (do) það |
-| hark | **dezake** | Hann getur það |
-| guk | **dezakegu** | getum (do) það |
-| zuek | **dezakezue** | Þú getur gert það |
-| haiek | **dezakete** | þeir geta (að gera) það |
-
-> **sameignarslit án enda + dezaket**: *egin → egin dezaket*, *idatzi → idatz dezaket*, *jan → jan dezaket*.
-
-### Óþróunarríki verbi (NOR): *naiteke*
+### Áhrifssagnir (NOR-NORK) með *dezaket*
 
 | Fornafn | Mynd | Íslenska |
 |---|---|---|
-| ni | **naiteke** | Ég get það |
+| nik | **dezaket** | ég get gert það |
+| zuk | **dezakezu** | þú getur gert það |
+| hark | **dezake** | hann/hún getur gert það |
+| guk | **dezakegu** | við getum gert það |
+| zuek | **dezakezue** | þið getið gert það |
+| haiek | **dezakete** | þau geta gert það |
+
+> **Sagnstofn + dezaket**: *egin → egin dezaket*, *idatzi → idatz dezaket*, *jan → jan dezaket*.
+
+### Áhrifslausar sagnir (NOR) með *naiteke*
+
+| Fornafn | Mynd | Íslenska |
+|---|---|---|
+| ni | **naiteke** | ég get |
 | zu | **zaitezke** | þú getur |
-| hura | **daiteke** | getur hann |
-| gu | **gaitezke** | Við getum |
-| zuek | **zaitezkete** | þú (plan.) getur |
-| haiek | **daitezke** | geta |
+| hura | **daiteke** | hann/hún getur |
+| gu | **gaitezke** | við getum |
+| zuek | **zaitezkete** | þið getið |
+| haiek | **daitezke** | þau geta |
 
-> *Etor naiteke?* — Má ég koma með?
+> *Etor naiteke?* — Má ég koma?
 >
 > *Joan zaitezke?* — Geturðu farið?
 >
 > *Hori egia izan daiteke.* — Það getur verið satt.
 
-## Syntísk formúla
+## Myndun möguleikaháttar
 
 | Tegund | Gerð | Dæmi |
 |---|---|---|
-| Umbreytir | sameign (án dæmigerðs lokaenda)) + *dezaket* etc. | *Liburua **irakur dezakezu*** (, þú getur lesið bókina) |
-| Innfellt | samdráttur + *naiteke* etc. | *Etor **zaitezke**?* ( geturðu komið? |
+| Áhrifssögn | Sagnstofn + *dezaket* o.s.frv. | *Liburua **irakur dezakezu*** (þú getur lesið bókina) |
+| Áhrifslaus sögn | Sagnstofn + *naiteke* o.s.frv. | *Etor **zaitezke**?* (geturðu komið?) |
 
-> **Skriftarþætti:** í *ahalera*, þáttinn birtist "skorið" fyrir sumir gerðir: *jan → jan*, *egin → egin*, *irakurri → irakur*, *ikusi → ikus*, *etorri → etor*. Síðasta endirinn -i er sleppt.
+> Í *ahalera* nota sumar sagnir styttri mynd. Berðu saman *jan → jan*, *egin → egin*, *irakurri → irakur*, *ikusi → ikus*, *etorri → etor*. Í síðustu þremur dæmunum fellur endingin *-i* brott.
 
-## *Ezin* — get ekki
+## *Ezin* merkir „geta ekki“
 
-CYP3A4 og *ahalera* hefur sitt eigið orð: **ezin**.
+Orðið **ezin** er notað þegar við segjum að eitthvað sé ekki hægt:
 
-> **ezin + partizipioa + aðstoðarþættir**
+> **ezin + hjálparsögn + partizipioa**
 
 | Íslenska | Baskneska |
 |---|---|
@@ -160,29 +160,29 @@ CYP3A4 og *ahalera* hefur sitt eigið orð: **ezin**.
 | Það er ómögulegt að vita það | *Ezin da jakin* |
 | Við getum ekki beðið | *Ezin dugu itxaron* |
 
-> *Ezin* fylgir fyrirmælinu og fylgir með þáttinn + aðstoðar.
+> *Ezin* stendur oft á undan hjálparsögninni og aðalsögnin kemur á eftir henni.
 
-## Í fyrri tíma: *nezakeen / nintekeen / ezin nuen*
+## Þátíð með *nezakeen*, *nintekeen* og *ezin nuen*
 
 | Mynd | Merking |
 |---|---|
-| **nezakeen** | Ég gæti (do) það (gegnsæi) |
-| **zezakeen** | Hann gæti gert það. |
-| **nintekeen** | Ég gæti (fyrir NOR) |
-| **ezin nintzen** | Ég gat það ekki (NOR) |
-| **ezin nuen** | Ég gat það ekki (NOR-NORK) |
+| **nezakeen** | ég gat gert það (möguleikaháttur í þátíð) |
+| **zezakeen** | hann/hún gat gert það |
+| **nintekeen** | ég gat (NOR) |
+| **ezin nintzen** | ég gat ekki (NOR) |
+| **ezin nuen** | ég gat ekki (NOR-NORK) |
 
-> *Atzo ezin nintzen joan, gaixorik nengoen.* — Í gær gat ég ekki farið, ég var veikur.
+> *Atzo ezin nintzen joan, gaixorik nengoen.* — Ég gat ekki farið í gær, því ég var veik(ur).
 
-## Modal vsAðstoðarmaður: Þrjár leiðir til að segja "þú getur það"
+## Þrjár algengar setningagerðir
 
-1. **ColquialCity name (optional, probably does not need a translation):** *Egin ahal duzu.* — Það eðlilegasta í tali.
-2. **Samheiti:** *Egin dezakezu.* — Formlegra eða skriflegt.
-3. **Neikvætt með ezin:** *Ezin duzu egin.* — Fyrir "þú getur það ekki."
+1. **Í daglegu tali** — *Egin ahal duzu.* („Þú getur gert það.“)
+2. **Í formlegra máli** — *Egin dezakezu.* („Þú getur gert það.“)
+3. **Í neitun** — *Ezin duzu egin.* („Þú getur ekki gert það.“)
 
-Við A2 ættir þú að geta unnið fyrstu tvo og þekkt allar.
+Æfðu þig í að þekkja allar þrjár gerðirnar og nota báðar játandi gerðirnar.
 
-## *Ahal izan* í öðrum tíma
+## *Ahal izan* í öðrum tíðum
 
 | Íslenska | Baskneska |
 |---|---|
@@ -190,16 +190,16 @@ Við A2 ættir þú að geta unnið fyrstu tvo og þekkt allar.
 | Ég mun geta farið. | *Joan ahal izango naiz* |
 | Ég hef ekki getað | *Ezin izan dut* |
 
-## Daglegar dæmi
+## Dæmi úr daglegu tali
 
-- *Lagundu ahal didazu, mesedez?* — Geturðu hjálpað mér?
+- *Lagundu ahal didazu, mesedez?* — Geturðu hjálpað mér, vinsamlegast?
 - *Bihar ezin naiz etorri.* — Ég get ekki komið á morgun.
-- *Hau uler dezaket.* — Ég skil þetta.
+- *Hau uler dezaket.* — Ég get skilið þetta.
 - *Ezin duzu hori egin.* — Þú getur ekki gert það.
-- *Goazen lasai, denbora dugu eta.* — Við höfum tíma.
+- *Goazen lasai, denbora dugu eta.* — Við skulum fara rólega, við höfum tíma.
 - *Etxea bihar eros daiteke.* — Það má kaupa húsið á morgun.
 
-## Mini-Viðræður
+## Stutt samtal
 
 > *— Anboto, **etor zaitezke** bihar afaltzera?*
 >
@@ -207,4 +207,4 @@ Við A2 ættir þú að geta unnið fyrstu tvo og þekkt allar.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Kennslubréf:** atunit description in lists A2 Það besta er að takast á við það. *ezin dut/naiz* fyrir "ég get ekki" og *ahal duzu?* til að spyrja. Þú munt samþætta gerviformin. (*dezaket, naiteke*) með því að lesa. B1 Einingin fer í þá á dũpri hátt.
+> **Ábending:** Á A2-stigi er gagnlegt að kunna *ezin dut/naiz* til að segja „ég get ekki“ og *ahal duzu?* til að spyrja. Þú kynnist formlegri myndunum (*dezaket, naiteke*) í lestri og lærir meira um þær á B1-stigi.

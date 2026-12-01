@@ -25,46 +25,46 @@ exercises:
     es: barnabörn
 - id: ex-aa-fb1
   type: fill-in-blank
-  prompt: Afi og afa mínar eru nire ___.
+  prompt: Afi minn og amma mín = nire ___.
   answers:
   - aiton-amonak
-  explanation: '"Aiton-amonak" samanstendur af aitona + amona í fjölmenninu — sameiginleg samning á baska fyrir pör.'
+  explanation: „Aiton-amonak“ er samsett úr „aitona“ og „amona“, með fleirtöluendingu í lokin.
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: '"Biloba" er...'
   options:
-  - systurbróður
-  - barnabörnin
+  - systkinabarn
+  - barnabarn
   - frændi
-  - svegrarinn
+  - tengdafaðir
   answer: 1
-  explanation: '"Biloba" er barnabúð. Hún hefur enga kynmerki.'
+  explanation: „Biloba“ merkir „barnabarn“. Merkingin á jafnt við um öll kyn.
 ---
 
-Afi á baska er **aitona**(farfarbarður) og**amona**(amma). Í fjölmenni er forðið**aiton-amonak** í sameiningu, sem þýðir "farbarðir" (bæði saman).
+Á basknesku er afi **aitona** og amma **amona**. Saman eru þau **aiton-amonak** (afi og amma eða afar og ömmur).
 
 ## Orðaforði
 
-| Euskera | Íslenska |
+| Baskneska | Íslenska |
 |---|---|
 | *aitona* | afi |
 | *amona* | amma |
-| *aiton-amonak* | ömmu og afa (bæði) |
+| *aiton-amonak* | afi og amma, afar og ömmur |
 | *biloba* | barnabarn |
 | *bilobak* | barnabörn |
 
-## " X-Y-ak " mynstur
+## Mynstrið „X-Y-ak“
 
-Báska er glæsilegur að tala um pari / hópa af sama tagi með því að sameina bæði hugtök í fleiri:
+Á basknesku má sameina tvö orð og setja fleirtöluendinguna í lokin til að vísa til pars eða hóps.
 
 - **anai-arrebak** — bræður og systur
-- **aiton-amonak** — afa og afa
+- **aiton-amonak** — afar og ömmur
 - **seme-alabak** — sonir og dætur
 
-> Þegar þú vilt segja "forfarir mínir komu heim" er nóg að segja **Nire aiton-amonak etxera etorri ziren** — án þess að þurfa að segja "forfar og ömmu".
+> **Nire aiton-amonak etxera etorri ziren** merkir „Afi minn og amma komu heim“.
 
-## Nýtlegar setningar
+## Gagnlegar setningar
 
 - *Nire aitona Ekaitz da.* — Afi minn er Ekaitz.
-- *Amona oso atsegina da.* - Amma er mjög góð.
-- *Bi biloba ditu. * — Hann/hon hefur tvö barnabörn.
+- *Amona oso atsegina da.* — Amma er mjög vingjarnleg.
+- *Bi biloba ditu.* — Hann eða hún á tvö barnabörn.

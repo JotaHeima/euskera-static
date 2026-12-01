@@ -16,34 +16,34 @@ exercises:
   type: multiple-choice
   prompt: '"Mesedez" þýðir...'
   options:
-  - Takk fyrir
+  - takk fyrir
   - vinsamlegast
-  - Afsakið
+  - afsakið
   - halló
   answer: 1
-  explanation: '*mesedez* er "vinsamlegast". *Eskerrik asko* er "þakka þér".'
+  explanation: '*Mesedez* merkir „vinsamlegast“. *Eskerrik asko* merkir „takk kærlega“.'
 - id: ex-tab-mc2
   type: multiple-choice
-  prompt: Viltu panta kaffi, hver er náttúruleg formúllinn?
+  prompt: Þú ætlar að panta kaffi. Hvernig biðurðu um einn bolla?
   options:
   - Kafea bat
   - Kafe bat mesedez
   - Kafe nahi dut
   - Kafea da mesedez
   answer: 1
-  explanation: '*Kafe bat, mesedez* — "Kaffi, endilega". Nafnið missir `-a` þegar það fer með *bat*.'
+  explanation: '*Kafe bat, mesedez* merkir „einn kaffibolla, takk“. Þegar *bat* fylgir fellur greinirinn `-a` af nafnorðinu.'
 - id: ex-tab-fb1
   type: fill-in-blank
-  prompt: '"Ég vil fá cortado" = Ebakia ___ ___".'
+  prompt: „Ég ætla að fá cortado“ = Ebakia ___ ___.
   answers:
   - hartuko dut
-  explanation: '*hartuko dut* = "Ég mun hafa". Þetta er mjög algeng leið til að panta.'
+  explanation: '*Hartuko dut* merkir „ég ætla að fá …“. Þetta er algengt orðalag þegar pantað er.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Viltu kaffi?" = ___ ___ kafea?'
   answers:
   - Nahi duzu
-  explanation: '*nahi duzu* = "þú vilt". Grunnleg mynstur til að bjóða.'
+  explanation: '*Nahi duzu* merkir „þú vilt“. Í spurningu geturðu notað það til að bjóða einhverjum eitthvað.'
 - id: ex-tab-fc
   type: flashcards
   cards:
@@ -85,76 +85,76 @@ exercises:
   - eu: Hartuko dut
     es: Ég ætla að fá
   - eu: Aizu!
-    es: Afsakaðu!
+    es: Heyrðu!
   - eu: Niretzat
     es: Fyrir mig
   - eu: ona
     es: góður
 ---
 
-Að panta á bar er eitt gagnlegasta sem þú lærir að segja á baska. Grunnformulinn er mjög beinn: nafni þess sem þú vilt + **bat**(einn) +**mesedez** (vinsamlegast).
+Ein gagnlegasta setningin sem þú lærir á basknesku er pöntun á bar. Segðu heiti þess sem þú vilt, bættu við **bat** („einn“) og endaðu á **mesedez** („vinsamlegast“).
 
-## Minimum formúlan
+## Einfaldasta pöntunin
 
-> *Kafe bat, mesedez. * — Kaffi, endilega.
+> *Kafe bat, mesedez.* — Einn kaffibolla, takk.
 
-Það mun leysa 80% af stöðuföllunum fyrir þig:
+Þessi setning dugar í flestum tilvikum. Taktu eftir tvennu.
 
-1. Nafnið missir loka `-a` þegar það fer með **bat**: *kafea* → *kafe bat*.
-2. **mesedez** er settur í lok, aðskilinn af stöðvunni.
+1. Greinirinn `-a` fellur af nafnorðinu þegar **bat** fylgir. *Kafea* verður því *kafe bat*.
+2. Segðu **mesedez** í lokin eftir stutt hlé.
 
-| Þú biður um | Á baska |
+| Þú pantar | Baskneska |
 |---|---|
-| Kaffi | *Kafe bat, mesedez.* |
-| Lítil bjór | *Zurito bat, mesedez.* |
-| Vatnsvörur | *Ur bat, mesedez.* |
-| Rauðvínið | *Ardo gorri bat, mesedez.* |
-| Síður | *Sagardo bat, mesedez.* |
+| Einn kaffibolla | *Kafe bat, mesedez.* |
+| Lítið glas af kranabjór | *Zurito bat, mesedez.* |
+| Vatn | *Ur bat, mesedez.* |
+| Glas af rauðvíni | *Ardo gorri bat, mesedez.* |
+| Eplasíder | *Sagardo bat, mesedez.* |
 
-## Breytingar með gerðum
+## Pöntun með sagnorði
 
-Til að hljóma náttúrulegri og minna "róbót" eru önnur jafn réttar leiðir:
+Hér eru fleiri algengar leiðir til að panta.
 
-- **Hartuko dut... ** — * Ég hef... * (alvöru: "Ég mun taka").
-  - *Ebakia hartuko dut. * — Ég vil fá cortado.
-  - *Garagardo bat hartuko dut. * — Ég vil fá bjór.
-- **Niretzat... ** — * Fyrir mig... * (þegar fleiri eru að panta).
-  - *Niretzat kafe hutsa, mesedez.* — Fyrir mig svart kaffi, endilega.
-- **Nahi dut... ** — * Ég vil... * (meira bein, getur hljómað bráðan í sumum samhengi; *hartuko dut* er betra).
+- **Hartuko dut...** — *Ég ætla að fá …* (bókstaflega „ég mun taka“). Þetta er algengt orðalag.
+  - *Ebakia hartuko dut.* — Ég ætla að fá cortado.
+  - *Garagardo bat hartuko dut.* — Ég ætla að fá einn bjór.
+- **Niretzat...** — *Fyrir mig …* (þegar fleiri panta saman).
+  - *Niretzat kafe hutsa, mesedez.* — Fyrir mig svart kaffi, takk.
+- **Nahi dut...** — *Ég vil fá …* Þetta er beinna orðalag og getur hljómað hranalega. *Hartuko dut* er mýkra.
 
-## Tilboð og samþykki
+## Að bjóða og þiggja
 
 Þegar einhver býður þér eitthvað:
 
-- **Nahi duzu kafea?** Viltu kaffi?
-- **Bai, mesedez. ** — Já, vinsamlegast.
-- **Ez, eskerrik asko.** Nei, takk fyrir.
-- **Beste bat? ** — Enn einn?
-- **Bai, beste bat hartuko dut.** Já, ég skal hafa annað.
+- **Nahi duzu kafea?** — Viltu kaffi?
+- **Bai, mesedez.** — Já, takk.
+- **Ez, eskerrik asko.** — Nei, takk.
+- **Beste bat?** — Viltu annan?
+- **Bai, beste bat hartuko dut.** — Já, ég ætla að fá annan.
 
-## Ég hringdi í borðmanninn
+## Að kalla á þjóninn
 
-Í baskneska er hið venjulega "hey/forgive me" til að vekja athygli **Aizu! **(óformlegt og mjög algengt) eða**Mesedez! ** (lítta formlegra):
+Til að ná athygli þjónsins geturðu sagt **Aizu!** („Heyrðu!“), sem er algengt og óformlegt. **Mesedez!** („Afsakið!“) er aðeins formlegra.
 
-> *Aizu, ebakia mesedez!* — Hey, a cortado Ég vil ekki!
+> *Aizu, ebakia mesedez!* — Heyrðu, einn cortado, takk!
 
-## Umsögn og þakkir
+## Að segja álit sitt og þakka fyrir
 
-- *Oso ona dago. * — Það er mjög gott.
-- *Goxoa da. * — Það er bragðgóður / ljúff.
-- *Eskerrik asko! * — Takk fyrir það!
-- *Ez horregatik. * — Þú ert velkomin.
+- *Oso ona dago.* — Þetta er mjög gott.
+- *Goxoa da.* — Þetta er ljúffengt.
+- *Eskerrik asko!* — Takk kærlega!
+- *Ez horregatik.* — Ekkert að þakka.
 
-## Minnidálóg á bar
+## Stutt samtal á bar
 
-> — *Kaixo! Zer nahi duzu?* Hvað viltu?
+> — *Kaixo! Zer nahi duzu?* — Hæ! Hvað má bjóða þér?
 >
-> — *Kafesnea hartuko dut, mesedez.* — Ég vil fá kaffi með mjólk, endilega.
+> — *Kafesnea hartuko dut, mesedez.* — Ég ætla að fá kaffi með mjólk, takk.
 >
-> — *Eta jateko? Ogitarteko bat?* Og að borða?
+> — *Eta jateko? Ogitarteko bat?* — Og eitthvað að borða? Samloku?
 >
-> — *Ez, eskerrik asko. Kafea bakarrik.* Nei, takk. Bara kaffið.
+> — *Ez, eskerrik asko. Kafea bakarrik.* — Nei, takk. Bara kaffið.
 >
-> — *Ederki! * — Frábært!
+> — *Ederki!* — Frábært!
 
-> **Cultural note:** in a Basque tavern, it's normal to order at the counter, drink while standing, and speak loudly. *Mesedez* and *eskerrik asko* are basic but not mandatory in every sentence — unlike in English, a blunt "*ebakia*" is not considered rude, as long as the tone is friendly.
+> **Menning.** Á baskneskum börum er algengt að panta við barborðið, drekka standandi og tala hátt. *Mesedez* og *eskerrik asko* eru gagnleg kurteisisorð. Það telst líka kurteist að panta með einu orði, til dæmis *ebakia*, ef tónninn er vingjarnlegur.

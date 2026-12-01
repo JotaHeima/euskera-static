@@ -16,30 +16,30 @@ covers:
 exercises:
 - id: ex-09-05-mc1
   type: multiple-choice
-  prompt: Að spyrja "hve mörg herbergi er í henni?" segirðu...
+  prompt: Hvernig spyrðu „Hve mörg herbergi eru þar?“
   options:
   - Non dago etxea?
   - Zenbat gela ditu?
   - Norekin bizi zara?
   - Zer egiten duzu?
   answer: 1
-  explanation: '"Zenbat" = hversu mikið/fjöldi, "gela" = rúm, "ditu" = það hefur (margir hlutir).'
+  explanation: '*Zenbat* merkir „hve mörg“ í þessari spurningu og *gela* merkir „herbergi“. *Ditu* merkir hér „það hefur“ og er notað þegar herbergin eru fleiri en eitt.'
 - id: ex-09-05-fb1
   type: fill-in-blank
   prompt: Húsið mitt er bjart = Nire etxea ___ da.
   answers:
   - argitsua
-  explanation: '" Argitsua " = bjart (frá "argi" = ljós + eftirfylgni -tsu fyrir fjölda).'
+  explanation: '*Argitsua* merkir „bjart“. Orðið er sett saman úr *argi* („ljós“) og endingunni `-tsu`, sem merkir hér að nóg sé af ljósi.'
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" þýðir...'
   options:
   - Húsið er með þrjú herbergi
   - Húsið er á þriðja hæð
-  - Húsið er með þrjú glugga
-  - Húsið kostar þrjár þúsund
+  - Húsið er með þrjá glugga
+  - Húsið kostar þrjú þúsund
   answer: 1
-  explanation: '"Hirugarren" = þriðja, "solairua" = hæð, "dago" = það er. "Það er á þriðja hæð".'
+  explanation: '*Hirugarren* merkir „þriðji“, *solairua* merkir „hæð“ og *dago* merkir hér „er staðsett“. Setningin merkir að heimilið sé á þriðju hæð.'
 - id: ex-09-05-mp
   type: match-pairs
   pairs:
@@ -50,7 +50,7 @@ exercises:
   - eu: txikia
     es: lítill
   - eu: lasaia
-    es: hlédrægur
+    es: rólegur
   - eu: berria
     es: nýr
   - eu: zaharra
@@ -63,13 +63,13 @@ exercises:
   - eu: argitsua
     es: bjartur
   - eu: iluna
-    es: dökkur
+    es: dimmur
   - eu: handia
     es: stór
   - eu: txikia
     es: lítill
   - eu: lasaia
-    es: hlédrægur
+    es: rólegur
   - eu: zaratatsua
     es: hávær
   - eu: berria
@@ -92,66 +92,66 @@ exercises:
     es: Með hverjum býrðu?
 ---
 
-This lesson integrates everything from topic 9: the rooms, the furniture, the chores, and who you live with. The goal is for you to be able to **describe your house** in simple sentences, as if you were being asked in class or in an informal conversation.
+Í þessari kennslustund rifjarðu upp heiti herbergja og húsgagna, heimilisstörf og hvernig þú segir með hverjum þú býrð. Að lokum geturðu **lýst heimilinu þínu** með einföldum setningum, eins og í kennslustund eða óformlegu samtali.
 
-## Alþýðufar spurningar
+## Helstu spurningar
 
 | Spurning | Íslenska |
 |---|---|
 | *Non dago zure etxea?* | Hvar er húsið þitt? |
 | *Nolakoa da?* | Hvernig er það? |
-| *Zenbat gela ditu?* | Hversu mörg herbergi er í henni? |
+| *Zenbat gela ditu?* | Hve mörg herbergi eru þar? |
 | *Norekin bizi zara?* | Með hverjum býrðu? |
-| *Zenbatgarren solairuan bizi zara?* | Í hvaða hæð býrðu? |
+| *Zenbatgarren solairuan bizi zara?* | Á hvaða hæð býrðu? |
 | *Etxeak badu igogailua / balkoia / terraza?* | Er húsið með lyftu / svalir / verönd? |
 
-## Nýtlegar eignaorð til að lýsa húsinu
+## Gagnleg lýsingarorð um heimili
 
 | Baskneska | Íslenska |
 |---|---|
-| *handia* | stór |
-| *txikia* | lítill |
-| *argitsua* | bjartur |
-| *iluna* | dökkur |
-| *berria* | nýr |
-| *zaharra* | gamall |
-| *lasaia* | hlédrægur |
-| *zaratatsua* | hávær |
-| *erosoa* | þægilegur |
+| *handia* | stórt |
+| *txikia* | lítið |
+| *argitsua* | bjart |
+| *iluna* | dimmt |
+| *berria* | nýtt |
+| *zaharra* | gamalt |
+| *lasaia* | rólegt |
+| *zaratatsua* | hávært |
+| *erosoa* | þægilegt |
 | *garestia* | dýrt |
 | *merkea* | ódýrt |
 
-> Manstu fyrir **NOLAKOA da? ** mynstrið, sem sést þegar í öðrum einingum: svarið tekur eignarorð + loks `-a` + gervi *izan*. E.g.: *Nire etxea **handia da**. * — Húsið mitt er stórt.
+> Rifjaðu upp spurninguna **NOLAKOA da?** („Hvernig er það?“). Í svarinu notarðu lýsingarorð með greininum `-a` og mynd af sögninni *izan*. Til dæmis: *Nire etxea **handia da**.* — Húsið mitt er stórt.
 
-## Ljósmynd
+## Dæmi um lýsingu
 
-Hér er einfalt texta sem lýsir húsi.
+Lestu lýsinguna upphátt og taktu eftir hvernig setningarnar eru byggðar upp.
 
 > *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu — bi logela eta egongela bat — sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten dugu erosketa.*
 
-## Þú ert kominn: Lýstu heimilið þitt
+## Lýstu heimilinu þínu
 
-Byggðu eigin grein með því að svara í þessari röð:
+Skrifaðu stutta lýsingu á heimilinu þínu með því að svara spurningunum í þessari röð.
 
-1. **Non bizi zara? ** (Hvar býrð þið?) → *X-(e)an bizi naiz. *
-2. **Nolakoa da etxea? ** (Hvernig er það?) → *Nire etxea handia / argitsua / lasaia da. *
-3. **Zenbat gela ditu? ** (hve mörg herbergi?) → *Bi / Hiru / Lau gela ditu. *
-4. **Zer dago etxean? ** (Hvað er þarna?) → *Sukaldea, egongela, bi logela eta komun bat ditu. *
-5. **Norekin bizi zara? ** (Hver býrðu með?) → *Bakarrik / Gurasoekin / Lagunekin bizi naiz. *
-6. **Etxeko lanak nork egiten ditu? ** (Hver gerir húsgögn?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu. *
+1. **Non bizi zara?** (Hvar býrðu?) → *X-(e)an bizi naiz.*
+2. **Nolakoa da etxea?** (Hvernig er húsið?) → *Nire etxea handia / argitsua / lasaia da.*
+3. **Zenbat gela ditu?** (Hve mörg herbergi eru þar?) → *Bi / Hiru / Lau gela ditu.*
+4. **Zer dago etxean?** (Hvað er í húsinu?) → *Sukaldea, egongela, bi logela eta komun bat ditu.*
+5. **Norekin bizi zara?** (Með hverjum býrðu?) → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
+6. **Etxeko lanak nork egiten ditu?** (Hver sér um heimilisstörfin?) → *Nik egunero garbitzen dut* / *Pisukideen artean banatzen ditugu.*
 
-## Lokað orðasafn
+## Viðbótarorðaforði
 
 | Baskneska | Íslenska |
 |---|---|
-| *etxebizitza* | húsnæði / íbúðir |
-| *etxejabea* | eigandi / húsnæðismaður |
-| *alokairua* | rent |
-| *errenta* | leigjald / mánaðarleigu |
+| *etxebizitza* | húsnæði / íbúð |
+| *etxejabea* | húseigandi |
+| *alokairua* | húsaleiga |
+| *errenta* | leigugjald / mánaðarleiga |
 | *auzoa* | hverfi |
-| *erdigunea* | miðbæ |
-| *aldiriak* | úthverf / fyrirbæjar |
+| *erdigunea* | miðbær |
+| *aldiriak* | úthverfi / útjaðar bæjarins |
 
-> **leiðbeining:** þegar þú talar um heimilið þitt í kennslunni, ekki reyna að þýða hvert smáatriði. Haltu þér til stutts og vel gerðar setningar. * " Bi logela ditut, sukalde txiki bat eta egongela handia " * er betri lýsing en langur setningur fullur af mistökum.
+> **Ráð.** Þegar þú lýsir heimilinu þínu í tíma skaltu styðjast við stuttar, skýrar setningar. Þú getur til dæmis sagt *„Bi logela ditut, sukalde txiki bat eta egongela handia“*.

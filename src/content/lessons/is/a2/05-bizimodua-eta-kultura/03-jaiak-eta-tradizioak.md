@@ -94,94 +94,94 @@ exercises:
     es: söngvar sem sungnir eru hús úr húsi
 ---
 
-Þessi námskeið gefur þér tæki til að tala um ** hátíðir og siðferðir** og til ** samanburða tíma og staði** ("áðan.. nú", "bæði í X og í Y"). Það er nauðsynlegt orðabók fyrir hvaða menningarræðu á A2 stigi.
+Hér lærirðu að tala um **hátíðir og hefðir** og bera saman ólíka staði eða tímabil, til dæmis hvernig hátíð var haldin áður og hvernig hún fer fram nú.
 
-## Basneskar hátíðir: grunnfordómar
+## Baskneskar hátíðir
 
-| Dagsetning | Hátíð | Stutt enskaName |
+| Hvenær | Hátíð | Lýsing |
 |---|---|---|
-| Júní 23 | *San Juan sua* | St. John's Bonsfire |
-| Desember 31 | *Urtezahar* | Gamlárskvöld |
-| Desember 24 | *Olentzero* | Charcoal-persónan sem færir gjafir |
-| Febrúar / mars | *Inauteriak / Aratusteak* | CarnivalsCity name (optional, probably does not need a translation) |
-| febrúar 5 | *Santa Ageda* | Hefðbundin lög Sunguð hús úr húsi. |
-| Á tveggja ára fresti | *Korrika* | Vinsælir kynþættir í haginn fyrir tungumál Baska. |
-| ágúst | *Aste Nagusia* | hátíðarvikan í Bilbao |
-| Staðbundin (hver borg) | *Herriko jaiak* | Bæjarhátíðir |
+| 23. júní | *San Juan sua* | Jónsmessubrenna |
+| 31. desember | *Urtezahar* | Gamlárskvöld |
+| 24. desember | *Olentzero* | Kolagerðarmaður sem færir börnum gjafir |
+| Febrúar eða mars | *Inauteriak / Aratusteak* | Kjöt- eða grímuhátíðir fyrir föstu |
+| 5. febrúar | *Santa Ageda* | Hefðbundinn söngur milli húsa |
+| Annað hvert ár | *Korrika* | Almenningshlaup til stuðnings basknesku |
+| Ágúst | *Aste Nagusia* | Hátíðarvika í Bilbao |
+| Mismunandi eftir bæjum | *Herriko jaiak* | Bæjarhátíðir |
 
-## Orðaforða hátíðarinnar
+## Orðaforði um hátíðir
 
 | Íslenska | Baskneska |
 |---|---|
-| Hátíðin / veislan | *jaia* |
-| CategoryName | *ospakizuna* |
+| Hátíð | *jaia* |
+| Hátíðarhöld | *ospakizuna* |
 | Hefð | *tradizioa* |
-| Sérsniðið | *ohitura* |
-| Björgvin Ragnarsson | *sua* |
+| Venja | *ohitura* |
+| Brenna | *sua* |
 | Flugeldar | *su artifizialak* |
-| Dansur á útivegnum / veislu | *berbena* |
-| Ferill | *prozesioa* |
-| CategoryName | *lehiaketa* |
-| BuntingName | *banderatxoak* |
+| Útihátíð með tónlist og dansi | *berbena* |
+| Skrúðganga / helgiganga | *prozesioa* |
+| Keppni | *lehiaketa* |
+| Litlir fánar | *banderatxoak* |
 | Lifandi tónlist | *zuzeneko musika* |
 
-## Stafir og þættir í menningu Baska
+## Listir og íþróttir í baskneskri menningu
 
 | Íslenska | Baskneska |
 |---|---|
-| Bertsolari (vers improviser) | *bertsolaria* |
-| Trikitilari ( samræmingarleikari) | *trikitilaria* |
-| Txistulari ( hefðbundinn flötleikari) | *txistularia* |
-| Dantzari (Tónlist) | *dantzaria* |
-| Pelotari (pellótaleikari) | *pilotaria* |
-| Aizkolari ( þverhóp (því) | *aizkolaria* |
-| Harrijasotzaile ( steinlyfting) | *harrijasotzaileak* |
+| Bertsolari (sá eða sú sem yrkir vísur á staðnum) | *bertsolaria* |
+| Trikitilari (harmonikkuleikari) | *trikitilaria* |
+| Txistulari (leikur á hefðbundna baskneska flautu) | *txistularia* |
+| Dansari | *dantzaria* |
+| Pelota-leikmaður | *pilotaria* |
+| Aizkolari (keppir í trjábolahöggi) | *aizkolaria* |
+| Harrijasotzaile (keppir í steinalyftingum) | *harrijasotzaileak* |
 
-> **Menningarbréf:** e. h. *kirol-jaiak* (Sveitaíþróttir eru dæmigerðar fyrir hátíðirnar, steinn upplyfting, viðarhöggsmenn með öxi, *traineras* (gróðurbátar), *soka-tira* Þeir eru aðalsmerki basknesku og birtast í hátíðahöldum.
+> **Menning:** Sveitaíþróttir (*kirol-jaiak*) eru algengar á bæjarhátíðum. Þar má sjá steinalyftingar, trjábolahögg með öxi, róðrarkeppni og reiptog (*soka-tira*).
 
-## Samanburður á tímabilinu : *lehen / orain*
+## Að bera saman fortíð og nútíð með *lehen* og *orain*
 
-Samanburður menningar er í kringum þessi tvö orð:
+Þessi orð nýtast þegar þú berð saman hefðir fyrr og nú:
 
 | Íslenska | Baskneska |
 |---|---|
 | Áður | *lehen* |
-| Strax | *orain* |
-| Á gömlum dögum / Fyrr | *garai batean* / *aspaldian* |
-| Núna | *gaur egun* |
-| Áður en.. nú.. | *Lehen... orain...* |
-| Fyrir mörgum árum | *Duela urte batzuk* |
+| Núna | *orain* |
+| Í gamla daga | *garai batean* / *aspaldian* |
+| Nú á dögum | *gaur egun* |
+| Áður … nú … | *Lehen... orain...* |
+| Fyrir nokkrum árum | *Duela urte batzuk* |
 
-> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Áður en við bjuggum í bænum búum við núna í borginni.
+> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Áður bjuggum við á sveitabæ, en nú búum við í borginni.
 >
-> *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* — Á gamla tímum var allt gert á baska; í dag er margt gert einnig á spænsku.
+> *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* — Áður fór allt fram á basknesku. Nú fer margt líka fram á spænsku.
 
-## Samanburðarstaðir: *bai... bai...*, *baita... ere*
+## Samanburður á stöðum með *bai... bai...* og *baita... ere*
 
 | Íslenska | Baskneska |
 |---|---|
 | Bæði í X og í Y | *Bai X-(e)an, bai Y-(e)an* |
-| Einnig inni X | *X-(e)an ere bai* |
-| Hverki í X né í Y | *Ez X-(e)an, ez Y-(e)an* |
-| Ekki aðeins X, heldur einnig Y | *Ez **bakarrik** X, **baita** Y **ere*** |
+| Líka í X | *X-(e)an ere bai* |
+| Hvorki í X né í Y | *Ez X-(e)an, ez Y-(e)an* |
+| Ekki bara X, heldur líka Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Juan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Brennieldur St. Johns er talinn upp Donostia og inn Bilbao.
+> *San Juan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Fólk heldur Jónsmessubrennur bæði í Donostia og í Bilbao.
 >
-> *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — *Korrika* á að byrja á Hegoalde og inn Iparralde.
+> *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — Korrika fer fram bæði í sunnanverðu Baskalandi (Hegoalde) og norðanverðu Baskalandi (Iparralde).
 
-## Hvernig á að lýsa hátíðinni
+## Að lýsa hátíð
 
-Hentarlega uppbygging:
+Þú getur notað þessa röð:
 
-> **Festival + þegar + hvar það er gert + hvers vegna það er sérstakt**
+> **Hátíð + hvenær + hvar + hvað er gert + hvers vegna hún er sérstök**
 
 > *San Juan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
-## Mini- text: samanburður
+## Stuttur samanburðartexti
 
 > *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** ari zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 
-## Samræður: samanburði toll
+## Samtal um ólíkar hefðir
 
 > *— Anboto, zer ospatzen da zure herrian?*
 >
@@ -191,14 +191,14 @@ Hentarlega uppbygging:
 >
 > *— **Lehen ohitura zen** etxez etxe ibili eta umeentzako opariak banatzea. **Orain**, herri txikietan oraindik egiten da, baina hirietan ekitaldi nagusi bat plazan egin ohi da, **bertsolariekin eta musikarekin**.*
 
-## Gagnsríkar byggingar til að bera saman menningu
+## Orðasambönd til að bera saman hefðir
 
 | Íslenska | Baskneska |
 |---|---|
-| Hér á hinn bóginn.. | *Hemen, aldiz, ...* |
-| Eins og í X. | *X-(e)n bezala* |
-| Ólíkt X | *X ez bezala* |
-| Það er svipað og | *Antzekoa da* |
-| Það er allt öðruvísi. | *Oso ezberdina da* |
+| Hér hins vegar … | *Hemen, aldiz, ...* |
+| Rétt eins og í X | *X-(e)n bezala* |
+| Ólíkt því sem gerist í X | *X ez bezala* |
+| Það líkist … | *Antzekoa da* |
+| Það er mjög ólíkt | *Oso ezberdina da* |
 
-> **Kultúrleg viðmerking:** baskíska hátíðin eru eitt algengasta efni A2 í opinberum prófum og raunverulegum samræðum. Skriva ** lýsingu á uppáhaldsfestivalinu þínu ** í fimm setningum: hvenær, hvar, hvað er gert, hvað þér finnst gott um það, og samanberðu það við annað. Þetta er fullkomin samþættingaræfing.
+> **Æfing:** Baskneskar hátíðir eru algengt viðfangsefni á A2-prófum og í daglegum samtölum. Lýstu uppáhaldshátíðinni þinni í fimm setningum. Segðu hvar og hvenær hún er haldin, hvað er gert og hvað þér líkar. Berðu hana svo saman við aðra hátíð.

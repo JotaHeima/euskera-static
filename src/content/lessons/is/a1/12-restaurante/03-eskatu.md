@@ -13,36 +13,36 @@ covers:
 exercises:
 - id: ex-esk-mc1
   type: multiple-choice
-  prompt: '"Fyrir byrjun, ég vil fá salati" er sagt...'
+  prompt: Hvernig segirðu „Í forrétt ætla ég að fá salat“?
   options:
   - Hasteko, entsalada hartuko dut
   - Lehen entsalada da
   - Entsalada bat hartzen
   - Hasteko, entsaladarik
   answer: 0
-  explanation: '*Hasteko* (fyrir að byrja) + *entsalada hartuko dut* (ég vil fá salati).'
+  explanation: '*Hasteko* merkir „til að byrja með“ og *entsalada hartuko dut* merkir „ég ætla að fá salat“. Þetta er algengt orðalag þegar pantað er.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: '"Fyrir mér fiskurinn" er sagt...'
+  prompt: Hvernig segirðu „Ég fæ fiskinn“ þegar þú pantar fyrir þig?
   options:
   - Niretzat, arraina
   - Nire arraina
   - Niri arraina
   - Ni arraina dut
   answer: 0
-  explanation: '*Niretzat* — " fyrir mig" (tökumandinn). Það er eðlilegt orðalagið til að nota þegar panta á sameiginlegum borði.'
+  explanation: '*Niretzat* merkir „fyrir mig“. Orðið segir fyrir hvern rétturinn er þegar fleiri en einn panta við borðið.'
 - id: ex-esk-fb1
   type: fill-in-blank
-  prompt: Að spyrja "og fyrir þig?" til félaga þinn = Eta ___?
+  prompt: „Og fyrir þig?“ = Eta ___?
   answers:
   - zuretzat
-  explanation: '*Zuretzat* — " fyrir þig" (eðlileg einangrunarformi).'
+  explanation: '*Zuretzat* merkir „fyrir þig“ og er venjulega myndin í eintölu.'
 - id: ex-esk-fb2
   type: fill-in-blank
-  prompt: '"Fyrir aðalréttinu kjöt" = Bigarrenerako, ___'
+  prompt: „Kjöt í aðalrétt“ = Bigarrenerako, ___
   answers:
   - haragia
-  explanation: '*Bigarrenerako* — "fyrir aðalréttinn (fyrir annað rétt)". *Haragia* — kjöt.'
+  explanation: '*Bigarrenerako* merkir „í aðalrétt“ („í annan rétt“) og *haragia* merkir „kjöt“.'
 - id: ex-esk-fc
   type: flashcards
   cards:
@@ -72,34 +72,34 @@ exercises:
     es: Mér líkar það ekki
 ---
 
-Í þessari námskeiðinu eru saman orðalag til að panta á borði: Stýrðu pöntunina með lehen/bigarren/postrea og segi "fyrir mig" og tjáðu uppáhaldi.
+Þú lærir að panta forrétt, aðalrétt og eftirrétt (*lehen / bigarren / postrea*), segja „fyrir mig“ og láta vita hvað þú kýst.
 
-## Spurningin hjá þjóninum
+## Spurning þjónsins
 
-Vörðurinn byrjar líklega með svona:
+Þjónninn spyr oft á einn af þessum vegu:
 
 - **Zer nahi duzu(e)?** — Hvað viltu?
 - **Zer hartuko duzu(e)?** — Hvað ætlarðu að fá?
-- **Pentsatu duzu(e)?** — Hefurðu ákveðið enn?
+- **Pentsatu duzu(e)?** — Ertu búin(n) að ákveða þig? / Eruð þið búin að ákveða ykkur?
 
-## Að skipuleggja pöntunina
+## Að setja saman pöntunina
 
-Til að skipuleggja pöntunina eru þrjár mjög gagnlegar orðalag:
+Þessi orð hjálpa þér að segja hvaða rétt þú vilt í hvern hluta máltíðarinnar:
 
-| Euskera | Íslenska |
+| Baskneska | Íslenska |
 |---|---|
 | *Hasteko...* | Í forrétt … |
 | *Bigarrenerako...* | Í aðalrétt … |
 | *Postrerako...* | Í eftirrétt … |
-| *Edateko...* | Til að drekka... |
+| *Edateko...* | Að drekka … |
 
-Fullt dæmi:
+Dæmi um heila pöntun:
 
 > *Hasteko, entsalada nahi dut. Bigarrenerako, legatza. Postrerako, izozkia. Eta edateko, ardo zuria.*
 >
-> Til að byrja með salat, fyrir aðalrétt, hæk, eftirrétt, ís og til að drekka hvít vín.
+> Salat í forrétt, lýsingur í aðalrétt og ís í eftirrétt. Hvítvín að drekka.
 
-## Þrír leiðir til að panta
+## Þrjár leiðir til að panta
 
 | Setningagerð | Dæmi | Merking |
 |---|---|---|
@@ -107,17 +107,17 @@ Fullt dæmi:
 | **... nahi dut** | *Legatza nahi dut* | Ég vil... |
 | **Niretzat...** | *Niretzat, legatza* | Fyrir mig... |
 
-`Niretzat` er mjög gagnlegt þegar einn veitingastaður besti fyrir alla: "*Niretzat legatza, eta zuretzat? * " (Fyrir mig, hák og þér?).
+*Niretzat* kemur sér vel þegar einn pantar fyrir fleiri: „*Niretzat legatza, eta zuretzat?*“ (Lýsing fyrir mig, en hvað vilt þú?)
 
-## Ástæður
+## Að segja hvað þú kýst
 
-- **Nahiago dut... ** — Ég vil frekar...
-   - *Nahiago dut arraina haragia baino.* Ég vil frekar fisk en kjöt.
-- **Ez dut ... nahi. ** — Ég vil ekki...
-- **Ez zait gustatzen. ** — Mér líkar það ekki.
-- **... gustatzen zait. ** — Ég er hrifinn af...
+- **Nahiago dut...** — Ég vil frekar …
+   - *Nahiago dut arraina haragia baino.* — Ég vil frekar fisk en kjöt.
+- **Ez dut ... nahi.** — Ég vil ekki …
+- **Ez zait gustatzen.** — Mér líkar það ekki.
+- **... gustatzen zait.** — Mér líkar …
 
-## Minniskynja við borðið
+## Samtal við borðið
 
 > **Zerbitzaria:** *Egun on! Zer nahi duzue bazkaltzeko?*
 >
@@ -137,4 +137,4 @@ Fullt dæmi:
 >
 > **Egoitz:** *Niretzat ardo zuria ere bai, mesedez.*
 
-> **Menningarmerki:** í litlum veitingastaðnum er mjög algengt að einn veitingastaður besti fyrir alla hópin (*Niretzat legatza eta beretzat haragia* — fyrir mig hák og fyrir hann/hún kjöti). Þess vegna eru *niretzat / zuretzat / beretzat* mjög gagnleg orð til að vita frá fyrsta degi.
+> **Menning.** Á litlum veitingastöðum er algengt að einn panti fyrir marga: *Niretzat legatza eta beretzat haragia* (lýsing fyrir mig og kjöt fyrir hann eða hana). Orðin *niretzat / zuretzat / beretzat* nýtast því strax.

@@ -91,149 +91,149 @@ exercises:
     es: blaðið í dag
 ---
 
-Í þessu samþættingu er farið yfir ** fjórar nýjar niðurskurðir** sem A2 bætir við í A1 repertoire (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Þetta eru þær sem birtast á hvaða prófi A2 og klára baska "rossa".
+Hér bætirðu fjórum gerðum fallendinga við þær sem þú lærðir á A1-stigi (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Þær eru algengar á A2-prófum.
 
-## NORENTZAT — fyrir hver (tilgangsmerki)
+## NORENTZAT merkir „handa hverjum?“
 
-> **-(r)entzat** á ákveðnum nafnorðinu
+> **-(r)entzat** bætist við ákveðið nafnorð
 
-| Noun | Mynd | Íslenska |
+| Nafnorð eða fornafn | Mynd | Íslenska |
 |---|---|---|
 | niretzat | *niretzat* | handa mér |
-| zuretzat | *zuretzat* | fyrir þig |
-| beretzat / harentzat | *beretzat* | fyrir hann/hen |
+| zuretzat | *zuretzat* | handa þér |
+| beretzat / harentzat | *beretzat* | handa honum/henni |
 | guretzat | *guretzat* | handa okkur |
-| zuentzat | *zuentzat* | fyrir þig (pr.) |
-| haientzat | *haientzat* | fyrir þau |
-| Lander | *Landerrentzat* | recurrpage Lander |
-| móðirin | *amarentzat* | fyrir móðurina |
-| vinir | *lagunentzat* | fyrir vinina |
+| zuentzat | *zuentzat* | handa ykkur |
+| haientzat | *haientzat* | handa þeim |
+| Lander | *Landerrentzat* | handa Lander |
+| móðirin | *amarentzat* | handa mömmu |
+| vinirnir | *lagunentzat* | handa vinunum |
 
-> *Hau **zuretzat** da.* — Þetta er fyrir þig.
+> *Hau **zuretzat** da.* — Þetta er handa þér.
 >
-> *Opari bat erosi dut **Garazirentzat**.* — Ég keypti gjöf handa þér. Garazi.
+> *Opari bat erosi dut **Garazirentzat**.* — Ég keypti gjöf handa Garazi.
 >
-> *Liburu hau **gazte ikasleentzat** da.* — Þessi bók er fyrir ungu nemendurna.
+> *Liburu hau **gazte ikasleentzat** da.* — Þessi bók er ætluð ungu nemendunum.
 
-> **Försun:** það er einnig form **-(r)endako**, samhljómsorð í mörgum tungumálum: *Garazirendako, niretzako/niretako*. Standardformurinn er *-rentzat*.
+> **Afbrigði:** Í mörgum mállýskum kemur **-(r)endako** líka fyrir með sömu merkingu, til dæmis *Garazirendako, niretzako/niretako*. Í staðlaðri basknesku er notað *-rentzat*.
 
-## NORAINO — upp á (mörk)
+## NORAINO merkir „hversu langt?“
 
-> **-(r)aino** á nafnorðinu (fylgist eftir NORA reglu: currentel → +raino, samræmt → +eraino)
+> **-(r)aino** bætist við nafnorðið samkvæmt svipuðu mynstri og NORA: eftir sérhljóð kemur *-raino* og eftir samhljóð *-eraino*.
 
 | Íslenska | Baskneska |
 |---|---|
-| Upp á fjallinn | *mendi**raino*** |
-| Upp að Bilbao | *Bilbo**raino*** |
-| Hingað upp | *hona**ino*** |
-| Þangað sem | *nora**ino*** |
-| Á leiðinni á toppinn | *tontorr**eraino*** |
+| Alla leið að fjallinu | *mendi**raino*** |
+| Alla leið til Bilbao | *Bilbo**raino*** |
+| Alla leið hingað | *hona**ino*** |
+| Hversu langt? | *nora**ino*** |
+| Alla leið á tindinn | *tontorr**eraino*** |
 
-> *Korrika egin dugu **plazaraino**.* — Við hljópum upp á torgið.
+> *Korrika egin dugu **plazaraino**.* — Við hlupum að torginu.
 >
-> *Bilbo**raino** etorri zen eta gero itzuli.* — Hann/hún kom Bilbao og sneri svo aftur.
+> *Bilbo**raino** etorri zen eta gero itzuli.* — Hann/hún kom alla leið til Bilbao og sneri svo við.
 
-## NORANTZ — í átt að (stefnu)
+## NORANTZ merkir „í hvaða átt?“
 
-> **-(r)antz** á nafnorðinu (sama mynstur og NORA)
+> **-(r)antz** bætist við nafnorðið eftir sama mynstri og NORA.
 
 | Íslenska | Baskneska |
 |---|---|
-| Á baksvík. | *mendi**rantz*** |
-| Heim | *etxe**rantz*** |
-| Til suðurs | *hego**rantz*** |
-| Til þín | *zu**rantz*** |
+| Í átt að fjallinu | *mendi**rantz*** |
+| Í átt heim | *etxe**rantz*** |
+| Suður á bóginn | *hego**rantz*** |
+| Í áttina að þér | *zu**rantz*** |
 
-> *Etxe**rantz** abiatu nintzen.* — Ég var að fara heim.
+> *Etxe**rantz** abiatu nintzen.* — Ég lagði af stað heim á leið.
 >
-> *Itsaso**rantz** dago etxea.* — Húsið snýr að hafinu.
+> *Itsaso**rantz** dago etxea.* — Húsið snýr að sjónum.
 
-> **Ennskillur við NORA (-ra):** *NORA* gefur til kynna ákveðið áfangastað ("Ég ætla að Bilbao"); *NORANTZ* gefur til kynna nánast átt ("Ég er að fara í áttina Bilbao", án þess að tryggja að ég kem").
+> **NORA og NORANTZ:** Með NORA (*-ra*) tilgreinirðu áfangastað, eins og „ég fer til Bilbao“. Með NORANTZ tilgreinirðu stefnu, eins og „ég fer í átt að Bilbao“.
 
-## ZERGATIK / NORENGATIK — vegna (röðun)
+## ZERGATIK og NORENGATIK merkja „af hverju?“ og „vegna hvers?“
 
-Að spyrja af hverju: **zergatik?** (Til að svara með nafnorði: **-engatik**.
+Til að spyrja um ástæðu segirðu **zergatik?** („af hverju?“). Til að svara með nafnorði notarðu **-engatik**.
 
-| Noun | Mynd | Íslenska |
+| Nafnorð eða fornafn | Mynd | Íslenska |
 |---|---|---|
-| nigatik | *nigatik* | vegna míns |
-| zugatik | *zugatik* | vegna þín |
-| beragatik / harengatik | *beragatik* | vegna hans/hers |
+| nigatik | *nigatik* | mín vegna |
+| zugatik | *zugatik* | þín vegna |
+| beragatik / harengatik | *beragatik* | hans/hennar vegna |
 | Lander | *Landerrengatik* | vegna Lander |
-| móðirin | *amarengatik* | vegna móðurinnar. |
-| elska | *maitasunarengatik* | Vegna ástar |
-| rigningin | *euriagatik* | vegna rigningar |
+| móðirin | *amarengatik* | vegna móðurinnar |
+| ástin | *maitasunarengatik* | vegna ástarinnar |
+| rigningin | *euriagatik* | vegna rigningarinnar |
 
-> *Eskerrik asko **etorri zarelako, niregatik**!* — Takk fyrir að koma, fyrir mig!
+> *Eskerrik asko **etorri zarelako, niregatik**!* — Takk fyrir að koma mín vegna!
 >
-> *Berandu iritsi nintzen **trafikoarengatik**.* — Ég kom of seint vegna umferðarinnar.
+> *Berandu iritsi nintzen **trafikoarengatik**.* — Ég kom seint vegna umferðarinnar.
 >
-> *Zergatik egin duzu hori? — **Zugatik**.* — Why did you do that? — Because of you.
+> *Zergatik egin duzu hori? — **Zugatik**.* — Af hverju gerðirðu þetta? — Þín vegna.
 
-> **Merkju:** greina frá *-engatik* (ástæðan: "af" og *-rentzat* (flutninginn: "fyrir"). Á íslensku getur "fyrir" um bæði en á basknesku eru þau mismunandi.
+> **Athugasemd:** *-engatik* sýnir ástæðu („vegna“) og *-rentzat* sýnir viðtakanda („handa“).
 
-## NONGO / NOIZKO — af hvaða stað/tíma
+## NONGO og NOIZKO lýsa uppruna og tíma
 
-Þú hefur þegar séð *NON* (-an: í) í A1. **NONGO** og **NOIZKO** breyta stað eða tíma í **breytandi** (viðeigni):
+Þú þekkir nú þegar *NON* (-an) til að segja hvar eitthvað er. Með **NONGO** og **NOIZKO** geturðu látið stað eða tíma lýsa nafnorði.
 
 | Íslenska | Baskneska |
 |---|---|
-| Fólk ** frá ** Bilbao | *Bilbo**ko** jendea* |
-| Safnið ** í ** Donosti | *Donostia**ko** museoa* |
-| Fréttablaðinu í dag | *Gaur**ko** egunkaria* |
+| Fólkið frá Bilbao | *Bilbo**ko** jendea* |
+| Safnið í Donostia | *Donostia**ko** museoa* |
+| Dagblaðið í dag | *Gaur**ko** egunkaria* |
 | Prófið á morgun | *Bihar**ko** azterketa* |
-| Júlíhátíð | *Uztaileko jaia* |
+| Hátíðin í júlí | *Uztaileko jaia* |
 
-> Þetta er **NONGO/NOIZKO** tilfellið (-ko / -tako eftir samhljómsorð): "frá hvar" / "frá hvenær" í tilheyrslurétti.
+> **NONGO/NOIZKO** spyrja hvaðan eða frá hvaða tíma eitthvað er. Dæmin sýna meðal annars endingarnar *-ko* og *-tako*.
 
-| Mynd | Til hvers |
+| Mynd | Notkun |
 |---|---|
-| **-ko** singular | *Bilboko, etxeko, gaurko* |
-| **-etako** plural | *etxe**etako**, mendi**etako**, urte**etako*** |
+| **-ko** (eintala) | *Bilboko, etxeko, gaurko* |
+| **-etako** (fleirtala) | *etxe**etako**, mendi**etako**, urte**etako*** |
 
-> *Atzo**ko** afari**a** ona zen.* — Kvöldmatur gærdagsins var góður.
+> *Atzo**ko** afari**a** ona zen.* — Kvöldmaturinn í gær var góður.
 >
-> *Bilbo**ko** etxebizitzak garestiak dira.* — Hússstaðurinn er í Bilbao er dũrt.
+> *Bilbo**ko** etxebizitzak garestiak dira.* — Húsnæði í Bilbao er dýrt.
 >
-> *Mendi**etako** loreak ederrak dira.* — Blómin frá fjöllunum eru falleg.
+> *Mendi**etako** loreak ederrak dira.* — Blómin á fjöllunum eru falleg.
 
-## Mini- Samantektatöflu
+## Samantekt
 
-| Case | Ending | Spurning | Dæmi |
+| Fall | Ending | Spurning | Dæmi |
 |---|---|---|---|
-| NORENTZAT | -rentzat | Fyrir hvern? | *Garazirentzat* |
-| NORAINO | -raino | Hvert? | *Bilboraino* |
-| NORANTZ | -rantz | Hvert? | *etxerantz* |
-| NORENGATIK | -engatik | af hverju? | *euriagatik* |
-| NONGO | -ko | Hvaðan (viðeigni)? | *Donostiako* |
-| NOIZKO | -ko / -tako | frá hvenær? | *gaurko, atzoko* |
+| NORENTZAT | -rentzat | Handa hverjum? | *Garazirentzat* |
+| NORAINO | -raino | Hversu langt? | *Bilboraino* |
+| NORANTZ | -rantz | Í hvaða átt? | *etxerantz* |
+| NORENGATIK | -engatik | Vegna hvers? | *euriagatik* |
+| NONGO | -ko | Frá hvaða stað? | *Donostiako* |
+| NOIZKO | -ko / -tako | Frá hvaða tíma? | *gaurko, atzoko* |
 
-## Samstarfsmikill texti
+## Stuttur texti með nýju endingunum
 
 > *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Buelta hartzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
-## Myndleg yfirlit: A2 rós
+## Yfirlit yfir föll á A2-stigi
 
-Nú geturðu séð um öll helstu tilfellin:
+Hér eru helstu föllin sem þú hefur lært:
 
-| Case | Spurning | Ending | Dæmi (etxe) |
+| Fall | Spurning | Ending | Dæmi með *etxe* |
 |---|---|---|---|
 | NOR | Hver? | -a | *etxea* |
-| NORK | Hver veit það? | -ak | *etxeak* (viðfangsefni) |
+| NORK | Hver gerir? | -ak | *etxeak* (frumlag) |
 | NORI | Hverjum? | -ari | *etxeari* |
 | NON | Hvar? | -an | *etxean* |
 | NORA | Hvert? | -ra | *etxera* |
 | NONDIK | Hvaðan? | -tik | *etxetik* |
 | NOREKIN | Með hverjum? | -arekin | *etxearekin* |
-| NOREN | Hver? | -aren | *etxearen* |
-| NONGO | frá hvar (att.)? | -ko | *etxeko* |
-| NORENTZAT | Fyrir hvern? | -arentzat | *etxearentzat* |
-| NORAINO | Hvert? | -raino | *etxeraino* |
-| NORANTZ | Hvert? | -rantz | *etxerantz* |
-| NORENGATIK | af hverju? | -arengatik | *etxearengatik* |
-| -ZAZ / -Z | instrumental | -z | *etxez* |
-| -RIK | skipting (neikning) | -rik | *etxerik (ez dago)* |
+| NOREN | Hvers? | -aren | *etxearen* |
+| NONGO | Frá hvaða stað? | -ko | *etxeko* |
+| NORENTZAT | Handa hverjum? | -arentzat | *etxearentzat* |
+| NORAINO | Hversu langt? | -raino | *etxeraino* |
+| NORANTZ | Í hvaða átt? | -rantz | *etxerantz* |
+| NORENGATIK | Vegna hvers? | -arengatik | *etxearengatik* |
+| -ZAZ / -Z | verkfærisfall | -z | *etxez* |
+| -RIK | Notað í neitun | -rik | *etxerik (ez dago)* |
 
-> **A2 Áskorun:** skrifa setningu fyrir hvert mál með nafnorðinu *Garazi*. Þú munt sjá hvernig öll vélin í baska virkar á einum manni.
+> **Æfing:** Skrifaðu setningu með hverju falli og notaðu nafnið *Garazi*. Þannig sérðu hvernig ólíkar endingar bætast við sama nafn.
 
-> **Pedagegical minnispunktar:** Þessi afskræming er leiðin til B1": Ef þú nærð tökum á þeim getur þú þegar byggt setningur sem eru auðugar af upplýsingum (upplýsingum, tilefnii, eiginleikum og átt). B1, að óhlutstæðri notkun er rannsökuð enn dýpra og nokkrum fleiri er bætt við (í samhengi með orsakasamhengi, framlengdum hluta).
+> **Ábending:** Þessar endingar hjálpa þér að segja hvert einhver fer, í hvaða átt, hvers vegna og hvaðan eitthvað kemur. Á B1-stigi kynnistu óhlutbundnari notkun þeirra og fleiri föllum.

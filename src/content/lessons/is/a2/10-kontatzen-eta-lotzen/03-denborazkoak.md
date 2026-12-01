@@ -96,48 +96,48 @@ exercises:
     es: án þess að borða morgunmat
 ---
 
-Sagan þín veit nú þegar hvað gerðist; þetta námskeið kennir þeim að segja **WHEN** með klukkustengd: * þegar ég kom *, * áður en ég fór *, * eftir að hafa borðað *, * meðan þú varst að sofa *. Þrír bitar og sameiningar koma saman af eigin heild.
+Þú kannt að segja hvað gerðist. Hér lærirðu að segja **hvenær**: *þegar ég kom*, *áður en ég fór*, *eftir að ég borðaði*, *meðan þú svafst*.
 
-## Stencils 1: -NEAN ((6)
+## 1. -NEAN — þegar
 
-Hún byggist á **-n** sem þú lærðir í gær í zehar-galderak (sjá hvernig þetta hentar allt saman?):
+Þessi ending byggist á **-n**, sem þú sást í óbeinum spurningum (*zehar-galderak*):
 
-| Beinur | Með "hve" |
+| Einföld setning | Setning með „þegar“ |
 |---|---|
 | *iristen naiz* | *iristen naiz**enean*** — þegar ég kem. |
 | *iritsi nintzen* | *iritsi nintzen**ean*** — þegar ég kom. |
 | *euria egiten du* | *euria egiten du**enean*** — þegar það rignar |
-| *txikia nintzen* | *txikia nintzen**ean*** — þegar ég var lítill |
+| *txikia nintzen* | *txikia nintzen**ean*** — þegar ég var barn |
 
-> *Etxera **iristen naizenean**, kafe bat hartzen dut.* — Þegar ég kem heim, fæ ég mér kaffi.
+> *Etxera **iristen naizenean**, kafe bat hartzen dut.* — Þegar ég kem heim fæ ég mér kaffi.
 >
-> ***Txikia nintzenean**, herrian bizi ginen.* — Þegar ég var lítill bjuggum við í þorpinu.
+> ***Txikia nintzenean**, herrian bizi ginen.* — Þegar ég var barn bjuggum við í þorpinu.
 >
 > *Deitu **duzunean**, bileran nengoen.* — Þegar þú hringdir var ég á fundi.
 
-## Stykki 2: AURRETIK / BAINO LEHEN (fyrir)
+## 2. AURRETIK / BAINO LEHEN — áður en
 
-**Þáttaskil + aurretik** (eða *baino lehen*, sem er jafngilt:
+Settu *aurretik* eða *baino lehen* á eftir lýsingarhætti sagnarinnar:
 
 > *Lanera joan **aurretik**, kirola egiten dut.* — Ég stunda íþróttir áður en ég fer í vinnuna.
 >
 > *Atera **baino lehen**, leihoak itxi.* — Lokaðu gluggunum áður en þú ferð.
 
-## Stencils 3: ONDOREN / ETA GERO (eftir)
+## 3. ONDOREN / ETA GERO — eftir að
 
-**Lögregla + ondoren** ( eða *eta gero*):
+Settu *ondoren* eða *eta gero* á eftir lýsingarhætti sagnarinnar:
 
-> *Bazkaldu **ondoren**, siesta txiki bat.* — Eftir að hafa borðað svolítið, dálítið systa.
+> *Bazkaldu **ondoren**, siesta txiki bat.* — Eftir hádegismat er gott að leggja sig stutta stund.
 >
-> *Lana bukatu **eta gero**, poteo bat?* — Eftir að lokið er við vinnu, a *poteo*?
+> *Lana bukatu **eta gero**, poteo bat?* — Eigum við að fara á nokkra bari eftir vinnu?
 
-## Bónusinn: BITARTEAN ( meðan)
+## BITARTEAN — á meðan
 
-> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Meðan barnið sefur fá afa og ömmur sér kaffi.
+> *Umeak **lo egiten duen bitartean**, aiton-amonek kafea hartzen dute.* — Á meðan barnið sefur fá afi og amma sér kaffi.
 >
-> *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Þegar þú ert tilbúinn ætla ég að koma bílnum út.
+> *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Ég er að keyra bílinn út á meðan þú gerir þig tilbúna eða tilbúinn.
 
-## Venjan er saumuð saman
+## Að lýsa daglegri rútínu með tíðarsetningum
 
 > *Goizean, jaiki **eta gero**, dutxatu egiten naiz. Gosaldu **aurretik**, korrika egiten dut ordu erdiz. Lanera **noanean**, podcast bat entzuten dut. Lana bukatzen **dudanean**, erosketak egiten ditut, eta afaldu **ondoren**, serie bat ikusten dugu. Ohera joan **baino lehen**, biharko arropa prestatzen dut. Aspergarria? Ez: **antolatua**.* 😄
 

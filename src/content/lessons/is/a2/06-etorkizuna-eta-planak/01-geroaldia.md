@@ -30,7 +30,8 @@ exercises:
   - egingo
   - egiten
   answer: 2
-  explanation: 'Lýsingarháttur sem endar á *-n* tekur *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. *Eginen* kemur fyrir í navarrísk-labúrsku, og hér lærirðu myndina *egingo*.'
+  explanation: 'Lýsingarháttur sem endar á *-n* tekur *-go*: egin → egin**go**, joan → joan**go**, esan → esan**go**. *Eginen* er einnig notað í Navarra og norðanverðu Baskalandi (Iparralde). Hér lærirðu
+    myndina *egingo*.'
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: Ljúktu við setninguna „Datorren urtean 30 urte ___ ditut.“
@@ -101,50 +102,50 @@ exercises:
     es: bukatuko (hann/hún mun ljúka)
 ---
 
-Þar til núna kunnirðu að tala um nútíðina og fortíðina. **í framtíðinni** (*geroaldia*). Góðu fréttirnar: Ef þú ræður nú þegar við félagsgjöldin. A1!), the future is almost a gift — it's built **á milli hluta**..án nũrra aðstoðarforma.
+Nú kanntu að tala um nútíð og þátíð. Hér lærirðu **framtíð** (*geroaldia*) með því að bæta endingu við lýsingarhátt þátíðar sem þú þekkir frá A1-stigi.
 
-## Formúla
+## Myndun framtíðar
 
-> **samdráttur + -ko / -go + Aðstoðarmaður í Jardína**
+> **lýsingarháttur þátíðar + -ko eða -go + hjálparsögn í nútíð**
 
-| Íslenska | Baskneska | Hvernig það hefur myndast |
+| Íslenska | Baskneska | Myndun |
 |---|---|---|
-| ég mun fara | *joango naiz* | joan + **-go** + naiz |
-| Ég borða. | *jango dut* | jan + **-go** + dut |
-| Ég skal kaupa. | *erosiko dut* | erosi + **-ko** + dut |
-| Við sjáum það | *ikusiko dugu* | ikusi + **-ko** + dugu |
-| Hann kemur. | *helduko da* | heldu + **-ko** + da |
+| Ég mun fara | *joango naiz* | joan + **-go** + naiz |
+| Ég mun borða | *jango dut* | jan + **-go** + dut |
+| Ég mun kaupa | *erosiko dut* | erosi + **-ko** + dut |
+| Við munum sjá það | *ikusiko dugu* | ikusi + **-ko** + dugu |
+| Hann/hún mun koma | *helduko da* | heldu + **-ko** + da |
 
-**Hjálparinn breytist ekki **: það er sama *naiz/da/dut/dugu…* og alltaf.
+Hjálparsögnin heldur venjulegri nútíðarmynd (*naiz/da/dut/dugu…*). Aðeins lýsingarháttur þátíðar fær nýja endingu.
 
-## -ko eða -go? The only rule you need to memorize
+## Hvenær á að nota *-ko* og hvenær *-go*?
 
-| Þátttakandi endar í.. | Ending | Dæmi |
+| Sagnmyndin endar á … | Ending | Dæmi |
 |---|---|---|
-| **-n** | **-go** (n er geymt) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
-| wonel eða conconnant (allt annað) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
+| **-n** | **-go** (-n helst) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
+| öðrum staf | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Dialect athugasemd:** í Navarra og Iparralde heyrir þú *eginen, joanen* (-en í stað -go). Þetta er rétt í þessum málræðum; í staðalbaska sem notað er í þessu námskeiðinu, notum við **-go**.
+> **Mállýskur:** Í Navarra og norðanverðu Baskalandi (Iparralde) heyrirðu *eginen, joanen* með *-en*. Á þessu námskeiði notum við **-go**.
 
-## Stórreyndin : izan, ukan, egon
+## Framtíð með *izan*, *ukan* og *egon*
 
 | Nútíð | Framtíð | Dæmi |
 |---|---|---|
-| naiz (Ég er) | **izango naiz** | *Irakasle izango naiz.* — Ég mun vera kennari. |
-| dut (Ég hef) | **izango dut** | *Denbora izango dut.* — Ég hef tíma. |
-| nago (Ég er [staðinn]) | **egongo naiz** | *Etxean egongo naiz.* — Ég verð heima. |
+| naiz (ég er) | **izango naiz** | *Irakasle izango naiz.* — Ég verð kennari. |
+| dut (ég hef) | **izango dut** | *Denbora izango dut.* — Ég mun hafa tíma. |
+| nago (ég er) | **egongo naiz** | *Etxean egongo naiz.* — Ég verð heima. |
 
-Athugaðu: *izan* fyrir bæði lyfin **til að vera** og **þurfa að** — the auxiliary distinguishes them (*izango naiz* / *izango dut*).
+*Izan* getur merkt „að vera“ og „að hafa“. Hjálparsögnin sýnir hvor merkingin á við (*izango naiz* eða *izango dut*).
 
 ## Dæmi í samhengi
 
-> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Á morgunmorgun ætla ég að sækja íþrótt og svo borða ég með vinum.
+> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Á morgun stunda ég íþróttir um morguninn og borða svo hádegismat með vinum.
 >
 > *Datorren astean amona **ikusiko dugu**.* — Í næstu viku hittum við ömmu.
 >
-> *Ez kezkatu, garaiz **helduko gara**.* — Engar áhyggjur, við komum á réttum tíma.
+> *Ez kezkatu, garaiz **helduko gara**.* — Hafðu engar áhyggjur, við komum tímanlega.
 >
-> *Noiz **esango diozu** egia?* — Hvenær ætlarðu að segja honum sannleikann?
+> *Noiz **esango diozu** egia?* — Hvenær segirðu honum/henni sannleikann?
 
 ## Samtal
 
@@ -156,6 +157,6 @@ Athugaðu: *izan* fyrir bæði lyfin **til að vera** og **þurfa að** — the 
 >
 > *— Lasai, hurrengoan **joango gara** elkarrekin.*
 
-## Rannsóknaroddur
+## Æfing í að mynda framtíð
 
-Basque framtíð er eins og "going to + verb" uppbygging á íslensku í einu skilningi: **þörf ekki á að læra nýja samsetningar**, bara *-ko/-go* stykki. Ef þú ert í vafa, hugsa um þáttinn (sem þú veist þegar frá fyrri tíma: *erosi dut* = Ég hef keypt hann) og festa við viðauka: *erosiko dut*.
+Byrjaðu á lýsingarhætti þátíðar, til dæmis *erosi* í *erosi dut* („ég hef keypt það“). Bættu síðan *-ko* eða *-go* við og haltu hjálparsögninni í nútíð: *erosiko dut* („ég mun kaupa það“).

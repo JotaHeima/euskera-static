@@ -64,7 +64,7 @@ exercises:
   - eu: komunikatzen ari da
     es: það er á tali
   - eu: estaldurarik ez
-    es: ekkert samband
+    es: rafhlaðan í símanum mínum er tóm
   - eu: bateria gabe geratu naiz
     es: síminn minn er rafmagnslaus
   - eu: gero deituko dizut
@@ -85,25 +85,25 @@ exercises:
   - eu: Une batez, orain jarriko da
     es: Augnablik, ég læt viðkomandi fá símann
   - eu: Mezu bat utziko diot
-    es: Ég skil eftir skilaboð
+    es: Ég skil eftir skilaboð handa honum/henni
   - eu: Gero deituko dizut
     es: ég hringi í þig seinna
 ---
 
-Það er af hverju þetta námskeið er ** hreint formúllík**: sett orðalag sem alltaf virka, frá formlegri símtal til röddarmerki WhatsApp.
+Í síma sérðu hvorki svipbrigði né látbragð viðmælandans. Þess vegna er gott að kunna **föstu orðasamböndin** sem nýtast í formlegu símtali og í talskilaboðum á WhatsApp.
 
-## Svara og spyrja
+## Að svara og spyrja í síma
 
 | Íslenska | Baskneska |
 |---|---|
-| Já? Halló? | *Bai, esan?* |
-| Hver er þar? | *Nor da?* |
+| Halló, já? | *Bai, esan?* |
+| Hver er það? | *Nor da?* |
 | Er Ane við? | *Ane dago?* |
-| Það er Mikel | *Mikel naiz* |
-| Augnablik, ég læt viðkomandi fá símann | *Une batez, orain jarriko da* |
-| Þeir eru ekki hér núna. | *Orain ez dago* |
+| Þetta er Mikel | *Mikel naiz* |
+| Bíddu aðeins, hann/hún kemur í símann | *Une batez, orain jarriko da* |
+| Hann/hún er ekki við í augnablikinu | *Orain ez dago* |
 
-## Þegar þeir komast ekki í símann
+## Þegar viðkomandi kemst ekki í símann
 
 > *— Kaixo, **Ane dago**?*
 >
@@ -115,31 +115,31 @@ exercises:
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Athugaðu: *esan behar diot* (Ég verð að segja þeim), *esango diot* (Ég segi þeim það.), *deituko didala* (that they call me) — the NOR-NORI-NORK frá 03 Það eru reglur í símanum. *deitu* + NORI: *deitu diot* (Ég hringdi í þá.), *deituko dizut* (Ég mun hringja í þig).
+Taktu eftir NOR-NORI-NORK-myndunum úr 3. kafla: *esan behar diot* („ég þarf að segja honum/henni“), *esango diot* („ég segi honum/henni það“) og *deituko didala* („að hann/hún hringi í mig“). Sá sem hringt er í kemur fram sem NORI með *deitu*: *deitu diot* („ég hef hringt í hann/hana“), *deituko dizut* („ég hringi í þig“).
 
-## Tæknileg vandamál (hin klassíska)
+## Tæknileg vandamál í síma
 
 | Íslenska | Baskneska |
 |---|---|
-| Það er á tali | *Komunikatzen ari da* |
-| Það er engin merki. | *Estaldurarik ez dago* |
-| síminn minn er rafmagnslaus | *Bateria gabe geratu naiz* |
-| Tengingin er slæm. | *Gaizki entzuten da* |
-| Hringurinn felldi. | *Deia moztu da* |
+| Línan er upptekin | *Komunikatzen ari da* |
+| Það er ekkert símasamband | *Estaldurarik ez dago* |
+| Rafhlaðan í símanum mínum er tóm | *Bateria gabe geratu naiz* |
+| Það heyrist illa | *Gaizki entzuten da* |
+| Símtalið slitnaði | *Deia moztu da* |
 | Rangt númer | *Okerreko zenbakia* |
 
-> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Fyrirgefðu, tengingin er slæm. Ég er í lyftu.
+> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Fyrirgefðu, það heyrist illa. Ég er í lyftunni. Ég hringi í þig á eftir!
 
-## Vista Sem (gaur egungo bizitza)
+## Texta- og talskilaboð
 
-> ***Mezu bat bidali dizut** WhatsAppez.* — Ég sendi þér skilaboð. WhatsApp.
+> ***Mezu bat bidali dizut** WhatsAppez.* — Ég sendi þér skilaboð á WhatsApp.
 >
-> ***Audioa entzun duzu**?* — Hefurðu hlustað á talhólfið?
+> ***Audioa entzun duzu**?* — Ertu búin(n) að hlusta á talskilaboðin?
 >
-> *Deitu beharrean, **idatzi**, mesedez: bileran nago.* — Í stað þess að hringja, skrifið: Ég er á fundi.
+> *Deitu beharrean, **idatzi**, mesedez: bileran nago.* — Sendu mér skilaboð í stað þess að hringja, takk. Ég er á fundi.
 
-## Símsvarinn / símskeytið
+## Talhólf
 
-> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Skildu eftir skilaboð eftir tóninn og ég hringi eins fljótt og hægt er.
+> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Halló! Ég get ekki svarað í símann núna. Skildu eftir skilaboð eftir tóninn og ég hringi í þig eins fljótt og ég get. Takk!
 
-*Lehenbailehen* =  eins fljótt og auðvelt er.
+*Lehenbailehen* merkir „eins fljótt og auðið er“.

@@ -21,34 +21,34 @@ exercises:
   - síðdegis í dag
   - akkúrat núna
   answer: 1
-  explanation: '"Atzo" = í gær; "arratsaldean" = síðdegis.'
+  explanation: „Atzo“ merkir „í gær“ og „arratsaldean“ merkir „síðdegis“. Saman merkja þau „síðdegis í gær“.
 - id: ex-04-nm-mc2
   type: multiple-choice
-  prompt: '"Ég borðaði morgunmat hér heima í morgun". Hvernig segirðu það?'
+  prompt: Hvernig segirðu „Ég borðaði morgunmat heima í morgun“?
   options:
   - Bihar goizean etxean gosaldu dut
   - Gaur goizean etxean gosaldu dut
   - Atzo goizean etxean gosaldu dut
   - Gaur goizean etxean gosaltzen dut
   answer: 1
-  explanation: '"Gaur goizean" = "í morgun / í morgun". Og þar sem það er nýleg fortíð, "gosaldu dut" án -tzen.'
+  explanation: „Gaur goizean“ merkir „í morgun“. Notaðu „gosaldu dut“ í nýliðinni tíð.
 - id: ex-04-nm-mc3
   type: multiple-choice
-  prompt: 'Tilgreina: "askotan" vs "behin". Hvað þýðir það?'
+  prompt: Hvað merkja „askotan“ og „behin“?
   options:
   - askotan = einu sinni; behin = oft
   - askotan = aldrei; behin = alltaf
   - askotan = oft; behin = einu sinni
-  - Þeir þau þurfa bæði sama
+  - Bæði orðin merkja það sama
   answer: 2
-  explanation: '"Askotan" = oft, margar sinnum. "Behin" = einu sinni (það fylgir yfirleitt einföldum aðgerðum).'
+  explanation: „Askotan“ merkir „oft“ eða „margoft“. „Behin“ merkir „einu sinni“.
 - id: ex-04-nm-fb1
   type: fill-in-blank
-  prompt: Daginn eftir morgni = ___ (fylltu í orðið).
+  prompt: Daginn eftir morgundaginn = ___ (skrifaðu allt orðið).
   answers:
   - etzi
   - Etzi
-  explanation: '" Etzi " = eftir morginu. Tímaröð: atzo (í gær) → gaur (í dag) → bihar (á morgun) → etzi (á morginu).'
+  explanation: „Etzi“ merkir „daginn eftir morgundaginn“. Tímaröðin er „atzo“ (í gær), „gaur“ (í dag), „bihar“ (á morgun) og „etzi“ (daginn eftir morgundaginn).
 - id: ex-04-nm-mp
   type: match-pairs
   pairs:
@@ -111,80 +111,80 @@ exercises:
     es: akkúrat núna
 ---
 
-Til að segja rétt frá því sem gerðist þarftu að segja **þegar** - þetta námskeið gefur þér merkin sem sameina sig við nýlega fortíð til að kveða framkvæmdir í tíma.
+Til að segja frá því sem gerðist þarftu oft að taka fram **hvenær** það gerðist. Hér lærirðu algeng tímaorð sem nýtast með nýliðinni tíð.
 
-## Grunnmerki
+## Algengustu tímaorðin
 
 | Baskneska | Íslenska |
 |---|---|
 | *gaur* | í dag |
 | *atzo* | í gær |
 | *bihar* | á morgun |
-| *etzi* | á hinn daginn |
+| *etzi* | daginn eftir morgundaginn |
 | *orain* | núna |
 | *oraintxe* | akkúrat núna |
 | *lehen* | áður |
 | *gero* | seinna, á eftir |
 
-> Ef þú hefur tekið eftir, *atzo* (í gær) og *bihar* (á morgun) eru tvö orð svo stutt að þú getur lært þau í einu. *Etzi* (hvert annað sem á morgun) er orðið sem íslenskur hefur ekki í einu stykki — litla gjöf frá Baska.
+> *Atzo* og *bihar* eru stutt orð fyrir „í gær“ og „á morgun“. *Etzi* merkir „daginn eftir morgundaginn“.
 
-## Samsett við tíma dagsins
+## Tímaorð með hlutum dagsins
 
-Merkin sameinast við *goizean*, *arratsaldean*, *gauean* og önnur frá fyrri einingu. **markeri + hluti dags**.
+Settu tímaorðið á undan hluta dagsins, eins og *goizean*, *arratsaldean* eða *gauean*.
 
 | Baskneska | Íslenska |
 |---|---|
-| *gaur goizean* | í morgun / í dag að morgni |
+| *gaur goizean* | í morgun |
 | *gaur eguerdian* | í hádeginu í dag |
 | *gaur arratsaldean* | síðdegis í dag |
 | *gaur gauean* | í kvöld |
 | *atzo goizean* | í gærmorgun |
 | *atzo arratsaldean* | síðdegis í gær |
 | *atzo gauean* | í gærkvöldi |
-| *bihar goizean* | á morgun |
+| *bihar goizean* | á morgun fyrir hádegi |
 
-> **Vísinda:** *gaur gauean* er "í kvöld" (náttina fyrir þér eða þá sem þú ert í núna); *atzo gauean* er "núverið".
+> *Gaur gauean* vísar til kvöldsins í dag og merkir „í kvöld“. *Atzo gauean* merkir „í gærkvöldi“.
 
-## Frekúsi og tímar
+## Tíðni og fjöldi skipta
 
 | Baskneska | Íslenska |
 |---|---|
 | *behin* | einu sinni |
 | *bi aldiz* | tvisvar |
-| *hiru aldiz* | Þrír sinnum |
-| *askotan* | oft, oft |
+| *hiru aldiz* | þrisvar |
+| *askotan* | oft, margoft |
 | *batzuetan* | stundum |
 | *inoiz ez* | aldrei |
-| *gaur goizetik* | frá morgunnum |
+| *gaur goizetik* | frá því í morgun |
 | *aste honetan* | í þessari viku |
 | *hilabete honetan* | í þessum mánuði |
 
-## Saganir með nýlega fortíð og merkingar
+## Dæmi um tímaorð í nýliðinni tíð
 
-> *Gaur goizean lanera joan naiz autoz.* Ég fór í bílinn í vinnuna í morgun.
+> *Gaur goizean lanera joan naiz autoz.* — Í morgun fór ég á bíl í vinnuna.
 >
-> *Gaur arratsaldean Mikelekin egon naiz.* Ég var með Mikel.
+> *Gaur arratsaldean Mikelekin egon naiz.* — Síðdegis var ég með Mikel.
 >
-> *Gaur oso berandu esnatu naiz.* Í dag vaknaði ég mjög seint.
+> *Gaur oso berandu esnatu naiz.* — Ég vaknaði mjög seint í dag.
 >
-> *Gaur eguerdian etxean bazkaldu dut.* Í dag á hádegi borðaði ég hádeginu.
+> *Gaur eguerdian etxean bazkaldu dut.* — Ég borðaði hádegismat heima í dag.
 >
-> *Aste honetan bi aldiz egon naiz zinean.* Ég er búin að fara í bíó tvisvar í vikunni.
+> *Aste honetan bi aldiz egon naiz zinean.* — Ég hef farið tvisvar í bíó í vikunni.
 
-## Sættisúrskurður
+## Orðaröð
 
-Í baskneska er venjulegur röð setningar með tímamerki:
+Eftirfarandi orðaröð er algeng þegar tíminn er nefndur.
 
-> **WHEN + WHERE + WHAT + VERB**
+> **HVENÆR + HVAR + HVAÐ + SÖGN**
 
-> **Gaur goizean**+**euskaltegian**+**euskara**+**ikasi dut**. — Í morgun lærði ég baskneska á euskaltegi.
+> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Í morgun lærði ég basknesku í baskneskuskólanum.
 
-Það er ekki eina möguleikinn — Baska leyfir þér að færa þættina til að bæta áherslu — en ef þú fylgir þessari röð geturðu ekki farið rangt.
+Þú getur fært setningarliðina til eftir því hvaða upplýsingar þú vilt leggja áherslu á.
 
-## Minniskonversjón
+## Stutt samtal
 
 > *— Eta gaur zer egin duzu, Maialen?*
 >
-> *— **Gaur goizean**lanera joan naiz oinez.**Eguerdian**lagunekin bazkaldu dut tabernan.**Arratsaldean**etxera bueltatu naiz eta liburua irakurri dut.**Gauean** ez dut afaldu, asko jan baitut bazkarian.*
+> *— **Gaur goizean** lanera joan naiz oinez. **Eguerdian** lagunekin bazkaldu dut tabernan. **Arratsaldean** etxera bueltatu naiz eta liburua irakurri dut. **Gauean** ez dut afaldu, asko jan baitut bazkarian.*
 
-> **Athugasemdir:** *gaur* Ef þú vilt vera nánari, bætirðu við tíma dagsins (*gaur goizean*, *gaur arratsaldean*Í venjulegum samræðum, *Zer egin duzu gaur?* er skilst sem "hvað hefurðu gert í dag almennt?".
+> *Gaur* vísar til dagsins í heild. Ef þú vilt nefna ákveðinn hluta dagsins skaltu segja *gaur goizean* eða *gaur arratsaldean*. *Zer egin duzu gaur?* merkir „Hvað hefurðu gert í dag?“

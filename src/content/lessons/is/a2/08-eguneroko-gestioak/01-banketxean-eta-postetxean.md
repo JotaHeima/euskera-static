@@ -91,55 +91,55 @@ exercises:
     es: Skrifaðu undir hér, takk
 ---
 
-Ný eining: **Hagnýt líf**. Nobody travels every day, but everyone ends up at the bank or the post office. Let's start there — and you'll see how much A1 Þú endurvinnar: tölur, verð, *nahi dut*, *behar dut*…
+Í þessum kafla lærirðu að sinna **hversdagserindum**. Við byrjum í banka og á pósthúsi og nýtum tölur, verð og orðasambönd úr A1, til dæmis *nahi dut* og *behar dut*.
 
-## Í bankanum (banketxea)
+## Í bankanum (*banketxea*)
 
 | Íslenska | Baskneska |
 |---|---|
-| Frásögnin | *kontua* |
+| Bankareikningur | *kontua* |
 | Að stofna reikning | *kontua ireki / zabaldu* |
 | Að taka út peninga | *dirua atera* |
 | Að leggja inn peninga | *dirua sartu* |
-| Flutningur | *transferentzia* |
-| Kortið | *txartela* |
-| Hraðbankanum | *kutxazaina* |
-| Umboðið | *komisioa* |
+| Millifærsla | *transferentzia* |
+| Bankakort | *txartela* |
+| Hraðbanki | *kutxazaina* |
+| Þjónustugjald | *komisioa* |
 
-> *Egun on, **kontu bat ireki nahi nuke**.* — Góðan dag, ég vil opna reikning.
+> *Egun on, **kontu bat ireki nahi nuke**.* — Góðan dag, mig langar að stofna reikning.
 >
-> ***Transferentzia bat egin behar dut** Alemaniara. **Komisiorik badago**?* — Ég þarf að flytja mig til Þũskalands.
+> ***Transferentzia bat egin behar dut** Alemaniara. **Komisiorik badago**?* — Ég þarf að millifæra peninga til Þýskalands. Er tekið gjald?
 >
-> *Kutxazaina **hondatuta dago**; barruan atera dezakezu dirua.* — Hraðbankarinn er ekki í lagi; þú getur tekið peninga inn.
+> *Kutxazaina **hondatuta dago**; barruan atera dezakezu dirua.* — Hraðbankinn er bilaður. Þú getur tekið út peninga inni.
 
-*Hondatuta dago* = Gagnlegt orð fyrir hraðbanka, miðavélar og regnhlífar. Bilbao.
+*Hondatuta dago* merkir „þetta er bilað“. Þú getur sagt þetta um hraðbanka, miðasjálfsala eða jafnvel regnhlíf.
 
-## Á pósthúsinu (postetxea)
+## Á pósthúsinu (*postetxea*)
 
 | Íslenska | Baskneska |
 |---|---|
-| Bréfið | *gutuna* |
-| Pakkinn | *paketea* |
-| Stimpillinn | *zigilua* |
-| Til að senda / fá | *bidali / jaso* |
-| Skráð | *ziurtagiriarekin* |
-| Pósthólfið | *postontzia* |
+| Bréf | *gutuna* |
+| Pakki | *paketea* |
+| Frímerki | *zigilua* |
+| Að senda / fá | *bidali / jaso* |
+| Í ábyrgð | *ziurtagiriarekin* |
+| Póstkassi | *postontzia* |
 
-> *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Ég vil senda þennan pakka til Pamplona. Hvað kostar það?
+> *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Mig langar að senda þennan pakka til Pamplona. Hvað kostar það?
 >
-> *— **Arrunta ala ziurtagiriarekin**?* — staðald eða skráður?
+> *— **Arrunta ala ziurtagiriarekin**?* — Í venjulegum pósti eða í ábyrgð?
 >
 > *— Ziurtagiriarekin, mesedez. Garrantzitsua da.*
 >
-> *— Ederki. **Hemen sinatu**, mesedez.* — Kvittaðu hérna.
+> *— Ederki. **Hemen sinatu**, mesedez.* — Gott og vel. Skrifaðu undir hér, takk.
 
-## Pakkatilkynning (hinn óttalegi lítill miði) Name
+## Tilkynning um pakka
 
-> *«Zure paketea **postetxean jaso dezakezu**, astelehenetik ostiralera, 08:30etik 14:30era. **NANa ekarri**, mesedez.»* — Þú getur tekið pakkann þinn á pósthúsinu, mánudaginn til föstudags, 8:30 á morgni til 2:30 á kvöldin. Vinsamlegast geftu kennitöku þína með.
+> *«Zure paketea **postetxean jaso dezakezu**, astelehenetik ostiralera, 08:30etik 14:30era. **NANa ekarri**, mesedez.»* — Þú getur sótt pakkann á pósthúsið frá mánudegi til föstudags, klukkan 08:30 til 14:30. Taktu skilríki með, takk.
 
-Já, allt er eins á öllum tungumálum.
+Afgreiðslan er opin fyrri hluta dags.
 
-## Ítarlegar samræður
+## Dæmi um samtal
 
 > *— Egun on! Pakete bat **jasotzeko** etorri naiz. Hau da abisua.*
 >

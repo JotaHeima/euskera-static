@@ -108,7 +108,7 @@ curriculum:
 - id: celebrations
   title: Hamingjuóskir og hátíðahöld (Zorionak, Urte askotarako, Topa egin)
 - id: spatial-positions
-  title: Afstaða í rúmi (aurrean, atzean, ondoan, gainean, azpian, artean, ezkerrean, eskuinean)
+  title: Afstaða hluta og staða (aurrean, atzean, ondoan, gainean, azpian, artean, ezkerrean, eskuinean)
 - id: existence-bada
   title: Tilvist með bada/badago (Ba al dago…?, Bai badago, Ez ez dago…rik)
 - id: spatial-adverbs
@@ -120,7 +120,7 @@ curriculum:
 - id: nondik-ablative
   title: Brottfararfallið NONDIK, endingin -tik (upphafsstaður ferðar) — Etxetik nator
 - id: instrumental-z
-  title: Instrumentalisendingin -z fyrir farartæki og ferðamáta (oinez, kotxez, autobusez, trenez, bizikletaz)
+  title: Endingin -z til að lýsa ferðamáta (oinez, kotxez, autobusez, trenez, bizikletaz)
 - id: route-instructions
   title: Vegvísun (jo ezkerrera, segi aurrera, igo, jaitsi, zeharkatu)
 - id: home-rooms

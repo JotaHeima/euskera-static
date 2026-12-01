@@ -14,37 +14,37 @@ covers:
 exercises:
 - id: ex-hit-mc1
   type: multiple-choice
-  prompt: '"Ég er á fundinum Mikel á morgun" er...'
+  prompt: Hvernig segirðu „ég hitti Mikel á morgun“?
   options:
   - Bihar Mikelarekin geratuko naiz
   - Bihar Mikelekin geratuko naiz
   - Bihar Mikel naiz
   - Bihar Mikelan geratuko naiz
   answer: 1
-  explanation: '*Mikel + -ekin* (með) = *Mikelekin*. *Geratuko naiz* — Ég mun hitta þig.'
+  explanation: '*Mikel* + *-ekin* („með“) verður *Mikelekin*. *Geratuko naiz* merkir „ég mun hitta“.'
 - id: ex-hit-mc2
   type: multiple-choice
-  prompt: '"Ég hef fund klukkan fimm" =...'
+  prompt: „Ég á fund klukkan fimm“ = …
   options:
   - Bilera dut bostetan
   - Bilera bostak da
   - Bostetan bilera dut
-  - Valkostir 1 og 3 eru réttar
+  - Bæði svar 1 og svar 3 eru rétt
   answer: 3
-  explanation: 'Í baska er orðaordeð sveigjanlegt: *Bostetan bilera dut* og *Bilera dut bostetan* eru bæði rétt.'
+  explanation: 'Orðaröð er sveigjanleg á basknesku: *Bostetan bilera dut* og *Bilera dut bostetan* eru hvort tveggja rétt.'
 - id: ex-hit-fb1
   type: fill-in-blank
-  prompt: '"Hver klukkan hittumst við?" = ___ ordutan geratuko gara?'
+  prompt: „Klukkan hvað eigum við að hittast?“ = ___ ordutan geratuko gara?
   answers:
   - Zer
   - zer
-  explanation: '*Zer ordutan? * — "hver tími?" (alvöru: "hver tími?").'
+  explanation: '*Zer ordutan?* merkir „klukkan hvað?“'
 - id: ex-hit-fb2
   type: fill-in-blank
   prompt: '"Um níu" = Bederatziak ___'
   answers:
   - aldera
-  explanation: '*Aldera* — "umkring", "um". *Bederatziak aldera* — "um níu".'
+  explanation: '*Aldera* merkir „um“ þegar tíminn er ekki nákvæmur. *Bederatziak aldera* merkir „um níuleytið“.'
 - id: ex-hit-fc
   type: flashcards
   cards:
@@ -55,7 +55,7 @@ exercises:
   - eu: Bilera dut
     es: Ég er með fund
   - eu: Mikelekin geratu naiz
-    es: Ég hitti Mikel
+    es: Ég hef mælt mér mót við Mikel
   - eu: Mikelekin geratuko naiz
     es: Ég ætla að hitta Mikel
   - eu: Zer ordutan geratuko gara?
@@ -69,7 +69,7 @@ exercises:
   - eu: Ezin dut, beste plan bat dut
     es: Ég get það ekki, ég er með önnur áform
   - eu: Ados!
-    es: Samþykkt!
+    es: Í lagi!
   - eu: dentista
     es: tannlæknir
   - eu: medikua
@@ -84,76 +84,76 @@ exercises:
   - eu: libre
     es: laus
   - eu: lanpetuta
-    es: upptekin/n
+    es: upptekin / upptekinn
   - eu: geratu
     es: að hittast
   - eu: geratuko gara
     es: við hittumst
 ---
 
-Í þessari námskeið er hægt að tala um það: eiga tíma, hitta einhvern og segja hvort þú sért laus.
+Hér lærirðu að segja frá bókuðum tíma eða fundi, mæla þér mót og láta vita hvort þú sért laus.
 
-## Lykilorðasöfnun
+## Lykilorð
 
 | Baskneska | Íslenska |
 |---|---|
-| *hitzordua* | tíma (áætlað tíma með einhverjum) |
+| *hitzordua* | bókaður tími |
 | *bilera* | fundur |
-| *errebisioa* | skoðun (lækna, tannlækninga) |
+| *errebisioa* | skoðun (hjá lækni eða tannlækni) |
 | *medikua* | læknirinn |
 | *dentista* | tannlæknir |
-| *kontsulta* | samráð |
+| *kontsulta* | viðtal (til dæmis hjá lækni) |
 
-## Að hafa fund eða fund
+## Bókaðir tímar og fundir
 
-Til að segja "Ég hef X", notaðu virkið *ukan* (`dut, du, dugu, ...` ):
+Til að segja „ég er með …“ er sögnin *ukan* notuð (*dut, du, dugu* o.s.frv.):
 
-- **Bilera dut.** Ég á fund.
-- **Hitzordua dut medikuarekin.** — Ég hef tíma hjá lækninu.
-- **Errebisioa du semearekin. ** — Hann/hon hefur skoðun með soninum.
+- **Bilera dut.** — Ég er með fund.
+- **Hitzordua dut medikuarekin.** — Ég á tíma hjá lækninum.
+- **Errebisioa du semearekin.** — Viðkomandi fer með son sinn í skoðun.
 
-> Ef þú vilt tilgreina tíma, þá er bara að bæta við það í upphafi eða lok: *Bostetan bilera dut* / *Bilera dut bostetan*.
+> Settu tímann fremst eða aftast: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
-## Að hitta einhvern — `geratu` + `-ekin`
+## Að mæla sér mót með `geratu` og `-ekin`
 
-`Geratu` þýðir "að hitta" eða "að vera", og það er sameinað við félagslega eftirfylgjuna `-ekin` (með):
+*Geratu* getur merkt „að mæla sér mót“. Félagsfallsendingin *-ekin* merkir „með“:
 
-| Mýstur | Dæmi | Íslenska |
+| Mynstur | Dæmi | Íslenska |
 |---|---|---|
-| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Ég hitti Egoitz |
-| *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Ég kem í samband við Egoitz |
+| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Ég hef mælt mér mót við Egoitz |
+| *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Ég ætla að hitta Egoitz |
 
-> Þælið `-ekin` Ef það endar með samhljóða, þá bætirðu við *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*Ef það endar með röð, bætir þú við *-rekin*: *Garazirekin, Anerekin*.
+> Ef nafnið endar á samhljóða bætist *-ekin* við: *Mikel + ekin = Mikelekin*, *Maialenekin*. Ef það endar á sérhljóða bætist *-rekin* við: *Garazirekin, Anerekin*.
 
-## Að skipuleggja tíma
+## Að semja um tíma
 
-Týpísk orðalag til að setja tíma:
+Algengar setningar til að semja um tíma:
 
-- **Zer ordutan geratuko gara?** -Á hverju hittumst við?
-- **Bostetan ondo?** — Er klukkan fimm gott?
-- **Sei eta erdietan geratuko gara.** Við hittumst klukkan hálf sex.
-- **Bederatziak aldera. ** — Um níu.
-- **Hamabietan. ** — Á tólf.
+- **Zer ordutan geratuko gara?** — Klukkan hvað eigum við að hittast?
+- **Bostetan ondo?** — Hentar klukkan fimm?
+- **Sei eta erdietan geratuko gara.** — Við hittumst klukkan hálf sjö.
+- **Bederatziak aldera.** — Um níuleytið.
+- **Hamabietan.** — Klukkan tólf.
 
-`Aldera` = "um," "um". Mjög gagnlegt þegar þú vilt ekki skuldbindast til nákvæm tíma.
+*Aldera* merkir „um“ eða „í kringum“. Þú notar það þegar tíminn þarf ekki að vera nákvæmur.
 
-## Að samþykkja og hafna
+## Að þiggja eða hafna boði
 
-| Já, já | Nei / afsakið |
+| Að samþykkja | Að hafna eða afsaka sig |
 |---|---|
 | *Bai, ondo!* | *Ezin dut, beste plan bat dut.* |
 | *Ados!* | *Ezin dut, lanpetuta nago.* |
 | *Ederki!* | *Ezin dut, beste afari bat dudalako.* |
 | *Konforme!* | *Beste egun batean, mesedez.* |
 
-## Að vera frjáls / upptekinn
+## Að vera laus eða upptekin
 
-- **Libre nago. ** — Ég er frjáls.
-- **Ordu hori libre dut.** Ég hef frí.
-- **Lanpetuta nago. ** — Ég er upptekinn.
-- **Gauza asko egin behar ditut.** Ég á margt að gera.
+- **Libre nago.** — Ég er laus.
+- **Ordu hori libre dut.** — Ég er laus á þeim tíma.
+- **Lanpetuta nago.** — Ég er upptekin / upptekinn.
+- **Gauza asko egin behar ditut.** — Ég á margt að gera.
 
-## Miní-viðræður
+## Stutt samtal
 
 > — *Aizu, kafe bat hartuko dugu bihar?*
 >
@@ -165,12 +165,12 @@ Týpísk orðalag til að setja tíma:
 >
 > — *Ederki, sei eta erdietan tabernan.*
 
-## Að finna afsökunar fyrir `-elako`
+## Að gefa upp ástæðu með `-elako`
 
-Þegar þú neitar einhverju er eðlilegt að gefa ástæðu með eftirfylgni **-elako** (því):
+Þegar þú hafnar boði geturðu útskýrt ástæðuna með endingunni **-elako** („vegna þess að“):
 
-- *Ezin dut, lan egin behar du**dalako**, * — Ég get ekki, **vegna þess að** ég þarf að vinna.
-- *Ezin dut, gaixorik nago**elako**, * — Ég get ekki, **vegna þess að** ég er veikur.
-- *Ezin dut, amarekin egon behar du**dalako**, * — Ég get ekki, **vegna þess að** ég þarf að vera með mömmu minni.
+- *Ezin dut, lan egin behar du**dalako**.* — Ég kemst ekki **vegna þess að** ég þarf að vinna.
+- *Ezin dut, gaixorik nago**elako**.* — Ég kemst ekki **vegna þess að** ég er veik / veikur.
+- *Ezin dut, amarekin egon behar du**dalako**.* — Ég kemst ekki **vegna þess að** ég þarf að vera hjá mömmu.
 
-> **Cultural note:** in *euskaltegis* (Basque language schools) and formal settings, *hitzordua* is reserved for specific appointments (doctor, hairdresser). Among friends, it's more natural to use *geratu* + *-ekin*, without the word *hitzordua* unless you want to emphasize that it's something formal.
+> **Menning.** Í *euskaltegis* (baskneskuskólum) og við formlegar aðstæður vísar *hitzordua* yfirleitt til bókaðs tíma, til dæmis hjá lækni eða hárgreiðslufólki. Þegar vinir ákveða að hittast er algengara að nota *geratu* með *-ekin*.

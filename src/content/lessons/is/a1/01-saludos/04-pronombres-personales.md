@@ -18,7 +18,7 @@ exercises:
   - eu: ni
     es: ég
   - eu: zu
-    es: þú (óformlegt/formlegt)
+    es: þú (venjuleg ávarpsmynd)
   - eu: hura
     es: hann/hún
   - eu: gu
@@ -32,10 +32,10 @@ exercises:
   prompt: Gu lagunak ___ (við erum).
   answers:
   - gara
-  explanation: Fyrir "við" er forminn af "izan" "gara".
+  explanation: Með „við“ er mynd sagnarinnar „izan“ „gara“.
 - id: ex-04-pp-mc1
   type: multiple-choice
-  prompt: Hver er forminn af "að vera" fyrir "þú (fjölmörk)"?
+  prompt: Hvaða mynd hefur sögnin „að vera“ með „þið“?
   options:
   - naiz
   - zara
@@ -43,7 +43,7 @@ exercises:
   - zarete
   - dira
   answer: 3
-  explanation: Þú (fjölmörk) = zuek; verkið er " zarete ".
+  explanation: Fornafnið fyrir „þið“ er „zuek“ og sagnmyndin er „zarete“.
 - id: ex-04-pp-mc2
   type: multiple-choice
   prompt: Hvernig segirðu "ég er ekki nemandi"?
@@ -53,45 +53,45 @@ exercises:
   - Ez ni ikaslea naiz
   - Ni ikaslea ez naiz
   answer: 1
-  explanation: 'Í baskneska er neikning eftir mynstri: SUBJECT + ez + VERB + einkenni.'
+  explanation: Orðaröðin í neitun er FRUMLAG + ez + SÖGN + sagnfylling.
 ---
 
-Í staðalbaska (*euskara batua*) eru sjö persónugreinar:
+Í staðalbasknesku (*euskara batua*) eru sjö persónufornöfn.
 
-| Símæli | Hverjir | Virki " izan" (NOR ") |
+| Fornafn | Merking | Sögnin *izan* (NOR) |
 |---|---|---|
 | **ni** | ég | naiz |
-| **hi** | þú (óformlegur/nánar) | haiz |
-| **zu** | þú (standard) | zara |
-| **hura**/**bera** | Hann, hún | da |
+| **hi** | þú (óformlegt, milli nákominna) | haiz |
+| **zu** | þú (venjulega myndin) | zara |
+| **hura** / **bera** | hann eða hún | da |
 | **gu** | við | gara |
 | **zuek** | þið (fleirtala) | zarete |
 | **haiek** | þeir/þær/þau | dira |
 
-> Það er engin kynþáttagreining: *hura* virkar fyrir hann og hana; *haiek* fyrir þá. **Bera** er mjög algeng variant af *hura* í hversdagslegu málinu.
+> Fornöfnin *hura* og *haiek* vísa til allra kynja. **Bera** er algengt afbrigði af *hura* í daglegu tali.
 
-## Hi vs zu (mikilvægt)
+## Munurinn á *hi* og *zu*
 
-Á baska eru tveir gerðir af "þú":
+Á basknesku eru tvö fornöfn fyrir „þú“.
 
-- **zu**→ staðla þig. Það er það sem þú notar í bekknum, með ókunnugum, með samstarfsfólki, með öllum í hvaða hlutlausri samhengi.** Í A1, alltaf nota `zu`. **
-- **hi** → innbyrðis þig (*hitano* ). Það er aðeins notað á milli náinna vini, fjölskyldu eða í sumum bæjum sem venjuleg form. Það hefur sína eigin samsetningu (`haiz`, `duk`/`dun` með merki fyrir kyn heyranda). Við nærum ekki að því í A1.
+- **zu** er venjulega ávarpsmyndin, bæði í kennslustundum og í samskiptum við ókunnuga og samstarfsfólk. **Notaðu `zu` á A1-stigi.**
+- **hi** er óformlegt ávarp (*hitano*) sem er notað milli náinna vina, innan fjölskyldu og í daglegu tali í sumum bæjum. Því fylgja sérstakar sagnmyndir, til dæmis `haiz` og `duk` eða `dun` eftir kyni viðmælandans.
 
-Ef efast er, ** nota `zu`** — það virkar alltaf.
+Ef þú ert í vafa skaltu nota **`zu`**.
 
-## Neikning
+## Neitun
 
-Til að neita, settu **ez** fyrir verkið:
+Settu **ez** á undan sögninni til að neita.
 
-- *Ni ez naiz Egoitz.* Ég er ekki Egoitz.
-- *Hau ez da nire kalea. * — Þetta er ekki mín göt.
+- *Ni ez naiz Egoitz.* — Ég er ekki Egoitz.
+- *Hau ez da nire kalea.* — Þetta er ekki gatan mín.
 - *Gu ez gara ikasleak.* — Við erum ekki nemendur.
 
-## Fullt mynstur
+## Setningamynstrið í heild
 
-- **Ni**ikaslea**naiz**Ég er nemandi.
-- **Zu**irakaslea**zara**. — Þú ert kennari.
-- **Hura**medikua**da** — Hann/hon er læknir.
-- **Gu**lagunak**gara**Við erum vinir.
-- **Zuek**anaiak**zarete**. — Þið eruð bræður.
-- **Haiek**umeak**dira**. — Þeir eru börn.
+- **Ni** ikaslea **naiz**. — Ég er nemandi.
+- **Zu** irakaslea **zara**. — Þú ert kennari.
+- **Hura** medikua **da**. — Hann eða hún er læknir.
+- **Gu** lagunak **gara**. — Við erum vinir.
+- **Zuek** anaiak **zarete**. — Þið eruð bræður.
+- **Haiek** umeak **dira**. — Þau eru börn.

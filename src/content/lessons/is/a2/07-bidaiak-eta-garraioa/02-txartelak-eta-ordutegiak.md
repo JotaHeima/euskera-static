@@ -100,50 +100,50 @@ exercises:
     es: Við komum á réttum tíma
 ---
 
-Önnur stopp: **Að kaupa miðann án þess að missa af lestinni**Hér endurvinnarðu tvö verkfæri úr A1 — *zenbat balio du?* (prices) and telling time — and put them to work at the ticket office.
+Hér lærirðu **að kaupa miða og lesa tímatöflur**. Í miðasölunni nýtast bæði verðspurningin *zenbat balio du?* og orðaforðinn um klukkuna frá A1-stigi.
 
-## Á bílisskrifstofunni.
-
-| Íslenska | Baskneska |
-|---|---|
-| Miðinn | *txartela* |
-| Einátta | *joaneko txartela* |
-| Hringferð | *joan-etorria* |
-| Miðstöðvar / glugga | *leihatila* |
-| Vinnutæki | *makina* |
-| Áætlun | *ordutegia* |
-| Brautarpallurinn | *nasa* |
-
-> *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* — Halló, farsending til Bilbao, Gerðu það.
->
-> *— **Zenbat balio du**?* — Hvað kostar það?
->
-> *— 8,50 euro. Trena **2. nasatik** aterako da, **hamarrak eta laurdenetan**.* — Lestin fer frá brautarpalli. 2, kl. 25 mínútur yfir tíu.
-
-## Spurningar á dagskrá
-
-> ***Zer ordutan ateratzen da** hurrengo trena?* — Hvenær fer næsta lest?
->
-> ***Noiz iritsiko gara** Gasteizera?* — Hvenær komum við inn Vitoria?
->
-> ***Zenbat denbora** behar da Iruñera?* — Hve langan tíma tekur að komast í Pamplona?
->
-> *Azken autobusa **gaueko hamaiketan** ateratzen da.* — Síðasti rútan fer klukkan ellefu að nóttu.
-
-## Tilvik og áætlun
+## Í miðasölunni
 
 | Íslenska | Baskneska |
 |---|---|
-| Það er seinkun | *berandu dabil* |
-| Hann kemur á réttum tíma. | *garaiz iritsi da* |
-| Hún er aflýst. | *bertan behera geratu da* |
-| Það er verkfall. | *greba dago* |
+| Miði | *txartela* |
+| Aðra leið | *joaneko txartela* |
+| Fram og til baka | *joan-etorria* |
+| Miðasölugluggi | *leihatila* |
+| Miðasjálfsali | *makina* |
+| Tímatafla | *ordutegia* |
+| Brautarpallur | *nasa* |
 
-> *Trena **hamar minutu berandu** dabil.* — Lestin er tíu mínútum of sein.
+> *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* — Halló, einn miða til Bilbao fram og til baka, takk.
 >
-> *Gaur **greba dago**; autobus gutxiago daude.* — Það er verkfall í dag; það eru færri strætisvagnar.
+> *— **Zenbat balio du**?* — Hvað kostar hann?
+>
+> *— 8,50 euro. Trena **2. nasatik** aterako da, **hamarrak eta laurdenetan**.* — 8,50 evrur. Lestin fer frá brautarpalli 2 klukkan korter yfir tíu.
 
-## Samsíða: að flýta sér á stöðinni
+## Að spyrja um brottför og komu
+
+> ***Zer ordutan ateratzen da** hurrengo trena?* — Klukkan hvað fer næsta lest?
+>
+> ***Noiz iritsiko gara** Gasteizera?* — Hvenær komum við til Vitoria?
+>
+> ***Zenbat denbora** behar da Iruñera?* — Hvað tekur langan tíma að komast til Pamplona?
+>
+> *Azken autobusa **gaueko hamaiketan** ateratzen da.* — Síðasti vagninn fer klukkan ellefu um kvöldið.
+
+## Tafir og stundvísi
+
+| Íslenska | Baskneska |
+|---|---|
+| Er á eftir áætlun | *berandu dabil* |
+| Kom á réttum tíma | *garaiz iritsi da* |
+| Ferðin hefur verið felld niður | *bertan behera geratu da* |
+| Það er verkfall | *greba dago* |
+
+> *Trena **hamar minutu berandu** dabil.* — Lestin er tíu mínútum á eftir áætlun.
+>
+> *Gaur **greba dago**; autobus gutxiago daude.* — Það er verkfall í dag, þannig að færri vagnar ganga.
+
+## Samtal á lestarstöð
 
 > *— Aizu! **Zer ordutan ateratzen da** Donostiarako trena?*
 >

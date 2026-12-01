@@ -79,20 +79,20 @@ exercises:
     es: ég gaf honum/henni þau
 ---
 
-NOR-NORI-NORK fortíðartíminn fylgir sömu rökrétt og nútíminn, en með **past** fortíðamarkers (endingar í -**n** og breytandi upphafstafi).
+NOR-NORI-NORK fylgir sömu reglum í þátíð og nútíð. Í þátíð breytist upphaf hjálparsagnarinnar og hún endar á **-n**.
 
-## Formúla
+## Myndun hjálparsagnarinnar
 
-> **partizipioa + n-i-NORI-NORK + n** (við endann)
+> **partizipioa + n-i-NORI-NORK + n** (lokaending)
 
-Í samanburði við þá spennu sem nú er til staðar eru breytingar:
+Berðu saman nútíð og þátíð:
 
-- Upphafsgildi **d-** verður að **n-** eða **z-** (Eins og *dut → nuen*).
-- Lokaorð **-n** virðist vera (snertimerkið er klassískt).
+- **d-** í upphafi breytist í **n-** eða **z-** í dæmunum hér (sbr. *dut → nuen*).
+- **-n** í lokin gefur til kynna þátíð.
 
-## Gagnlegasta formið fyrir A2
+## Algengustu myndirnar á A2-stigi
 
-Forsíða stífni tafla, sérstæð NOR ("it"):
+Taflan sýnir þátíð með NOR í eintölu („það“):
 
 | NORI ↓ / NORK → | nik | zuk | hark | guk | zuek | haiek |
 |---|---|---|---|---|---|---|
@@ -103,31 +103,31 @@ Forsíða stífni tafla, sérstæð NOR ("it"):
 | zuei | **nizuen** | — | **zizuen** | **genizuen** | — | **zizueten** |
 | haiei | **nien** | **zenien** | **zien** | **genien** | **zenieten** | **zieten** |
 
-> Fjórir frumurnar sem þú notar mest á A2 hæð : **nion (I.. til hans/hensins), zion ( hann/hún.. til hans/hensins), nizun (I.. til þín), zidan ( hann/hún.. til mín**.
+> Fjórar algengar myndir með *eman* („gefa“) eru **nion** („ég gaf henni/honum það“), **zion** („hún/hann gaf henni/honum það“), **nizun** („ég gaf þér það“) og **zidan** („hún/hann gaf mér það“).
 
-## Miðbaugs- oddur
+## Að bera saman nútíð og þátíð
 
-Samanberðu nútíð og fortíð:
+Berðu saman myndirnar:
 
-| Nútíð | Þátíð | Íslenska |
+| Nútíð | Þátíð | Íslenska með „gefa“ í þátíð |
 |---|---|---|
-| *dizut* | **nizun** | Ég.. þér það.. |
-| *diot* | **nion** | Ég.. það til hans / hennar |
-| *dit* | **zidan** | Hann.. hann til mín. |
-| *dio* | **zion** | Hann.. hann til hans/hers |
-| *digu* | **zigun** | Hann.. hann til okkar. |
-| *digute* | **ziguten** | Þeir.. það til okkar |
+| *dizut* | **nizun** | ég gaf þér það |
+| *diot* | **nion** | ég gaf honum/henni það |
+| *dit* | **zidan** | hann/hún gaf mér það |
+| *dio* | **zion** | hann/hún gaf honum/henni það |
+| *digu* | **zigun** | hann/hún gaf okkur það |
+| *digute* | **ziguten** | þau gáfu okkur það |
 
-> **Mönn:** upphaflega stafi breytir (d → n/z), NORI innlegg er eins og við bætum **-n** í lokin.
+> Upphafsstafurinn breytist (d → n/z), NORI-merkið helst svipað og **-n** bætist við í lokin.
 
-## Samningur með fjölmennta NOR
+## Samræmi við NOR í fleirtölu
 
-| Single | Fleirtala | Íslenska |
+| Andlag í eintölu | Andlag í fleirtölu | Íslenska með „gefa“ |
 |---|---|---|
-| nion | **nizkion** | Honum / henni.. er það.. honum / henni. |
-| zion | **zizkion** | er hann/hún.. honum /han henni.. |
-| zidan | **zizkidan** | hann.. það við mig / hann/hún.. |
-| genion | **genizkion** | við.. honum / henni.. |
+| nion | **nizkion** | ég gaf henni/honum það / þau |
+| zion | **zizkion** | hún/hann gaf henni/honum það / þau |
+| zidan | **zizkidan** | hún/hann gaf mér það / þau |
+| genion | **genizkion** | við gáfum henni/honum það / þau |
 
 > *Aitak liburu bi **eman zizkidan** atzo.* — Pabbi gaf mér tvær bækur í gær.
 
@@ -136,45 +136,45 @@ Samanberðu nútíð og fortíð:
 | Íslenska | Baskneska |
 |---|---|
 | Ég sagði þér það í síðustu viku. | *Esan **nizun** joan den astean* |
-| Ég gaf honum lyklana. | *Giltzak eman **nizkion*** |
-| Amma gaf mér hann sem gjöf. | *Amonak oparitu **zidan*** |
-| Kennarinn sýndi okkur hana. | *Irakasleak erakutsi **zigun*** |
+| Ég gaf honum/henni lyklana | *Giltzak eman **nizkion*** |
+| Amma gaf mér það að gjöf | *Amonak oparitu **zidan*** |
+| Kennarinn sýndi okkur það | *Irakasleak erakutsi **zigun*** |
 | Ég skrifaði þeim bréf. | *Eskutitz bat idatzi **nien*** |
-| Af hverju sagðirðu það ekki? | *Zergatik ez **zenidan** esan?* |
+| Af hverju sagðirðu mér það ekki? | *Zergatik ez **zenidan** esan?* |
 
-## Sérstöku verbi með NOR-NORI-NORK lið
+## Algengar NOR-NORI-NORK-sagnir í þátíð
 
-Sumar daglegar sagnir eru nánast alltaf notaðar. NOR-NORI-NORK:
+Eftirfarandi sagnir eru oft notaðar með NOR-NORI-NORK:
 
-- *Esan zion* — hann/hún sagði honum/ henni
-- *Eman zidan* — hann gaf mér
-- *Galdetu zion* — hann/hún spurði hann/þeir
-- *Erantzun nion* — Ég svaraði honum/ henni
-- *Ekarri ziguten* — þeir komu með okkur
-- *Erosi nion* — sem ég keypti fyrir hann/hann
+- *Esan zion* — Hann/hún sagði honum/henni það.
+- *Eman zidan* — Hann/hún gaf mér það.
+- *Galdetu zion* — Hann/hún spurði hann/hana.
+- *Erantzun nion* — Ég svaraði honum/henni.
+- *Ekarri ziguten* — Þau komu með það handa okkur.
+- *Erosi nion* — Ég keypti það handa honum/henni.
 
-## Mini-Frásögn
+## Stutt frásögn
 
 > *Atzo Garazi etorri zen etxera. Ate ondoan zegoela, **eman zidan** opari bat: kafe-poltsatxo eder bat. **Esan zidan** Bilbon erosi zuela, kafetegi berezi batean. Eskerrak **eman nizkion** eta laster **prestatu nion** kafe bat berari ere. Lasai-lasai **kontatu zidan** azken aldian Donostian zegoela bizitzen.*
 
-## Blandað við NOR og NOR-NORK
+## NOR, NOR-NORK og NOR-NORI-NORK í sömu frásögn
 
-An A2 Sagan blandar saman við þrjú mynstur:
+Í frásögn á A2-stigi geturðu beitt öllum þremur mynstrunum:
 
 | Setning | Tegund |
 |---|---|
-| *Etorri zen* | NOR fyrra |
-| *Eman zidan* | NOR-NORI-NORK fyrra |
-| *Esan zidan* | NOR-NORI-NORK fyrra |
-| *Erosi zuen* | NOR-NORK fyrra |
-| *Kontatu zidan* | NOR-NORI-NORK fyrra |
+| *Etorri zen* | NOR í þátíð |
+| *Eman zidan* | NOR-NORI-NORK í þátíð |
+| *Esan zidan* | NOR-NORI-NORK í þátíð |
+| *Erosi zuen* | NOR-NORK í þátíð |
+| *Kontatu zidan* | NOR-NORI-NORK í þátíð |
 
-> **Tip:** ef setningin svarar "hvað gerði hann/hún?" → NOR-NORK (*dut/nuen*). Ef hún svarar "hvað gerði hann/hún við hvern?" → NOR-NORI-NORK (*diot/nion*). Ef hún svarar "hvað gerðist við hann/hann?" án beinnar hlut → NOR (*naiz/nintzen*).
+> **Ábending:** „Hvað gerðist?“ án andlags gefur oft NOR (*naiz/nintzen*). Ef einhver gerði eitthvað og setningin hefur beint andlag notarðu NOR-NORK (*dut/nuen*). Ef hún tilgreinir líka viðtakanda notarðu NOR-NORI-NORK (*diot/nion*).
 
-## Algengar tálgryfjur
+## Algeng atriði sem þarf að gæta að
 
-1. **Færðu *zion* ( hann/hún gaf honum/þonu, fortíð) frá *zen* ( var, fortíð).** Þeir hljóma svipað; samstaðan og nærveru hlut + móttakarinn mun hjálpa þér.
-2. **Negation notar *ez* áður en verkið**: *Ez nion ezer esan* ( ég sagði honum / henni ekkert). Með neitað hlut, *-rik* birtist: *Ez nion liburu**rik** eman*.
-3. ** Til að tala á A2 stigi**, þú þarft bara **nion, zion, zidan, nizun**. Aðrir eyðublöð geta verið þekkt þegar lesið.
+1. **Berðu saman *zion* (með beinu andlagi og viðtakanda) og *zen* („var“).** Samhengið hjálpar þér að greina myndirnar.
+2. **Neitun með *ez*.** *Ez nion ezer esan* merkir „ég sagði honum/henni ekkert“. Í neitun getur andlagið fengið *-rik*, eins og í *Ez nion liburu**rik** eman*.
+3. **Á A2-stigi** skaltu fyrst læra að nota **nion, zion, zidan, nizun** og þekkja hinar myndirnar við lestur.
 
-> **Pedagegical minnispunktar:** e. h. NOR-NORI-NORK the structure tafla er þétt, en útborgun hennar er stór: hún opnar upp narration með þremur viðföngum, sem er mjög algengt í hvaða sögu. Ef þú leggur bara eina líkan sögn á minnið (t.d. *eman*), önnur mynd eru afrituð af henni.
+> **Ábending:** Lærðu myndirnar með einni sögn, til dæmis *eman*. Þú getur þá notað sömu hjálparsagnir með öðrum sögnum og sagt frá því sem einn gefur, segir eða sýnir öðrum.

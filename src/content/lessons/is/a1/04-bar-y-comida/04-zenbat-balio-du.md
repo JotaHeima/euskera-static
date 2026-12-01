@@ -17,20 +17,20 @@ exercises:
   options:
   - Hvað kostar þetta?
   - Hvað ertu gömul/gamall?
-  - Hversu mikið er það?
-  - Hversu margir eru?
+  - Hvað vegur þetta mikið?
+  - Hvað eru þau mörg?
   answer: 0
-  explanation: '*zenbat* = hversu mikið/hve mörg; *balio* = virði/kostnaður; *du* = "það hefur/kostnaði".'
+  explanation: '*Zenbat* merkir „hvað mikið“ eða „hve mörg“. *Balio* vísar til verðs eða virðis og *du* er hjálparsögnin í spurningunni.'
 - id: ex-zbd-mc2
   type: multiple-choice
-  prompt: Hvernig segir maður "tíu" á baska?
+  prompt: Hvernig segirðu „tuttugu“ á basknesku?
   options:
   - hamar
   - hamabost
   - hogei
   - ehun
   answer: 2
-  explanation: '*hogei* = 20, það er grunnurinn á baska vigesimal kerfinu.'
+  explanation: '*Hogei* merkir „tuttugu“. Baskneska talnakerfið notar tuttugu sem grunntölu.'
 - id: ex-zbd-fb1
   type: fill-in-blank
   prompt: Það kostar 3 evrur = ___ euro balio du.
@@ -39,10 +39,10 @@ exercises:
   explanation: '*hiru* = 3.'
 - id: ex-zbd-fb2
   type: fill-in-blank
-  prompt: Ég get tvennt kaffi = Bi kafe ___ ___.
+  prompt: Ég ætla að fá tvo kaffibolla = Bi kafe ___ ___.
   answers:
   - hartuko ditut
-  explanation: Fyrir "fjölfjarn" notað þið *ditut* í stað *dut*
+  explanation: Notaðu *ditut* í stað *dut* þegar þú pantar fleiri en einn bolla.
 - id: ex-zbd-fc
   type: flashcards
   cards:
@@ -69,7 +69,7 @@ exercises:
   - eu: ehun
     es: '100'
   - eu: euroa
-    es: evran
+    es: evra
   - eu: zentimo
     es: sent
   - eu: Zenbat balio du?
@@ -101,24 +101,24 @@ exercises:
     es: evra
 ---
 
-To ask for prices in Basque and understand what they tell you when you pay, you need two things: the formula **Zenbat balio du?**and the numbers up to 100. The Basque number system is**vigesimal** (based on groups of 20), so it takes a little getting used to.
+Til að spyrja um verð og skilja svarið þarftu að kunna spurninguna **Zenbat balio du?** og tölurnar upp í 100. Baskneska notar **tuttugakerfi** þar sem margar tölur eru settar saman úr tuttugum.
 
-## Lykilspurningurinn
+## Lykilspurningin
 
 | Baskneska | Íslenska |
 |---|---|
 | *Zenbat balio du?* | Hvað kostar þetta? |
 | *Zenbat da?* | Hvað kostar þetta? |
 | *Zenbat dira denera?* | Hvað kostar þetta allt saman? |
-| *Pagatu daiteke?* | Get ég borgað? |
+| *Pagatu daiteke?* | Má ég borga? (þegar beðið er um reikninginn) |
 
-> **Zenbat** er "hve mikið / hversu mörg" — þú hefur séð það þegar í *Zenbat urte dituzu? * ("Hva gamall ertu?"). **Balio** = "er þess virði / kostnaður".
+> **Zenbat** merkir „hvað mikið“ eða „hve mörg“. Þú sást það áður í *Zenbat urte dituzu?* („Hvað ertu gömul eða gamall?“). **Balio** merkir „kosta“ eða „vera einhvers virði“.
 
-## Tölur allt að 20 (minningar)
+## Tölur upp í tuttugu
 
-Þú hefur séð númer. 1 að 10 Hér eru tölur. 11 að 20:
+Þú lærðir tölurnar frá 1 til 10 í kaflanum um fjölskylduna. Hér koma tölurnar frá 11 til 20.
 
-| Tölur | Baskneska |
+| Tala | Baskneska |
 |---|---|
 | 11 | *hamaika* |
 | 12 | *hamabi* (hamar + bi) |
@@ -131,68 +131,68 @@ To ask for prices in Basque and understand what they tell you when you pay, you 
 | 19 | *hemeretzi* |
 | 20 | *hogei* |
 
-> Frá 12 að 17- Sjáðu hvernig það er. *hamar* ("þús") + stafrænið: *hamabi* = "þúsíu tvennt" = tólf. *Hamaika* (11) og *hemezortzi*/*hemeretzi* (18, 19) eru óreglulegar.
+> Tölurnar frá 12 til 17 eru settar saman úr styttri mynd af *hamar* („tíu“) og tölunni sem bætist við. *Hamabi* er til dæmis tíu og tveir, eða tólf. *Hamaika* (11), *hemezortzi* (18) og *hemeretzi* (19) eru óreglulegar.
 
-## Tíu: vigesimal kerfið
+## Tugir og tuttugakerfið
 
-Hér er undrunin á baska. Tíu eru taldir ** í hópa af 20**:
+Í töflunni sérðu hvernig tugirnir myndast þegar talið er í tuttugum.
 
-| Tölur | Baskneska | Lógík |
+| Tala | Baskneska | Uppbygging |
 |---|---|---|
 | 20 | *hogei* | grunnur |
-| 30 | *hogeita hamar* | " 20 og 10 " |
-| 40 | *berrogei* | "þvífalt 20" (*ber - * = tvöfalt) |
-| 50 | *berrogeita hamar* | "tvíföld 20 og 10" |
-| 60 | *hirurogei* | "þrí tvítugur" (*hiru* = þrír) |
-| 70 | *hirurogeita hamar* | "Þrír 20s og 10" |
-| 80 | *laurogei* | "Fjórir 20 ára" |
-| 90 | *laurogeita hamar* | "Fjórir 20s og 10" |
+| 30 | *hogeita hamar* | 20 + 10 |
+| 40 | *berrogei* | 2 × 20 (*ber-* gefur til kynna tvöföldun) |
+| 50 | *berrogeita hamar* | 2 × 20 + 10 |
+| 60 | *hirurogei* | 3 × 20 (*hiru* = þrír) |
+| 70 | *hirurogeita hamar* | 3 × 20 + 10 |
+| 80 | *laurogei* | 4 × 20 |
+| 90 | *laurogeita hamar* | 4 × 20 + 10 |
 | 100 | *ehun* | grunnur |
 
-> Fyrir tölurnar á milli, þú fylgir sömu rökrétt: 25 = *hogeita bost* ("20 og 5"), 67 = *hirurogeita zazpi* ("þrír 20s og 7 "). Það er erfitt í fyrstu; með æfingu á bar og verð, það kemur eðlilegt.
+> Sama regla gildir um tölurnar á milli. Þannig er 25 *hogeita bost* („20 og 5“) og 67 er *hirurogeita zazpi* („þrisvar sinnum 20 og 7“). Að lesa upp verð er góð æfing.
 
-## Til að koma fram á verð
+## Að segja hvað eitthvað kostar
 
 | Verð | Baskneska |
 |---|---|
 | 1 € | *euro bat* |
 | 2 € | *bi euro* |
-| 1.50 € | *euro bat eta berrogeita hamar* / *euro eta erdi* |
+| 1,50 € | *euro bat eta berrogeita hamar* / *euro eta erdi* |
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Athugið að **euro** tekur ekki `-a` þegar það er fyrirliðinn með tölunni (eins og í *bi anaia*Nánar fjárhæðir í sent eru lýst eftirfarandi: *hiru euro eta berrogeita hamar zentimo* (3.50 €).
+> Þegar töluorð fylgir **euro** fær orðið engan greini `-a`, rétt eins og í *bi anaia* („tveir bræður“). Ef verðið er gefið upp í evrum og sentum segirðu til dæmis *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
-## Kaup á mörgum hlutum
+## Að kaupa fleira en eitt
 
-Þegar þú biður um fleiri en eitt atriði, mundu að nota **ditut**eða**ditugu** í stað *dut*/*dugu*:
+Þegar þú pantar fleiri en einn skammt eða bolla skaltu nota **ditut** eða **ditugu** í stað *dut* eða *dugu*.
 
-- *Bi kafe hartuko ditut. * — Ég vil fá tvo kaffi.
-- *Hiru ogitarteko hartuko ditugu. * — Við fáum þrjár sendvíkur.
+- *Bi kafe hartuko ditut.* — Ég ætla að fá tvo kaffibolla.
+- *Hiru ogitarteko hartuko ditugu.* — Við ætlum að fá þrjár samlokur.
 
-## Tilgildi til að tala um verð
+## Lýsingarorð um verð
 
 - **garesti** — dýr (og einnig *garestia* með greininni)
 - **merke** — ódýr (*merkea* með greininni)
 - **doan** — ókeypis
 
-> *Hau oso garestia da! * — Þetta er mjög dýrt!
-> *Bilbon kafea merkea da. * — Í Bilbao er kaffi ódýr.
+> *Hau oso garestia da!* — Þetta er mjög dýrt!
+> *Bilbon kafea merkea da.* — Kaffi er ódýrt í Bilbao.
 
-## Miní-viðræður
+## Stutt samtal
 
 > — *Kafe hutsa eta ogitarteko bat. Zenbat balio du denera?*
 >
-> Svart kaffi og smörk.
+> Svart kaffi og samloku. Hvað kostar það samtals?
 >
 > — *Lau euro eta berrogeita hamar.*
 >
-> Fjórir og fimmtíu.
+> Fjórar evrur og fimmtíu sent.
 >
 > — *Tori, bost euro.*
 >
-> Hér er, fimm evrar.
+> Gjörðu svo vel, fimm evrur.
 >
 > — *Eskerrik asko, eta hementxe duzu bueltakoa.*
 >
-> Takk og hér er skiptin.
+> Takk. Hér er afgangurinn.

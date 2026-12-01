@@ -27,30 +27,30 @@ exercises:
     es: að fara út með ruslið
 - id: ex-09-03-mc1
   type: multiple-choice
-  prompt: Hvernig segirðu "að þvo réttinn"?
+  prompt: Hvernig segirðu „að vaska upp“?
   options:
   - arropa lisatu
   - ohea jantzi
   - ontziak garbitu
   - lurra erratu
   answer: 2
-  explanation: '"Ontziak garbitu" (alvöru "að þrífa fatinn") = að þvo fatann.harrikoa egin".'
+  explanation: '*Ontziak garbitu* merkir bókstaflega „að þvo leirtauið“. Einnig er hægt að segja *harrikoa egin*.'
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" er...'
   options:
   - að búa um rúmið
-  - að gera rúmið úr
+  - að taka sængurfötin af rúminu
   - að kaupa rúm
-  - að þvo lénin
+  - að þvo rúmfötin
   answer: 0
-  explanation: '"Jantzi" er að klæða sig/að setja á; "ohea jantzi" = að setja á rúmið/tilbúa sig.'
+  explanation: '*Jantzi* merkir „að klæða“ eða „að fara í“. Orðasambandið *ohea jantzi* merkir „að búa um rúmið“.'
 - id: ex-09-03-fb1
   type: fill-in-blank
-  prompt: Ég þríf ég baðherbergið = Nik komuna ___.
+  prompt: Ég þríf baðherbergið = Nik komuna ___.
   answers:
   - garbitzen dut
-  explanation: Fyrir venjulega aðgerðir notum við `-tzen` + aðstoðargildi (nútíma) "garbitzen dut " = ég hreinsa.
+  explanation: Um venjubundið verk notarðu myndina með `-tzen` og hjálparsögn í nútíð. *Garbitzen dut* merkir „ég þríf“.
 - id: ex-09-03-fc
   type: flashcards
   cards:
@@ -81,7 +81,7 @@ exercises:
   - eu: xurgagailua pasa
     es: að ryksuga
   - eu: bazkaria prestatu
-    es: að útbúa matinn
+    es: að útbúa hádegismatinn
   - eu: txakurra paseatu
     es: að fara út með hundinn
   - eu: Nork egiten du?
@@ -92,51 +92,51 @@ exercises:
     es: einu sinni í viku
 ---
 
-Í þessari námskeið lærir þú grunnverfin til að tala um **etxeko lanak**Í baska eru gerðir yfirleitt settar í**þátttöku** form (`-tu`, `-i`, `-n`), sem er "orðabók" form: *garbitu*, *prestatu*, *jaso*…
+Í þessari kennslustund lærirðu sagnir sem nýtast til að tala um **etxeko lanak** (heimilisstörf). Í baskneskum orðabókum eru sagnir yfirleitt gefnar upp í **lýsingarhætti**, til dæmis með endingunum `-tu`, `-i` eða `-n`, eins og *garbitu*, *prestatu* og *jaso*.
 
-## Lykilverf
+## Helstu sagnir
 
-| Euskera | Íslenska |
+| Baskneska | Íslenska |
 |---|---|
 | *garbitu* | að þrífa |
 | *prestatu* | að útbúa |
 | *jaso* | að taka upp / taka til |
 | *jantzi* | að klæða sig / setja á |
 | *atera* | að taka út |
-| *zabaldu* | að hanga út / að opna |
+| *zabaldu* | að hengja upp (þvott) / að opna |
 | *lisatu* | að strauja |
-| *paseatu* | að ganga |
-| *erosi* | til að kaupa |
+| *paseatu* | að fara í göngutúr |
+| *erosi* | að kaupa |
 
-## Týpískir verkefni
+## Algeng heimilisstörf
 
-| Þjónusta | Hvernig á að segja það |
+| Heimilisverk | Baskneska |
 |---|---|
-| Til að gera rúmið | *ohea jantzi* |
-| Til að þvo réttinn | *ontziak garbitu* / *harrikoa egin* |
-| Til að þũfa | *xurgagailua pasa* |
-| Til að hengi þvotta | *arropa zabaldu* |
-| Til að stinga fötunum | *arropa lisatu* |
-| Til að hreinsa baðherbergið | *komuna garbitu* |
-| Til að taka ruslið út | *zaborra atera* |
-| Til að gera matinn | *bazkaria prestatu* |
-| Til að versla | *erosketak egin* |
-| Til að ganga hundinn | *txakurra paseatu* |
+| Að búa um rúmið | *ohea jantzi* |
+| Að vaska upp | *ontziak garbitu* / *harrikoa egin* |
+| Að ryksuga | *xurgagailua pasa* |
+| Að hengja upp þvottinn | *arropa zabaldu* |
+| Að strauja fötin | *arropa lisatu* |
+| Að þrífa baðherbergið | *komuna garbitu* |
+| Að fara út með ruslið | *zaborra atera* |
+| Að útbúa hádegismatinn | *bazkaria prestatu* |
+| Að versla inn | *erosketak egin* |
+| Að fara út með hundinn | *txakurra paseatu* |
 
-## Frá orðabókforminu til venjulega núverandi
+## Frá grunnmynd til venjubundinnar nútíðar
 
-Þegar aðgerðir eru endurteknar venjulega (hver dag, alla vikuna...), breytist verkið í form með `-tzen` + aðstoðar **dut/duzu/du... ** (sem þú þekkir þegar frá *ukan* ):
+Þegar þú talar um verk sem þú vinnur reglulega, til dæmis á hverjum degi eða í hverri viku, notarðu sagnmyndina með `-tzen` og hjálparsögn á borð við **dut/duzu/du…**, sem þú þekkir úr beygingu *ukan*.
 
 | Persóna | Dæmi | Íslenska |
 |---|---|---|
 | Nik | *Nik etxea **garbitzen dut**.* | Ég þrífi húsið. |
-| Zuk | *Zuk arropa **lisatzen duzu**.* | Þú ferðir fötunum. |
-| Berak | *Aitak bazkaria **prestatzen du**.* | Faðir minn vinnur matinn. |
-| Guk | *Guk erosketak **egiten ditugu**.* | Við gerum verslanir. |
+| Zuk | *Zuk arropa **lisatzen duzu**.* | Þú straujar fötin. |
+| Berak | *Aitak bazkaria **prestatzen du**.* | Pabbi útbýr hádegismatinn. |
+| Guk | *Guk erosketak **egiten ditugu**.* | Við verslum inn. |
 
-> Þú þarft ekki að læra samlagningu í þessari námskeið. **`-tzen` + dut/du** til að tala um venjulegt.
+> Æfðu þig fyrst í að nota **`-tzen` + dut/du** til að tala um venjubundin verk.
 
-## Frekúran
+## Tíðni
 
 Til að segja hversu oft þú gerir verkefni:
 
@@ -146,12 +146,12 @@ Til að segja hversu oft þú gerir verkefni:
 - **noizean behin** — af og til
 - **inoiz ez** — aldrei
 
-> *Nire etxean nik **astean behin**lisatzen dut, baina**egunero** garbitzen dut sukaldea.* — Í mínu heimili er ég að jarða einu sinni í viku en hreinsa eldhúsið á hverjum degi.
+> *Nire etxean nik **astean behin** lisatzen dut, baina **egunero** garbitzen dut sukaldea.* — Heima hjá mér strauja ég einu sinni í viku en þríf eldhúsið á hverjum degi.
 
-## Spurning um hver gerir hvað
+## Að spyrja hver gerir hvað
 
-- **Nork garbitzen ditu ontziak?** — Hver þvo réttina?
-- **Nor arduratzen da arropaz?** — Hver er ábyrgur þvottahússins?
-- **Zuri gustatzen zaizu sukaldatzea?** — Ertu hrifin af að elda?
+- **Nork garbitzen ditu ontziak?** — Hver vaskar upp?
+- **Nor arduratzen da arropaz?** — Hver sér um þvottinn?
+- **Zuri gustatzen zaizu sukaldatzea?** — Finnst þér gaman að elda?
 
-> **Menningarmerki:** Könnunar um skiptingu heimilisverkefna eru klassísk í * euskaltegi * kennslubækur — og af ástæðu. Það er mjög gagnlegt orðabókar fyrir raunverulegar samræður með vinum og fjölskyldu.
+> **Menning.** Í kennslubókum baskneskra málaskóla (*euskaltegi*) koma oft fyrir kannanir um hvernig fólk skiptir með sér heimilisstörfum. Orðaforðinn nýtist í samtölum við vini og fjölskyldu.

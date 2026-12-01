@@ -82,25 +82,25 @@ exercises:
     es: hraðari
 ---
 
-Samanburður er einn algengasti málverki: *þetta er stærri en þessi*, * ég er styttri en þú*, *omlettin er betri en í gær*.
+Við berum hluti saman á hverjum degi: „þessi er stærri en hinn“, „ég er lægri í loftinu en þú“ eða „eggjakakan er betri en í gær“. Í basknesku geturðu notað sama mynstrið í mörgum ólíkum setningum.
 
-## Formúla
+## Myndun miðstigs
 
 > **X baino Y-AGO(A)**
 
-- **baino** er staðsett á milli tveggja samanburðar skilmála.
-- **-ago** er bætt við eignimælið eða gagnorð (eins og íslenska "-er").
-- Ef það fer með ákveðnum nafnorð, eignaefnið tekur venjulega **-a**: *altuago**a***.
+- **Baino** kemur á milli þess sem er borið saman og svarar til „en“ á íslensku.
+- **-ago** bætist við lýsingarorð eða atviksorð, líkt og „-ari“ í íslenska orðinu „hraðari“.
+- Sé lýsingarorðið ákveðið bætist **-a** við, eins og í *altuago**a***.
 
 | Íslenska | Baskneska |
 |---|---|
 | Stærri | *handi**agoa*** |
 | Minni | *txiki**agoa*** |
 | Dýrara | *garesti**agoa*** |
-| Forsendari | *polit**agoa*** |
-| Hraðar | *azkar**agoa*** |
+| Fallegri | *polit**agoa*** |
+| Hraðari | *azkar**agoa*** |
 
-## Dæmi fyrir setningar
+## Miðstig í setningum
 
 | Íslenska | Baskneska |
 |---|---|
@@ -108,75 +108,75 @@ Samanburður er einn algengasti málverki: *þetta er stærri en þessi*, * ég 
 | Þetta hús er stærra en það | *Etxe hau hura **baino** handi**agoa** da* |
 | Bilbao er stærri en Donosti | *Bilbo Donostia **baino** handi**agoa** da* |
 | Kaffið er dýrara en teið. | *Kafea tea **baino** garesti**ago** dago* |
-| Garazi gengur hraðar en ég. | *Garazik nik **baino** azkarrago **egiten du korrika*** |
+| Garazi hleypur hraðar en ég | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> ** Orðskrá:** á baska, "en" (*baino*) fer milli þessara tveggja hlutanna sem eru samanburðir, ekki eftir að viðmerkið . **X baino Y-agoa** er bókstaflega "X en Y- meira".
+> **Orðaröð:** Í *Olatz baino altuagoa* („hærri en Olatz“) kemur viðmiðið *Olatz* fyrst, síðan *baino* og loks lýsingarorðið í miðstigi.
 
-## Óreglulegar eignimæli
+## Óreglulegt miðstig
 
-Sumir eignaorð fylgja ekki reglulegu reglunni og eru þess virði að læra það af mér:
+Gott er að leggja þessar myndir á minnið:
 
 | Íslenska | Baskneska |
 |---|---|
-| Gott. → betri | *ona → **hobea*** |
-| Stencils → verri | *txarra → **okerragoa*** |
-| Mikið/Mikið → meira | *asko → **gehiago*** |
-| Lítið/fáir → minna | *gutxi → **gutxiago*** |
+| Góður → betri | *ona → **hobea*** |
+| Vondur → verri | *txarra → **okerragoa*** |
+| Mikið → meira | *asko → **gehiago*** |
+| Lítið → minna | *gutxi → **gutxiago*** |
 
-> *Liburu hau hura **baino hobea** da.* — Þessi bók er betri en þessi.
+> *Liburu hau hura **baino hobea** da.* — Þessi bók er betri en hin.
 >
-> *Garazik nik **baino gehiago** ikasten du.* — Garazi rannsaka meira en ég.
+> *Garazik nik **baino gehiago** ikasten du.* — Garazi lærir meira en ég.
 
-## Samanberandi við gerf
+## Samanburður á athöfnum og magni
 
-Þegar þú samanber **verkefni** eða **fjárhæðir**, *gehiago / gutxiago* virkar sem gagnorð:
+Notaðu *gehiago* og *gutxiago* til að bera saman athafnir eða magn.
 
 | Íslenska | Baskneska |
 |---|---|
 | Ég vinn meira en þú. | *Zuk **baino gehiago** lan egiten dut* |
-| Hann/hún nemur minna en áður | *Lehen **baino gutxiago** ikasten du* |
+| Hann/hún lærir minna en áður | *Lehen **baino gutxiago** ikasten du* |
 | Ég borða meira af ávöxtum en grænmeti. | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* og *gutxiago* fara ** fyrir ** verkið eða breytt nafnorð, og *baino* heldur sínum stað milli þeirra tveggja skilmála.
+> Í dæmunum sést að *gehiago* og *gutxiago* koma á undan sögninni. Þegar þau lýsa magni standa þau á eftir nafnorðinu, eins og í *fruta gehiago*.
 
-## Samanberandi við orðabók
+## Miðstig atviksorða
 
-| Atvik | Samanburður |
+| Atviksorð | Miðstig |
 |---|---|
 | *azkar* (hratt) | *azkarrago* |
 | *poliki* (hægt) | *polikiago* |
-| *ondo* (vel) | *hobeto* (irregular) |
+| *ondo* (vel) | *hobeto* (óreglulegt) |
 | *gaizki* (illa) | *okerrago* |
 | *berandu* (seint) | *beranduago* |
 | *goiz* (snemma) | *goizago* |
 
-> *Hobeto egiten duzu lan.* — Þú virkar betur.
+> *Hobeto egiten duzu lan.* — Þú vinnur betur.
 >
 > *Goizago etorriko naiz bihar.* — Ég kem fyrr á morgun.
 
-## Neikning: "Lítið en"
+## Að segja „minna en“
 
-Fyrir "nema" er eðlileg formúlu **gutxiago + baino**:
+Til að segja „minna en“ notarðu **baino** og **gutxiago**:
 
-> *Lander nik baino **gutxiago** lan egiten du.* — Lander virkar minna en ég.
+> *Lander nik baino **gutxiago** lan egiten du.* — Lander vinnur minna en ég.
 
-Eða.. þegar samstæðan er á hvolfi:
+Einnig má snúa samanburðinum við:
 
-> *Olatz Lander baino **txikiagoa** da.* (= Lander er hærri en Olatz, á hinn veginn.)
+> *Olatz Lander baino **txikiagoa** da.* (Önnur leið til að segja að Lander sé hærri en Olatz.)
 
-## Neikningar með *hain* — "ekki eins"
+## Neitun með *hain* („ekki svo“)
 
-Mjög frágangleg formúlur:
+Hér eru dæmi um *hain* og skyldar myndir:
 
 | Íslenska | Baskneska |
 |---|---|
-| Það er ekki svo dýrt. | *Ez da **hain** garestia* |
-| Ekki eins hratt og hægt er | *Ez **hain** azkar* |
+| Það er ekki svo dýrt | *Ez da **hain** garestia* |
+| Ekki svo hratt | *Ez **hain** azkar* |
 | Það er ekki eins stórt og þú hélst | *Ez da uste zenuen **bezain** handia* |
 
-> *Hain* er notað fyrir "s" eða "a" (= þetta mikið). í samsettri meðferð með *ez* það verkar sem mildari samanburður.
+> *Hain* merkir „svo“. Með *ez* geturðu dregið úr styrk fullyrðingarinnar.
 
-## Mini-Viðræður
+## Stutt samtal
 
 > *— Anboto, etxe berria zer moduz?*
 >
@@ -186,12 +186,12 @@ Mjög frágangleg formúlur:
 >
 > *— Lehen baino **lasaiagoa**: ez dago **hainbeste** autorik.*
 
-## Name
+## Samantekt
 
-Breyta formúlunni sem blokk:
+Leggðu mynstrið á minnið í heilu lagi:
 
 > **X baino Y-agoa da.**
 
-Og fyrir óreglulegar : **hobea, okerragoa, gehiago, gutxiago**. Með því, þú dæmir 95% af A2 hæðni samanburði.
+Mundu líka óreglulegu myndirnar **hobea, okerragoa, gehiago, gutxiago**. Með þeim kemstu langt í samanburði á A2-stigi.
 
-> **Kultúrleg athugasemd:** í hversdagslegu talinu, þú munt einnig heyra styrkt orðalag: *askoz handiagoa* ( miklu stærri), *pixka bat handiagoa* (litta stærri), *dezente handiagoa* (litta stærri). Þetta eru nuansi sem þó ekki stranglega A2, pipar alla samræður.
+> **Menning:** Í daglegu tali má heyra *askoz handiagoa* („miklu stærra“), *pixka bat handiagoa* („aðeins stærra“) og *dezente handiagoa* („talsvert stærra“). Þessi orðasambönd gefa til kynna hversu mikill munurinn er.

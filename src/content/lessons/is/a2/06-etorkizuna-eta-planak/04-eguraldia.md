@@ -105,57 +105,57 @@ exercises:
     es: Það er skýjað
 ---
 
-Í landi þar sem það getur verið sólríkt, rigning og sólríkt aftur á sama morgni er ** að tala um veðrið þjóðlega íþrótt **. Og það fylgir tvöföldum verðlaun: Vokabúll *eguraldia* er fullkominn staður til að æfa nýlennt framtíðartíma, því spá er alltaf sagt í *geroaldia*.
+Í Baskalandi getur verið sól, rigning og sól aftur á sama morgni. Hér lærirðu algeng orð um veðrið (*eguraldia*) og æfir framtíð (*geroaldia*) með því að lesa veðurspá.
 
-## Grunnfræði
+## Algeng orð um veður
 
 | Íslenska | Baskneska |
 |---|---|
-| Veðrið | *eguraldia* |
-| Sólin | *eguzkia* |
-| Rigningin | *euria* |
-| Snjórinn | *elurra* |
-| Vindurinn | *haizea* |
-| Þokan | *lainoa* |
-| Skýin | *hodeiak* |
-| Úrfellið | *zaparrada* |
+| Veður | *eguraldia* |
+| Sól | *eguzkia* |
+| Rigning | *euria* |
+| Snjór | *elurra* |
+| Vindur | *haizea* |
+| Þoka | *lainoa* |
+| Ský | *hodeiak* |
+| Skúr | *zaparrada* |
 | Hitastig | *tenperatura* |
 | Gráður | *graduak* |
-| Spáin | *iragarpena* |
+| Veðurspá | *iragarpena* |
 
-## Þrír lykilbyggingar
+## Þrjár algengar setningagerðir um veður
 
-| Tími | Hönnun | Dæmi |
+| Tími | Setningagerð | Dæmi |
 |---|---|---|
-| **Einmitt núna** | Tegund: + ***ari du*** | *Euria **ari du**.* — Það er að rigna. |
-| **Almennilega / í dag** | Tegund: + ***egiten du*** | *Hotz handia **egiten du**.* — Það er mjög kalt. |
-| **Forsníða (future)** | Tegund: + ***egingo du*** | *Bihar euria **egingo du**.* — Það verður að rigna á morgun. |
+| **Núna** | veðurfyrirbæri + ***ari du*** | *Euria **ari du**.* — Það rignir núna. |
+| **Almennt / í dag** | veðurfyrirbæri + ***egiten du*** | *Hotz handia **egiten du**.* — Það er mjög kalt. |
+| **Veðurspá (framtíð)** | veðurfyrirbæri + ***egingo du*** | *Bihar euria **egingo du**.* — Á morgun mun rigna. |
 
-Aðrar setningar með eigin sögn:
+Önnur orðasambönd nota aðrar sagnir:
 
-> *Eguzkia **atera da** / **aterako da**.* — Sólin kom út og ég kom út.
+> *Eguzkia **atera da** / **aterako da**.* — Sólin er komin upp / kemur upp.
 >
-> *Haizea **dabil**.* — Það er hvasst (vindurinn gengur).
+> *Haizea **dabil**.* — Það er vindur (*dabil* merkir bókstaflega „er á ferð“).
 >
-> ***Hodeitsu / eguzkitsu dago**.* — Það er skýtt / sól.
+> ***Hodeitsu / eguzkitsu dago**.* — Það er skýjað / sólríkt.
 
-> **Athugasemd:** " Í Basque, veðrinu. "**býr til**" með *egin* og **du** (án sýnilegs efnis): *euria egingo du*, *bero handia egiten du*. English says "it is hot"; Basque says the weather "makes" heat — and even rain is "made".
+> **Athugaðu:** Baskneska notar *egin* („að gera“) og hjálparsögnina **du** án sýnilegs frumlags. Berðu saman *euria egingo du* („það mun rigna“) og *bero handia egiten du* („það er mjög heitt“).
 
-## Hvernig á að spyrja
+## Að spyrja um veður
 
 > ***Zer eguraldi egiten du** zure herrian?* — Hvernig er veðrið í bænum þínum?
 >
 > ***Zer dio iragarpenak** biharko?* — Hvað segir spáin um morgundaginn?
 >
-> ***Zenbat gradu daude** kanpoan?* — Hvað er hann mikið fyrir utan?
+> ***Zenbat gradu daude** kanpoan?* — Hvað eru margar gráður úti?
 
-## Rétt spá (eins og í sjónvarpi)
+## Dæmi um veðurspá
 
 > *«Gaur, goizean **lainoa** izango dugu kostaldean, baina eguerdirako **eguzkia aterako da**. Arratsaldean **hodeiak** iritsiko dira mendebaldetik eta gauean **euria egingo du**, batez ere Bizkaian. Tenperaturak **behera egingo du**: 22 gradutik 16ra. Bihar, **haizea ibiliko da** eta **zaparradak** izango ditugu han-hemenka.»*
 
-(Fog in the morning on the coast, sun at noon, clouds from the west, rain at night, a drop in temperature, wind tomorrow and scattered showers — the classic Atlantic menu. 😄)
+(Þoka við ströndina um morguninn, sól um hádegi, ský að vestan, rigning um nóttina og kólnandi veður. Á morgun verður vindur og stöku skúrir, eins og algengt er við Atlantshafið. 😄)
 
-## Samsíða: Áætlunin fer eftir himninum.
+## Samtal um áætlanir sem ráðast af veðri
 
 > *— Bihar mendira **joango gara**?*
 >

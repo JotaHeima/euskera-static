@@ -47,11 +47,11 @@ exercises:
   - eu: soldata / lansaria
     es: laun
   - eu: lanaldia
-    es: vinnudagur
+    es: vinnutími
   - eu: lanaldi osokoa
     es: fullt starf
   - eu: lanaldi erdikoa
-    es: hlutastarf
+    es: hálft starf
   - eu: lankidea
     es: samstarfsmaður
   - eu: nagusia
@@ -91,122 +91,122 @@ exercises:
     es: arkitekt
 ---
 
-A2 opnar heiminum af **work** fyrir þig, út frá "Ég er nemandi / ég er kennari". Nú geturðu talað um:
+Á A2-stigi geturðu talað ítarlegar um **vinnu** en með því einu að segja „ég er nemandi“ eða „ég er kennari“. Hér lærirðu að tala um:
 
-- Gerðir og vinnudagar.
-- Starfsviðtöl.
-- Lífefni og reynsla.
-- Búa til **Lýsingu á starnu** þú hefur eða vilt.
+- Störf og vinnutíma.
+- Atvinnuviðtöl.
+- Ferilskrá og starfsreynslu.
+- Starfið sem þú gegnir eða hefur áhuga á.
 
-## Professions — extended review
+## Starfsheiti
 
-A1 þenja til um klassísku ritin (*medikua, ikaslea, irakaslea, sukaldaria*). Inn A2Þú bætir við:
+Á A1-stigi lærðirðu starfsheiti á borð við *medikua, ikaslea, irakaslea, sukaldaria*. Hér bætast við:
 
 | Íslenska | Baskneska |
 |---|---|
-| Blaðahöfundur | *kazetaria* |
-| Verkefnastjóri | *programatzailea* |
+| Blaðamaður | *kazetaria* |
+| Forritari | *programatzailea* |
 | Hönnuður | *diseinatzailea* |
-| Vélarstjóri | *ingeniaria* |
+| Verkfræðingur | *ingeniaria* |
 | Arkitekt | *arkitektoa* |
-| Lögfræðingur | *abokatua* |
-| Notary | *notarioa* |
-| Entereprenur | *enpresari* |
-| Merchant | *merkataria* |
-| Rekill | *gidaria* |
+| Lögmaður | *abokatua* |
+| Lögbókandi | *notarioa* |
+| Atvinnurekandi | *enpresari* |
+| Kaupmaður | *merkataria* |
+| Ökumaður | *gidaria* |
 | Slökkviliðsmaður | *suhiltzailea* |
-| Stencils | *funtzionarioa* |
-| level | *laguntzailea* |
-| SalesanCity in British Columbia Canada | *saltzailea* |
-| BricklayerName | *igeltseroa* |
-| Plumber | *iturgina* |
-| RafvirkiName | *elektrizista* |
+| Opinber starfsmaður | *funtzionarioa* |
+| Aðstoðarmaður | *laguntzailea* |
+| Sölumaður | *saltzailea* |
+| Múrari | *igeltseroa* |
+| Pípulagningamaður | *iturgina* |
+| Rafvirki | *elektrizista* |
 
-> **Tip:** margir starfsmenn endast með **-le**, **-tzaile** eða **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Þetta eru framleiðandi eftirföll.
+> Mörg starfsheiti enda á **-le**, **-tzaile** eða **-ari**, til dæmis *saltzaile, irakasle, gidari, sukaldari, kazetari*.
 
-## Viðskeyti -**dun** ("sá sem er með/farþegnar"
+## Ending -**dun** merkir „sem hefur“
 
-Muna þennan endi frá A1 — it's productive for trades:
-
-| Íslenska | Baskneska |
-|---|---|
-| Baska ræðumaður | *euskalduna* |
-| Meistari (einn með *txapela*) | *txapelduna* |
-| Vörubíl | *kamioiduna* |
-
-## Tala um vinnu.
+Þú þekkir þessa endingu frá A1-stigi. Hún kemur meðal annars fyrir í starfsheitum og lýsingum á fólki:
 
 | Íslenska | Baskneska |
 |---|---|
-| Hvað vinnurðu? | *Zertan egiten duzu lan?* |
-| Ég vinn í skrifstofu. | *Bulego batean lan egiten dut* |
-| Ég er sjálfstætt vinnandi. | *Autonomoa naiz* / *Autoenplegatua naiz* |
+| Baskneskumælandi manneskja | *euskalduna* |
+| Sigurvegari (sá eða sú sem fær *txapela*) | *txapelduna* |
+| Vörubílstjóri | *kamioiduna* |
+
+## Að tala um vinnu
+
+| Íslenska | Baskneska |
+|---|---|
+| Við hvað vinnurðu? | *Zertan egiten duzu lan?* |
+| Ég vinn á skrifstofu | *Bulego batean lan egiten dut* |
+| Ég er sjálfstætt starfandi | *Autonomoa naiz* / *Autoenplegatua naiz* |
 | Ég er atvinnulaus | *Langabezian nago* |
-| Ég er í fríi | *Bajan nago* |
-| Ég er með varanlega samning. | *Kontratu mugagabea daukat* |
-| Ég er með tímabundið samning. | *Kontratu mugatua daukat* |
-| Ég vinn í skiptum. | *Txandaka egiten dut lan* |
+| Ég er í veikindaleyfi | *Bajan nago* |
+| Ég er með ótímabundinn ráðningarsamning | *Kontratu mugagabea daukat* |
+| Ég er með tímabundinn ráðningarsamning | *Kontratu mugatua daukat* |
+| Ég vinn vaktavinnu | *Txandaka egiten dut lan* |
 
-## Starfsdagur og dagskrá
+## Starfshlutfall og vinnutími
 
 | Íslenska | Baskneska |
 |---|---|
 | Fullt starf | *Lanaldi osoa* |
-| Part- time | *Lanaldi erdia* |
-| @ info | *Aparteko ordua* |
-| Til að vinna frá 9 til 5 | *Bederatzietatik bostetara lan egin* |
-| Morgunn / síðdegi / næturvakt | *Goizeko / arratsaldeko / gaueko txanda* |
-| Ferill | *Oporrak* |
-| Fara | *Baimena* |
+| Hálft starf | *Lanaldi erdia* |
+| Yfirvinnutími | *Aparteko ordua* |
+| Að vinna frá níu til fimm | *Bederatzietatik bostetara lan egin* |
+| Morgunvakt / síðdegisvakt / næturvakt | *Goizeko / arratsaldeko / gaueko txanda* |
+| Orlof / frí | *Oporrak* |
+| Leyfi | *Baimena* |
 
-## Viðtal við vinnuna
+## Atvinnuviðtal
 
-Dæmigerð skref og orðaforða:
+Þessi orð tengjast atvinnuleit og atvinnuviðtölum:
 
 | Íslenska | Baskneska |
 |---|---|
-| Verktilboð | *lan-eskaintza* |
-| Halda áfram / CV | *curriculuma* |
-| Forsíða bréf | *aurkezpen-gutuna* |
+| Starfsauglýsing | *lan-eskaintza* |
+| Ferilskrá / CV | *curriculuma* |
+| Kynningarbréf | *aurkezpen-gutuna* |
 | Atvinnuviðtal | *lan-elkarrizketa* |
-| Reynsla | *esperientzia* |
-| Heimildir | *erreferentziak* |
+| Starfsreynsla | *esperientzia* |
+| Umsagnir / meðmæli | *erreferentziak* |
 | Tungumál | *hizkuntzak* |
-| Færslur | *trebetasunak* |
+| Færni | *trebetasunak* |
 | Menntun | *ikasketak* |
 
-## Dæmigerð orð í viðtali
+## Algengar spurningar og svör í atvinnuviðtali
 
 | Íslenska | Baskneska |
 |---|---|
-| Segðu mér eitthvað um þig. | *Konta iezadazu zerbait zuri buruz* |
-| Af hverju viltu þessa stöðu? | *Zergatik nahi duzu lanpostu hau?* |
-| Hvaða reynslu hefur þú? | *Zer esperientzia daukazu?* |
-| Ég tala Baska, spænsku og ensku. | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Ég er laus frá júní og áfram | *Ekainetik aurrera nago eskuragarri* |
+| Segðu mér aðeins frá þér | *Konta iezadazu zerbait zuri buruz* |
+| Af hverju viltu þetta starf? | *Zergatik nahi duzu lanpostu hau?* |
+| Hvaða reynslu hefurðu? | *Zer esperientzia daukazu?* |
+| Ég tala basknesku, spænsku og ensku | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
+| Ég get hafið störf í júní | *Ekainetik aurrera nago eskuragarri* |
 | Hvaða laun viltu? | *Zer **soldata** nahi duzu?* |
 
-## Samræmisákvæði við -**(e)n**
+## Tilvísunarsetningar með -**(e)n**
 
-Til að lýsa starfi þínu í flóknari skilmála er gagnlegt að nota **-hlutfall **:
+Þú getur lýst starfi nánar með **tilvísunarsetningu**:
 
-> **samtengt sögn + -(e)n + Nafnorð**
+> **beygð sögn + -(e)n + nafnorð**
 
 | Íslenska | Baskneska |
 |---|---|
-| Verkið sem ég á | *Daukadan lana* |
-| Fyrirtækið þar sem ég vinn | *Lan egiten dudan enpresa* |
-| Félagsmenn sem ég þekki | *Ezagutzen ditudan lankideak* |
-| Laun sem ég vinn. | *Jasotzen dudan soldata* |
-| Hætturinn sem ég tók | *Egin nuen ikastaroa* |
+| Starfið sem ég gegni | *Daukadan lana* |
+| Fyrirtækið sem ég vinn hjá | *Lan egiten dudan enpresa* |
+| Samstarfsfólkið sem ég þekki | *Ezagutzen ditudan lankideak* |
+| Launin sem ég fæ greidd | *Jasotzen dudan soldata* |
+| Námskeiðið sem ég fór á | *Egin nuen ikastaroa* |
 
-> ** Hvernig það er myndað:** verbi í núverandi eða fortíð + viðauka **-(e)n** + nafnorð.
+> Bættu **-(e)n** við sögn í nútíð eða þátíð og settu nafnorðið á eftir.
 >
-> *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (þegar því lýkur -n, ekkert extra með eða án
+> *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (ef sögnin endar þegar á -n breytist myndin ekki).
 
-> Þetta er lykil auðlind fyrir A2 sem birtist í Einu 5 með nokkrum notkunum: í viðtali (*duzun esperientzia*) og í kynningum (*ezagutzen dudan jendea*). Það er rannsakað dýpra í B1.
+> Þú getur meðal annars notað þetta í atvinnuviðtali (*duzun esperientzia*) eða til að kynna fólk (*ezagutzen dudan jendea*). Á B1-stigi lærirðu meira um tilvísunarsetningar.
 
-## Mini-Viðræður: lan-elkarrizketa
+## Stutt atvinnuviðtal
 
 > *— Egun on. Eseri, mesedez. **Konta iezadazu** zertan **lan egin duzun** orain arte.*
 >
@@ -216,8 +216,8 @@ Til að lýsa starfi þínu í flóknari skilmála er gagnlegt að nota **-hlutf
 >
 > *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzuelako**, hori asko **interesatzen zait**.*
 
-## Mini- text: starfs lýsing
+## Dæmi um starfslýsingu
 
 > *Lander **kazetari** lanetan dabil hamar urtetik hona. Bilboko egunkari batean **lan egiten du**, **lanaldi osoan**. Goizeko zortzietan hasten da eta bostetan amaitzen du. Berarentzat **garrantzitsuena** albisteak ondo **kontatzea** da. **Soldata** ez da oso handia, baina **gustatzen zaion lana** dauka, eta **lankide jatorrak** ditu.*
 
-> **Kultúrleg viðmerking:** í Baskalandi, margir starfsstöðvar í opinberum vinnumarkaði býður upp á (Osakidetza, Baska ríkisstjórn, bæjarstjórnir) verðlaunaatriði fyrir baska tungumálskunnleika með kerfi **"profíla"** (PL1, PL2, PL3, PL4). Að læra baska er ekki bara menningarstarf: fyrir marga störf í opinberum vinnumarkaði gefur það þér samkeppnismarki.
+> **Menning:** Þekking á basknesku er metin til stiga í mörgum opinberum ráðningum á Baskalandi, meðal annars hjá Osakidetza, Eusko Jaurlaritza og sveitarfélögum. Miðað er við tiltekin tungumálastig (**PL1, PL2, PL3 og PL4**). Baskneskukunnátta getur því skipt máli við umsókn um opinbert starf.

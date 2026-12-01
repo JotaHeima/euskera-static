@@ -33,24 +33,24 @@ exercises:
     es: hægra megin
 - id: ex-aatz-mc1
   type: multiple-choice
-  prompt: '"Kattinn er undir borðinu":'
+  prompt: Hvaða orð merkir „undir“ í setningunni „Kötturinn er undir borðinu“?
   options:
   - gainean
   - azpian
   - ondoan
   - atzean
   answer: 1
-  explanation: '"Azpian" = undir. "Gainean" = á.'
+  explanation: „Azpian“ merkir „undir“. „Gainean“ merkir „ofan á“.
 - id: ex-aatz-mc2
   type: multiple-choice
-  prompt: Hvernig segirðu "frammi kirkjunni"?
+  prompt: Hvernig segirðu „fyrir framan kirkjuna“?
   options:
   - elizaren aurrean
   - elizan aurrean
   - elizara aurrean
   - elizako aurrean
   answer: 0
-  explanation: 'Formúlan er "X-(r)en + stöðu": elizaren aurrean (af kirkjunni + fyrir framan).'
+  explanation: Mynstrið er „X-(r)en“ á undan afstöðulýsingunni. „Elizaren aurrean“ merkir „fyrir framan kirkjuna“.
 - id: ex-aatz-fb1
   type: fill-in-blank
   prompt: Mahaiaren ___ daude liburuak (bækurnar eru á borðinu).
@@ -99,9 +99,9 @@ exercises:
     es: þarna lengra frá
 ---
 
-Þegar þú veist hvernig á að segja "það er í X", næsta skref er að segja **nákvæmlega þar sem**: á, undir, við, aftan... Í baskku eru þessar stöður alltaf byggðar með mynstri **tilvísunarstaða + stöðu**.
+Þú kannt að segja hvar eitthvað er. Til að lýsa nákvæmri afstöðu, til dæmis „ofan á borðinu“ eða „á bak við húsið“, kemur **viðmiðunarstaðurinn** fyrst á basknesku og **afstöðulýsingin** á eftir.
 
-## Grundstöðvar
+## Orð yfir afstöðu
 
 | Baskneska | Íslenska |
 |---|---|
@@ -115,57 +115,57 @@ exercises:
 | *eskuinean* | hægra megin |
 | *barruan* | inni |
 | *kanpoan* | úti |
-| *erdian* | í miðjunni, í miðjunni. |
+| *erdian* | í miðjunni, í miðju |
 
-## Hvernig á að byggja þau: -(r)en + stöðu
+## Staðarheiti + -(r)en + afstöðulýsing
 
-Grunnformulinn er **(viðmiðun) -(r)en + staða**. Viðmiðunin tekur kynfærisorð `-(r)en` (sem er eins og "af" á íslensku):
+Í mynstrinu **viðmiðunarorð + -(r)en + afstöðulýsing** fær viðmiðunarorðið eignarfallsendinguna `-(r)en`.
 
-| Baskneska | Íslenska (orðabók) |
+| Baskneska | Íslenska |
 |---|---|
-| **mahaiaren gainean** | á borðinu (lit. "af borðinu, á") |
+| **mahaiaren gainean** | ofan á borðinu (bókstaflega „borðsins ofan á“) |
 | **etxearen aurrean** | fyrir framan húsið |
 | **elizaren atzean** | á bak við kirkjuna |
 | **parkearen ondoan** | við garðinn |
 | **kutxaren barruan** | inni í kassanum |
 | **bi mendien artean** | milli tveggja fjalla |
 
-Ljósmynd: vísbendingin kemur fyrst, **svo** staðan. Það er nákvæmlega andstæða íslensku ("fram fyrir húsið").
+Á íslensku segjum við „fyrir framan húsið“. Í basknesku setningunni kemur orðið yfir húsið á undan afstöðulýsingunni.
 
-## Fullt dæmi
+## Dæmi í setningum
 
-- **Liburua mahaiaren gainean dago. ** — Bókin er á borðinu.
-- **Katua aulkiaren azpian dago. ** — Kötturinn er undir stólnum.
-- **Eliza plazaren erdian dago. ** — Kirkjan er í miðju torgans.
-- **Botika eskolaren ondoan dago. ** — Apótek er við hliðina á skólann.
+- **Liburua mahaiaren gainean dago.** — Bókin er ofan á borðinu.
+- **Katua aulkiaren azpian dago.** — Kötturinn er undir stólnum.
+- **Eliza plazaren erdian dago.** — Kirkjan er í miðju torgsins.
+- **Botika eskolaren ondoan dago.** — Apótekið er við hlið skólans.
 - **Ni Maiteren eta Anaren artean nago.** — Ég er á milli Maite og Ana.
 
-## Staðorð: hemen / hor / han
+## Staðaratviksorðin hemen, hor og han
 
-Til að benda á hlutina fljótt eru þrjár gildið — og varúð, það eru **þrjár fjarlægðir**, ekki tvö eins og íslensku (* þetta * / * að * ):
+Þrjú basknesk staðaratviksorð greina á milli þess sem er nálægt mælandanum, nálægt viðmælandanum og fjarri þeim báðum.
 
-| Baskneska | Íslenska | Þegar |
+| Baskneska | Íslenska | Fjarlægð |
 |---|---|---|
 | *hemen* | hér | nálægt talanda |
-| *hor* | þar | nálægt þeim sem heyrir |
-| *han* | þarna lengra frá | fjarri báðum |
+| *hor* | þarna | nálægt viðmælandanum |
+| *han* | þar | fjarri báðum |
 
-> Þessir þrír viðgerðir samsvara sýnishornum *hau / hori / hura* og löngum staðsetningarformum þeirra *honetan / horretan / hartan* ("í þessu / í því / í þeim þarna").
+> Atviksorðin samsvara ábendingarfornöfnunum *hau / hori / hura* og staðarmyndum þeirra, *honetan / horretan / hartan* („í þessu“, „í því þarna“ og „í hinu lengra í burtu“).
 
-Fljót dæmi:
+Hér eru dæmi í setningum.
 
-- **Hemen** taberna bat dago. — Það er bar hér.
-- **Hor** parkea dago-Hver er garðurinn.
-- **Han** dago euskaltegia. — euskaltegi Hann er þarna.
+- **Hemen** taberna bat dago. — Hér er bar.
+- **Hor** parkea dago. — Þarna er garðurinn.
+- **Han** dago euskaltegia. — Þar er baskneskuskólinn.
 
-## Minniskonversjón: Leika sig í leyndum
+## Stutt samtal í feluleik
 
-> — *Pilota mahaiaren azpian dago?* Er boltinn undir borðinu?
+> — *Pilota mahaiaren azpian dago?* — Er boltinn undir borðinu?
 >
-> — *Ez, pilota ez dago mahaiaren azpian. * — Nei, boltinn er ekki undir borðinu.
+> — *Ez, pilota ez dago mahaiaren azpian.* — Nei, boltinn er ekki undir borðinu.
 >
-> — *Aulkiaren atzean dago?* Er það á bak við stólinn?
+> — *Aulkiaren atzean dago?* — Er hann fyrir aftan stólinn?
 >
-> — *Bai, hor dago! * — Já, þarna er hann!
+> — *Bai, hor dago!* — Já, þarna er hann!
 
-> **leiðbeining:** öll þessi stöður innihalda þegar `-an` eftirfylgni (*aurr-ean*, *atz-ean*, *azp-ian*...). Þú þarft ekki að bæta neitt annað.
+> Afstöðuorðin hafa þegar staðarendinguna `-an`, eins og *aurr-ean*, *atz-ean* og *azp-ian*.

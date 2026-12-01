@@ -5,7 +5,7 @@ code: 02-konparazio-berdintasuna-superlativoa
 unit: 04-deskribatu-eta-iritzia
 level: a2
 order: 2
-title: Berdintasuna eta superlatiboa — jöfnuður og efsta stig
+title: Berdintasuna eta superlatiboa — samanburður með „jafn … og“ og efsta stigi
 estimatedMinutes: 12
 covers:
 - a2-comp-equality
@@ -83,122 +83,122 @@ exercises:
     es: það sem mér líkar best
 ---
 
-Í þessari námskeiðinni mun þú klára samanburðarfjölskyldu með tveimur hlutum:
+Hér bætirðu tveimur aðferðum við það sem þú kannt þegar um samanburð:
 
-1. **Jafnrétti** ("sem.." eins og "svo mikið sem"): *bezain*, *adina*, *beste*.
-2. **Súperun** ("Hin mest.."): *-en + a*.
+1. **Jafn mikill eða eins mikill** með *bezain*, *adina* og *beste*.
+2. **Efsta stig** („stærstur“, „fljótastur“ o.s.frv.) með *-en + a*.
 
-## Jafnrétti: *bezain*
+## Sömu eiginleikar með *bezain*
 
-Fyrir "eins og" með lýsingarorði eða adverb:
+Notaðu *bezain* með lýsingarorði eða atviksorði þegar þú segir „eins … og“.
 
 > **X bezain Y**
 
 | Íslenska | Baskneska |
 |---|---|
-| Eins há og þú | *Zu **bezain** altua* |
-| Eins falleg og Donostia. | *Donostia **bezain** polita* |
-| Eins gott og faðir hans. | *Aita **bezain** ona* |
-| Ekki eins hratt og ég hélt. | *Uste nuen **bezain** azkarra ez da* |
+| Jafnhár og þú | *Zu **bezain** altua* |
+| Jafnfalleg og Donostia | *Donostia **bezain** polita* |
+| Jafngóður og faðir hans/hennar | *Aita **bezain** ona* |
+| Það er ekki eins hratt og ég hélt | *Uste nuen **bezain** azkarra ez da* |
 
-> Full setning: *Lander **zu bezain altua** da.* — Lander er eins há og þú.
+> Heil setning: *Lander **zu bezain altua** da.* — Lander er jafnhár og þú.
 
-## Samræmi á magn: *adina / beste*
+## Sama magn með *adina* og *beste*
 
-Fyrir "svo mikið sem" með nafnorði eða magni:
+Notaðu *adina* eða *beste* til að bera saman magn eða fjölda:
 
 | Íslenska | Baskneska |
 |---|---|
-| Eins mikið og þú | *Zuk **adina*** / *Zuk **beste*** |
-| - Svo mikið sem ég. | *Nik **adina** diru* |
-| Allt eins mörg ár og Anboto | *Anbotok **adina** urte* |
+| Jafnmikið og þú | *Zuk **adina*** / *Zuk **beste*** |
+| Jafnmiklir peningar og ég á | *Nik **adina** diru* |
+| Jafnmörg ár og Anboto | *Anbotok **adina** urte* |
 
-> *Zuk adina urte ditut.* — Ég er eins gamall og þú.
+> *Zuk adina urte ditut.* — Ég er jafngömul eða jafngamall og þú.
 >
-> *Garazik nik beste irakurtzen du.* — Garazi les jafn mikið og ég.
+> *Garazik nik beste irakurtzen du.* — Garazi les jafnmikið og ég.
 
-> **Mismunur:** *bezain* fer eftir eiginleikum (vísbendingar/áform). *Adina/beste* goes with quantities (countable or quantity nouns). People sometimes get them mixed up — the rule of thumb is: if the word that follows is an **Málaratól** → *bezain*; ef það er **Nafnorð eða númer** → *adina/beste*.
+> **Munurinn:** *Bezain* kemur með lýsingarorðum og atviksorðum sem lýsa eiginleikum. *Adina* og *beste* eru notuð um magn, bæði með nafnorðum og þegar magnið ræðst af sögninni.
 
-## Samræmi við leið : *bezala / moduan*
+## Líkur á aðferð með *bezala* og *moduan*
 
-Annað jafnaðarmynd, þetta sinn **mode** eða **manner**:
+Til að segja að eitthvað sé gert á sama hátt notarðu *bezala* eða *moduan*:
 
 | Íslenska | Baskneska |
 |---|---|
 | Eins og þú | *Zu **bezala*** / *Zure **moduan*** |
-| Ég geri það eins og þú. | *Zuk egin duzun **moduan** egiten dut* |
-| Húsið eins og þitt. | *Zurea **bezalako** etxea* |
-| Hann/hún talar eins og mamma hans | *Amaren **moduan** hitz egiten du* |
+| Ég geri það eins og þú | *Zuk egin duzun **moduan** egiten dut* |
+| Hús eins og húsið þitt | *Zurea **bezalako** etxea* |
+| Hann/hún talar eins og mamma sín | *Amaren **moduan** hitz egiten du* |
 
-> Bera saman:
+> Berðu saman:
 >
-> - *Zu **bezain** altua* — jafn hár og þú (gæði)
-> - *Zu **bezala** hitz egiten du* — talar eins og þú (mannur)
-> - *Zuk **adina** ikasten du* — rannsóknir eins mikið og þú (stöðugur)
+> - *Zu **bezain** altua* — jafnhár og þú (eiginleiki)
+> - *Zu **bezala** hitz egiten du* — hann/hún talar eins og þú (aðferð)
+> - *Zuk **adina** ikasten du* — hann/hún lærir jafnmikið og þú (magn)
 
-## Súperun: *-en + a*
+## Efsta stig með *-en + a*
 
-Fyrir "mesta".. bætirðu **-en** við eignimyndina eða gagnorðinu + greinin **-a**:
+Efsta stig myndarðu með **-en**. Ákveðna endingin **-a** kemur þar á eftir þar sem hún á við.
 
-| & Móttakandi | Súperun |
+| Lýsingarorð | Efsta stig |
 |---|---|
-| *handia* (stór) | *handi**ena*** (stærsta) |
-| *txikia* (lítil) | *txiki**ena*** |
-| *polita* ( fallegt/fínt) | *polit**ena*** |
-| *zaharra* (Gömul) | *zaharr**ena*** |
-| *azkarra* (hratt) | *azkarr**ena*** |
-| *garestia* (kostnaðarsamur) | *garesti**ena*** |
-| *ona* (&lt; 1/100) | **onena** / **hoberena** (irregular) |
-| *txarra* (rangt) | **txarrena** / **okerrena** |
+| *handia* (stór) | *handi**ena*** (stærstur) |
+| *txikia* (lítill) | *txiki**ena*** |
+| *polita* (fallegur) | *polit**ena*** |
+| *zaharra* (gamall) | *zaharr**ena*** |
+| *azkarra* (hraður) | *azkarr**ena*** |
+| *garestia* (dýr) | *garesti**ena*** |
+| *ona* (góður) | **onena** / **hoberena** (óreglulegt) |
+| *txarra* (vondur) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — Þessi bók er fallegust.
 >
-> *Donostia Euskal Herriko hiri **politena** da, askoren ustez.* — Donostia er fallegasta borgin í Euskal Herria, samkvæmt mörgu.
+> *Donostia Euskal Herriko hiri **politena** da, askoren ustez.* — Margir telja Donostia fallegustu borg Baskalands.
 
-## Fjarlægur + hópur: *-etan / -etako*
+## Efsta stig innan hóps með *-etan* og *-etako*
 
-Þegar þú gefur til kynna ** í hvaða hóp ** er notað staðsetningar- eða kynfæraskap:
+Til að segja innan hvaða hóps samanburðurinn gildir geturðu notað staðarfall eða mynd með *-ko*.
 
 | Íslenska | Baskneska |
 |---|---|
-| Stærsta í bekknum. | *Klaseko **altuena*** |
-| Fasta í heimi. | *Munduko **azkarrena*** |
-| Það besta af öllu | *Denetan **onena*** / *Guztietan **onena*** |
-| Verstu daga. | *Egunetan **txarrena*** |
+| Sá hæsti í bekknum | *Klaseko **altuena*** |
+| Sú fljótasta í heimi | *Munduko **azkarrena*** |
+| Bestur allra | *Denetan **onena*** / *Guztietan **onena*** |
+| Versti dagurinn | *Egunetan **txarrena*** |
 
 > *Klaseko ikasle **azkarrena** da.* — Hann/hún er fljótasti nemandinn í bekknum.
 >
-> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — Hæsta fjallið í Euskal Herria er Hiru Errege Mahaia (borð konunganna þriggja).
+> *Euskal Herriko mendi **altuena** Hiru Errege Mahaia da.* — Hæsta fjall Baskalands heitir Hiru Errege Mahaia („Borð konunganna þriggja“).
 
-## *Gehien / gutxien* — Sá sem er mest.. sá minnsti
+## *Gehien* og *gutxien* („mest“ og „minnst“)
 
-Súmmefni jafngild magni eða tíðni:
+Þessi orð eru efsta stig magns eða tíðni:
 
 | Íslenska | Baskneska |
 |---|---|
-| Það sem mér finnst best | *Gehien gustatzen zaidana* |
-| Það sem ég geri minnst | *Gutxien egiten dudana* |
-| Sá sem lærir mest | *Gehien ikasten duena* |
+| Það sem mér líkar best | *Gehien gustatzen zaidana* |
+| Það sem ég geri minnst af | *Gutxien egiten dudana* |
+| Sá eða sú sem lærir mest | *Gehien ikasten duena* |
 
-## Mini menningarlegur samanburður
+## Dæmi úr baskneskri menningu
 
-Týpísk orðalag:
+Hér eru dæmi um efsta stig í notkun:
 
-- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia (borðið af þremur konungum) er hæsta fjallinn í Euskal Herria.
-- *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika er stærsti viðburðurinn sem óskar tungu Baska.
+- *Hiru Errege Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Errege Mahaia („Borð konunganna þriggja“) er hæsta fjall Baskalands.
+- *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika er stærsta framtakið til stuðnings basknesku.
 - *San Fermin festa famatuena da.* — San Fermín er frægasta hátíðin.
 
-## Minnisatriði
+## Samantekt
 
 | Mynd | Dæmi |
 |---|---|
-| Samanberandi (meira X en..) | *X baino Y-**agoa*** |
-| Jafnréttis (eins og X eins og..) | *Y bezain X* |
-| Jafn mikið magn (jafn mikið og) | *Yk adina X* |
-| Stærsta (meistasta X) | *X-**ena*** |
-| Stærri hlutfall í hópi | *Z-ko / Z-etan + X-**ena*** |
+| Miðstig („meira X en …“) | *X baino Y-**agoa*** |
+| Sömu eiginleikar („eins X og …“) | *Y bezain X* |
+| Sama magn („jafnmikið og …“) | *Yk adina X* |
+| Efsta stig | *X-**ena*** |
+| Efsta stig innan hóps | *Z-ko / Z-etan + X-**ena*** |
 
-## Mini-Viðræður
+## Stutt samtal
 
 > *— Anboto, hau bai pintxoa! Sekula jan dudan **goxoena**.*
 >
@@ -206,4 +206,4 @@ Týpísk orðalag:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Kultúrleg viðmerking:** í venjulegum umræðum í *Euskal Herri*, *Donostiako pintxoak Bilbokoak baino hobeak dira* er klassískt mál sem fjallað er um. Staðreyndin: hvert svæði varar sitt og það eru öll bragðgóðir.
+> **Menning:** Í Baskalandi getur setningin *Donostiako pintxoak Bilbokoak baino hobeak dira* hrundið af stað góðlátlegum deilum. Fólk ver pinnamatinn frá sínu svæði og hann bragðast vel á báðum stöðum.

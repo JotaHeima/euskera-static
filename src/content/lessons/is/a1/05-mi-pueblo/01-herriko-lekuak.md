@@ -31,31 +31,31 @@ exercises:
     es: sjúkrahús
 - id: ex-hl-mc1
   type: multiple-choice
-  prompt: Hvernig verslun ertu að fara í?
+  prompt: Þú þarft að kaupa brauð. Í hvaða verslun ferðu?
   options:
   - okindegia
   - botika
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" er bakkerið. "Oki(n )" er tengt ogogi (brauð) — stað brauðsins.'
+  explanation: „Okindegia“ merkir „bakarí“. Hlutinn „oki(n)“ er skyldur „ogi“ (brauð).
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" er...'
   options:
-  - bæjarstjórn
-  - heilbrigðismiðstöð
-  - póststofan
-  - hársálón
+  - ráðhús
+  - heilsugæslustöð
+  - pósthús
+  - hárgreiðslustofa
   answer: 1
-  explanation: '"Osasun" þýðir "heilbrigði" og "etxe(a ")" er "hús": bókstaflega "heilsuhús" = sjúkrahúsi eða heilbrigðismiðstöð.'
+  explanation: „Osasun“ merkir „heilsa“ og „etxe(a)“ merkir „hús“. „Osasun-etxea“ er heilsugæslustöð.
 - id: ex-hl-fb1
   type: fill-in-blank
-  prompt: Ég ætla að taka peninga úr, ég fer í banka = ___ noa.
+  prompt: Ég ætla að taka út peninga og fer í bankann = ___ noa.
   answers:
   - Banketxera
   - banketxera
-  explanation: '"Banketxe" (banka) + leiðbeiningarsvið -ra = banketxera, "til banka".'
+  explanation: Við „banketxe“ (banki) bætist stefnuendingin „-ra“. „Banketxera“ merkir „í bankann“.
 - id: ex-hl-fc
   type: flashcards
   cards:
@@ -115,32 +115,32 @@ exercises:
     es: bensínstöð
 ---
 
-Áður en þú getur gefið leiðbeiningar, þarftu að hafa grunnorðabirgðuna til að tala um hverfið (**auzoa**) og bæinn (**herria**).
+Til að geta gefið leiðbeiningar þarftu fyrst orðaforða um algenga staði og þjónustu í hverfinu (**auzoa**) og bænum (**herria**).
 
-## Verslunarmiðstöðvar og viðskipti
+## Verslanir og veitingastaðir
 
-| Euskera | Íslenska |
+| Baskneska | Íslenska |
 |---|---|
 | *taberna* | bar |
 | *kafetegia* | kaffihús |
-| *jatetxea* | restaurant |
+| *jatetxea* | veitingastaður |
 | *okindegia* | bakarí |
 | *harategia* | kjötbúð |
 | *arrandegia* | fiskbúð |
 | *fruta-denda* | ávaxtabúð |
 | *gozoki-denda* | sælgætiverslun |
 | *merkatua* / *supermerkatua* | markaður / stórmarkaður |
-| *jantzi-denda* | Fötverslun |
+| *jantzi-denda* | fataverslun |
 | *liburu-denda* | bókabúð |
-| *loradenda* | blómverslunarstjóri |
+| *loradenda* | blómabúð |
 
-> Margir orð fylgja mynstri ** vöru + denda** ("... verslun"): *fruta-denda*, *liburu-denda*, *jantzi-denda*.
+> Mörg verslunarheiti eru samsett úr vöruheiti og **denda**, til dæmis *fruta-denda*, *liburu-denda* og *jantzi-denda*.
 
 ## Þjónusta
 
-| Euskera | Íslenska |
+| Baskneska | Íslenska |
 |---|---|
-| *banketxea* / *aurrezki-kutxa* | banka / sparisjóður |
+| *banketxea* / *aurrezki-kutxa* | banki / sparisjóður |
 | *kutxazain automatikoa* | hraðbanki |
 | *postetxea* | pósthús |
 | *udaletxea* | ráðhús |
@@ -150,27 +150,27 @@ exercises:
 | *ile-apaindegia* | hárgreiðslustofa |
 | *liburutegia* | bókasafn |
 | *eskola* / *ikastola* | skóli |
-| *euskaltegia* | baskneskur tungumálaskóli |
+| *euskaltegia* | baskneskuskóli |
 | *eliza* | kirkja |
 | *kiroldegia* | íþróttamiðstöð |
 | *parkea* | garður |
 
-## Samgöngur og samskipti
+## Samgöngur og fjarskipti
 
-| Euskera | Íslenska |
+| Baskneska | Íslenska |
 |---|---|
 | *autobus-geltokia* | strætóstoppistöð |
 | *tren-geltokia* | lestarstöð |
 | *aireportua* | flugvöllur |
 | *gasolindegia* | bensínstöð |
-| *aparkalekua* | Bílastæði |
+| *aparkalekua* | bílastæði |
 
-## Sjúfð -tegi og félag
+## Endingarnar -tegi og fleiri
 
-Athugið þessi framkvæma viðauka: þau koma fram aftur og aftur.
+Þessar endingar koma oft fyrir í staðarheitum.
 
-- **-tegi** → staður einhvers: *euskal·tegi* (staður baska), *ile-apain·degi* (staður til að gera hár), *liburu·tegi* (staður bækur).
-- **-degi / -tegi** → afbrigði með sömu hugmynd: *gasolin·degi*, *okin·degi*.
-- **-etxe** ("hús") → *udal·etxe* (hús ráð), *osasun·etxe* (heilsuhús), *jatetxe* (stað til að borða).
+- **-tegi** vísar til staðar, eins og í *euskal·tegi* (baskneskuskóli), *ile-apain·degi* (hárgreiðslustofa) og *liburu·tegi* (bókasafn).
+- **-degi / -tegi** eru afbrigði með sömu merkingu, til dæmis í *gasolin·degi* og *okin·degi*.
+- **-etxe** merkir „hús“, til dæmis í *udal·etxe* (ráðhús), *osasun·etxe* (heilsugæslustöð) og *jatetxe* (veitingastaður).
 
-> **Cultural note:**In many Basque neighborhoods and towns, the**taberna**and the**plaza**(square) are the quintessential meeting points, and the**frontoia** (pelota court) is usually next to the church. An *euskaltegi* is precisely the school where you are learning this language.
+> **Menning.** Í mörgum baskneskum hverfum og bæjum hittist fólk á barnum (**taberna**) eða á torginu (**plaza**). Boltavöllurinn (**frontoia**) er oft við hlið kirkjunnar. *Euskaltegi* er skóli þar sem baskneska er kennd.

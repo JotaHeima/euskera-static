@@ -55,33 +55,33 @@ exercises:
     es: mágkona
 ---
 
-Fyrir utan foreldra, systkini og börn er fjölskyldan einnig um að ræða frænka, frændur, systkinabarna og sóknar.
+Hér lærirðu algeng orð um frændur og frænkur, systkinabörn og tengdafjölskylduna.
 
 ## Frænkur og frændur
 
-| Euskera | Íslenska |
+| Baskneska | Íslenska |
 |---|---|
 | *osaba* | frændi (bróðir foreldris) |
 | *izeba* | frænka (systir foreldris) |
 | *lehengusu* | frændi (sonur systkinis foreldris) |
 | *lehengusina* | frænka (dóttir systkinis foreldris) |
-| *iloba* | systurbror/sonbarna (eða "spórbarn" í sumum málssögnum — samhengi ákveður) |
+| *iloba* | systkinabarn (einnig „barnabarn“ í sumum mállýskum) |
 
-## Sjúkkonur
+## Tengdafjölskylda
 
-| Euskera | Íslenska |
+| Baskneska | Íslenska |
 |---|---|
 | *aitaginarreba* | tengdafaðir |
 | *amaginarreba* | tengdamóðir |
 | *koinatu* | mágur |
 | *koinata* | mágkona |
-| *errain* | dóttir-sjúkkonan |
-| *suhi* | svonur |
+| *errain* | tengdadóttir |
+| *suhi* | tengdasonur |
 
-## Notkunarreglur
+## Setningamynstur
 
-- *Nire osaba Bilbon bizi da.* — Farsturinn minn býr í Bilbao.
-- *Bere lehengusinak hamabi urte ditu. * — Frænka hans er tólf ára.
-- *Zure koinata euskalduna da?* Er svonur þín basknesk?
+- *Nire osaba Bilbon bizi da.* — Frændi minn býr í Bilbao.
+- *Bere lehengusinak hamabi urte ditu.* — Frænka hans eða hennar er tólf ára.
+- *Zure koinata euskalduna da?* — Er mágkona þín baskneskumælandi?
 
-> Orðin fyrir svonur eru oft myndað með því að sameina til staðar orð (*aita-* + *ginarreba*). Þú þarft ekki að læra innri rökrétt; þeir verða fastir við notkun.
+> Sum orð um tengdafjölskylduna eru samsett, eins og *aita-* + *ginarreba*. Þú lærir orðin með því að heyra þau og nota þau.

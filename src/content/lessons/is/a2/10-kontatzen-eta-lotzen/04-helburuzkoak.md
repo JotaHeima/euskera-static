@@ -39,7 +39,8 @@ exercises:
   - Zuri lagundu nizun
   - Zuri laguntzen ari zara
   answer: 0
-  explanation: '*Etorri* (hreyfing) með laguntz**era** merkir „ég er komin/kominn til að hjálpa þér“. Hin svörin merkja „þetta er til að hjálpa þér“, „ég hjálpaði þér“ og „þú ert að hjálpa mér“.'
+  explanation: '*Etorri* (hreyfing) með laguntz**era** merkir „ég er komin/kominn til að hjálpa þér“. *Zuri laguntzeko da* merkir „þetta er til að hjálpa þér“ og *Zuri lagundu nizun* merkir „ég hjálpaði
+    þér“. Síðasti kosturinn er í nútíð með *ari zara* („þú ert að …“).'
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: Ég þarf gleraugu til að lesa = betaurrekoak behar ditut ___.
@@ -96,44 +97,44 @@ exercises:
     es: Til að kveðja
 ---
 
-Önnur til síðasta lexía af borðinu: tjá **Tilgangur** — what something is for and what you're going to do. Two sibling suffixes, with a very clear rule to tell them apart.
+Í næstsíðustu kennslustundinni lærirðu að tjá **tilgang**. Tvær skyldar endingar segja til um hvað eitthvað er notað eða hvað þú ferð til að gera.
 
-## -TZEKO: "Til" / "í" (tillögu, til notkunar)
+## -TZEKO — til að, um tilgang eða notkun
 
-> *Betaurrekoak **irakurtzeko** dira.* — Gleraugun eru til að lesa.
+> *Betaurrekoak **irakurtzeko** dira.* — Gleraugun eru til að lesa með.
 >
-> *Euskara **ikasteko** aplikazioa.* — Forrit til að læra Baska. (Halló. ◯)
+> *Euskara **ikasteko** aplikazioa.* — Forrit til að læra basknesku.
 >
 > *Denbora **aurrezteko**, trenez joango gara.* — Til að spara tíma förum við með lest.
 >
-> *Ez daukat dirurik **sarrera ordaintzeko**.* — Ég hef ekki efni á að borga sektina.
+> *Ez daukat dirurik **sarrera ordaintzeko**.* — Ég á ekki pening fyrir aðgangsmiðanum.
 
-Spurningin: ***Zertarako**?* (fyrir hvað?) → *Horretarako* (fyrir það).
+Spurningin er ***Zertarako**?* („til hvers?“). Þú getur svarað *Horretarako* („til þess“).
 
-## -TZERA: "í" (með sögnum af hreyfingu)
+## -TZERA — til að, með hreyfisögnum
 
-Þegar hreyfing er — *joan, etorri, atera, igo…* — Baskanotkun **-tzera**:
+Þegar sögn eins og *joan, etorri, atera, igo…* lýsir hreyfingu notarðu **-tzera** fyrir það sem þú ætlar að gera á áfangastaðnum:
 
-> *Ogia **erostera** noa.* — Ég ætla að kaupa brauð.
+> *Ogia **erostera** noa.* — Ég fer til að kaupa brauð.
 >
-> *Euskara **ikastera** etorri naiz.* — Ég er kominn til að læra Baska.
+> *Euskara **ikastera** etorri naiz.* — Ég er komin eða kominn til að læra basknesku.
 >
 > *Lagunak **bisitatzera** joango gara.* — Við förum að heimsækja vini okkar.
 >
-> *Atera zaitez **arnasa hartzera**!* — Farðu út og fáðu loft!
+> *Atera zaitez **arnasa hartzera**!* — Farðu út og fáðu þér ferskt loft!
 
-Spurningin: ***Zertara** etorri zara?* (hvað hefur þú komið til að gera??) → *Laguntzera!* (til að hjálpa!)
+Spurningin er ***Zertara** etorri zara?* („hvað komstu til að gera?“). Dæmi um svar er *Laguntzera!* („til að hjálpa!“).
 
-## Reglur fyrir val
+## Hvor endingin á við?
 
 | Er hreyfing? | Ending | Dæmi |
 |---|---|---|
-| Nei, það er "fyrir" | **-tzeko** | *Hau ikasteko da* |
-| Já, þú kemur/farir | **-tzera** | *Ikastera noa* |
+| Nei, aðeins tilgangur | **-tzeko** | *Hau ikasteko da* |
+| Já, einhver fer eða kemur til að gera eitthvað | **-tzera** | *Ikastera noa* |
 
-> Classic trap: "I'm going to buy" (going somewhere to buy) is NOT the future tense in Basque — it's movement: *erostera noa*. Þú veist nú þegar um raunverulega framtíð: *erosiko dut*.
+> „Ég fer til að kaupa“ lýsir ferð í ákveðnum tilgangi: *erostera noa*. Ef þú vilt einfaldlega segja „ég mun kaupa það“ notarðu framtíðarmyndina *erosiko dut*.
 
-## Öll saman (og með tímaáætlun gærdagsins)
+## Tilgangssetningar og tíðarsetningar saman
 
 > *Goizean, lanera joan **aurretik**, ogia **erostera** jaisten naiz. Okindegian beti daukate zerbait **probatzeko**. Lanetik **ateratzen naizenean**, gimnasiora noa **entrenatzera**. Eta etxera itzultzen naiz… sofan **etzatera**.* 😄
 

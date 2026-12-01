@@ -16,45 +16,45 @@ covers:
 exercises:
 - id: ex-na-mc1
   type: multiple-choice
-  prompt: '"Minn hverfi er lítill og fallegur". Hvernig segirðu það?'
+  prompt: Hvernig segirðu „Hverfið mitt er lítið og fallegt“?
   options:
   - Nire auzoa txikia eta polita da
   - Nire auzoa txikiak eta politak dira
   - Nire auzoan txikia eta polita dago
   - Auzo txikia eta polita naiz
   answer: 0
-  explanation: 'Einföld fyrirskrift með tveimur eignimögu: Verkið er " da " og eignimögu taka lokatímann -a.'
+  explanation: Frumlagið er í eintölu svo sögnin er „da“. Bæði lýsingarorðin enda á „-a“.
 - id: ex-na-mc2
   type: multiple-choice
-  prompt: '"Í nágrenninu mínu er stór garður" segir:'
+  prompt: Hvernig segirðu „Í hverfinu mínu er stór garður“?
   options:
   - Nire auzoa parke handi bat dago
   - Nire auzoan parke handi bat dago
   - Nire auzoa parke handian dago
   - Nire auzora parke handi bat dago
   answer: 1
-  explanation: '"Auzo + an" (í hverfinu) er staðsetningin; "parke handi bat" er fyrirvara sem er til; "dago" er verkið.'
+  explanation: „Auzo“ + „an“ gefur til kynna staðsetningu („í hverfinu“). „Parke handi bat“ (stór garður) er frumlagið og „dago“ sögnin.
 - id: ex-na-fb1
   type: fill-in-blank
-  prompt: Ég bý nálægt miðbænum. Erdigunetik gertu ___ naiz.
+  prompt: Ég bý nálægt miðbænum = Erdigunetik gertu ___ naiz.
   answers:
   - bizi
-  explanation: '"Bizi naiz" = "Ég bý". Mundu að fyrir "að búa í" notum við alltaf "bizi".'
+  explanation: „Bizi naiz“ merkir „ég bý“. Notaðu „bizi“ þegar þú segir hvar þú býrð.
 - id: ex-na-fb2
   type: fill-in-blank
-  prompt: Í bænum mínu er engin sjúkrahús. Nire herrian ez dago ospitale___.
+  prompt: Í bænum mínum er ekkert sjúkrahús = Nire herrian ez dago ospitale___.
   answers:
   - rik
 - id: ex-na-mc3
   type: multiple-choice
-  prompt: Hvaða spurning spyr einhver til að komast að því hvar bakkerið er?
+  prompt: Hvernig spyrðu hvar bakaríið er?
   options:
   - Ba al dago okindegirik?
   - Non dago okindegia?
   - Nongoa da okindegia?
   - Nora doa okindegia?
   answer: 1
-  explanation: '"Non dago...?" spyr um staðsetningu einhvers sem er þegar talinn vera til.'
+  explanation: „Non dago…?“ er notað til að spyrja hvar tiltekinn staður eða hlutur er.
 - id: ex-na-fc
   type: flashcards
   cards:
@@ -105,18 +105,18 @@ exercises:
     es: stór borg
 ---
 
-This lesson brings together everything from the unit: vocabulary for places, the locative `-(e)an`, spatial positions (*aurrean*, *ondoan*…), and the distinction between **existing / being located** (*badago* / *dago*). When you finish, you'll be able to describe your neighborhood or town with real sentences.
+Í þessari upprifjun lýsirðu bænum þínum eða hverfinu með orðaforða um staði, staðarendingunni `-(e)an` og orðum á borð við *aurrean* og *ondoan*. Þú æfir líka muninn á *badago* (eitthvað er til staðar) og *dago* (eitthvað er á tilteknum stað).
 
-## Umsóknarmynd lýsingar
+## Uppbygging lýsingar
 
-Týpísk lýsing á hverfi eða bæ fylgir þessari röð:
+Dæmigerð lýsing á hverfi eða bæ getur fylgt þessari röð.
 
-1. **Hvað** staðinn **er eins og** (stærð, karakter): *Nire auzoa txikia eta polita da. *
-2. **Hvað er** og hvað er ekki: *Auzoan badago liburutegia, baina ez dago zinemarik. *
-3. **þar sem** hvert mikilvægt hlut **er**: *Liburutegia plazaren ondoan dago. *
-4. **Hvar býrðu** og með hverjum: *Ni Maialenen ondoan bizi naiz, etxe txiki batean. *
+1. **Hvernig staðurinn er**, til dæmis stærð og yfirbragð. *Nire auzoa txikia eta polita da.*
+2. **Hvað er til staðar** og hvað vantar. *Auzoan badago liburutegia, baina ez dago zinemarik.*
+3. **Hvar helstu staðirnir eru**. *Liburutegia plazaren ondoan dago.*
+4. **Hvar þú býrð** og með hverjum. *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
-## Lýsingarorðabókar
+## Orð til að lýsa hverfinu
 
 | Baskneska | Íslenska |
 |---|---|
@@ -127,40 +127,40 @@ Týpísk lýsing á hverfi eða bæ fylgir þessari röð:
 | *itsusi* | ljótur |
 | *zaharra* | gamall |
 | *berria* | nýr |
-| *lasai* | hlédrægur |
-| *jendetsu* | fullur af fólki |
-| *modernoa* | modern |
-| *erdigunean* | í miðjunni |
-| *kanpoaldean* | á úthverfi |
+| *lasai* | rólegur |
+| *jendetsu* | fjölmennur |
+| *modernoa* | nútímalegur |
+| *erdigunean* | í miðbænum eða í miðjunni |
+| *kanpoaldean* | í útjaðrinum |
 
-> Mundu að á baska eru eignarorð **eftir nafnorð** og greinin `-a` er bætt við þeim. *Auzo + handi + a* → *auzo handia* ("stórur hverfi"); *auzo + txiki + a* → *auzo txikia*.
+> Á basknesku koma lýsingarorð á eftir nafnorðum og fá greininn `-a`. *Auzo + handi + a* verður *auzo handia* („stóra hverfið“) og *auzo + txiki + a* verður *auzo txikia*.
 
-## Setja þetta allt saman: fyrirmynd dæmi
+## Dæmi um lýsingu
 
 > *Ni Iruñean bizi naiz, Txantrea auzoan. Auzoa ez da oso handia, baina lasaia eta polita da. Auzoan badago supermerkatu txiki bat, bi taberna eta okindegi bat. Eskola plazaren ondoan dago, eta liburutegia eskolaren atzean. Parkea handia da, eta umeentzat oso ona. Auzoan ez dago zinemarik, baina hori ez da arazoa: zinema erdigunean dago, eta gertu dago. Nire etxea bigarren solairuan dago, kale lasai batean.*
 
-Frjáls þýðing:
+Íslensk þýðing
 
-> I live in Pamplona, in the Txantrea neighborhood. The neighborhood isn't very big, but it's quiet and pretty. In the neighborhood there's a small supermarket, two bars, and a bakery. The school is next to the square, and the library is behind the school. The park is big, and very good for children. There's no movie theater in the neighborhood, but that's not a problem: the movie theater is in the center, and it's nearby. My house is on the second floor, on a quiet street.
+> Ég bý í Pamplona, í Txantrea-hverfi. Hverfið er frekar lítið, rólegt og fallegt. Þar er lítil matvöruverslun, tveir barir og bakarí. Skólinn er við hlið torgsins og bókasafnið er á bak við skólann. Garðurinn er stór og hentar börnum vel. Hverfið hefur ekkert kvikmyndahús en stutt er í bíóið í miðbænum. Íbúðin mín er á annarri hæð við rólega götu.
 
-## Spurningar verða fyrir þig
+## Algengar spurningar
 
-| Spurning | Svarið |
+| Spurning | Tegund svars |
 |---|---|
-| ***Non bizi zara?*** | Staður + staðsetning: *X-(e)an bizi naiz. * |
-| ***Nolakoa da zure auzoa?*** | Tilheyrandi: *Polita da, txikia da... * |
-| ***Zer dago zure auzoan?*** | Tilvist: *Badago…, badaude... * |
-| ***Ba al dago tabernarik?*** | Já/nei: *Bai, badago / Ez, ez dago tabernarik. * |
-| ***Non dago liburutegia?*** | Stöðu: *Plazaren ondoan dago. * |
+| ***Non bizi zara?*** | Staður með staðarendingu, t.d. *X-(e)an bizi naiz.* |
+| ***Nolakoa da zure auzoa?*** | Lýsingarorð, t.d. *Polita da, txikia da…* |
+| ***Zer dago zure auzoan?*** | Það sem er til staðar, t.d. *Badago…, badaude…* |
+| ***Ba al dago tabernarik?*** | Játun eða neitun, t.d. *Bai, badago / Ez, ez dago tabernarik.* |
+| ***Non dago liburutegia?*** | Staðsetning, t.d. *Plazaren ondoan dago.* |
 
-## Þú ert kominn
+## Nú reynir þú
 
-Hugsaðu þér að félagi þinn þekkti ekki nágrennina þína:
+Lýstu hverfinu þínu fyrir einhverjum sem þekkir það ekki.
 
-1. Hvernig hún heitir og hvar hún er.
-2. Ef það er stórt eða lítið, gamalt eða nútímalegt.
-3. Hvaða þrjár staðir **eru** (seðli *badago / badaude*).
-4. Hvað þrjú hlutir **eru ekki** (sefnandi *ez dago … rik*).
-5. Hvar er húsið þitt sérstaklega (götuna, gólfið, í næsta nágrenni).
+1. Hvað heitir hverfið og hvar er það?
+2. Er það stórt eða lítið, gamalt eða nútímalegt?
+3. Nefndu þrjá staði sem eru þar með *badago* eða *badaude*.
+4. Nefndu þrennt sem vantar með *ez dago … rik*.
+5. Hvar býrðu nákvæmlega? Nefndu götuna, hæðina og það sem er nálægt.
 
-> **Cultural note:**many Basque neighborhoods and towns use the**frontoia**(pelota court) and the**eliza** (church) as points of reference, usually one next to the other and near the main square. If your neighborhood has a square, pelota court, or church, it's the best reference point to give someone directions.
+> **Menning.** Í mörgum baskneskum bæjum og hverfum eru boltavöllurinn (**frontoia**) og kirkjan (**eliza**) góð kennileiti. Þau eru oft hlið við hlið við aðaltorgið. Þegar þú vísar til vegar er gagnlegt að nefna torgið, völlinn eða kirkjuna.

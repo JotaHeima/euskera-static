@@ -16,17 +16,17 @@ exercises:
   prompt: Ni Egoitz ___.
   answers:
   - naiz
-  explanation: '" Naiz " er forminn af " izan " (að vera) fyrir " I ".'
+  explanation: „Naiz“ er mynd sagnarinnar „izan“ (að vera) með „ég“.
 - id: ex-02-pres-mc1
   type: multiple-choice
-  prompt: Þú vilt segja "Ég er Maialen". Hvernig segirðu það?
+  prompt: Hvernig segirðu „Ég er Maialen“?
   options:
   - Ni Maialen naiz
   - Ni Maialen da
   - Ni Maialen zara
   - Ni Maialen gara
   answer: 0
-  explanation: Fyrir fyrsta einstaklinginn í einstæðu, notum við "naiz".
+  explanation: Í fyrstu persónu eintölu notum við „naiz“.
 - id: ex-02-pres-fc
   type: flashcards
   cards:
@@ -44,9 +44,9 @@ exercises:
     es: Ég hef það líka gott
 ---
 
-Til að kynna þig á baska þarftu aðeins mjög einföld formúlu: **Ni**(I) + nafn þitt +**naiz** (am).
+Á basknesku geturðu kynnt þig með einföldu mynstri. Notaðu **Ni** (ég), nafnið þitt og **naiz** (er).
 
-## Mönninn
+## Setningamynstur
 
 | Baskneska | Íslenska |
 |---|---|
@@ -54,20 +54,20 @@ Til að kynna þig á baska þarftu aðeins mjög einföld formúlu: **Ni**(I) +
 | *Ni Maialen naiz.* | Ég er Maialen. |
 | *Ni Hodei naiz.* | Ég er Hodei. |
 
-Verkið **izan** ("að vera") breytist eftir einstaklingi:
+Sögnin **izan** („að vera“) beygist eftir persónu. Lærðu fyrst þessar þrjár myndir.
 
 - *Ni* + **naiz** → Ég er
 - *Zu* + **zara** → þú ert
 - *Hura* + **da** → hann/hún er
 
-> Í baska er engin málfræði kyn í verbi: *Hura da* virkar bæði fyrir "hann er" og "hann er". Samstæðingin eða nafnið gerir það ljóst.
+> Þriðja persóna greinir ekki á milli kynja. *Hura da* getur merkt „hann er“ eða „hún er“. Nafnið eða samhengið skýrir við hvern er átt.
 
-## "Hvernig er þér?"
+## „Hvernig hefurðu það?“
 
-Þegar þú hefur kynnt þig, er eðlilegt að spyrja hvernig hinn manneskja er:
+Eftir að þú hefur kynnt þig geturðu spurt viðmælandann hvernig hann hefur það.
 
-- *Zer moduz?* Hvernig ertu?
-- *Ondo, eskerrik asko. * → Allt í lagi, takk.
-- *Ni ere ondo.* → Ég er líka í lagi.
+- *Zer moduz?* — Hvernig hefurðu það?
+- *Ondo, eskerrik asko.* — Gott, takk fyrir.
+- *Ni ere ondo.* — Ég hef það líka gott.
 
-Með þessum þremur setningum geturðu gert að heilsa fullkomið og venjulegt.
+Með þessum þremur setningum geturðu heilsað kurteislega og spurt um líðan.

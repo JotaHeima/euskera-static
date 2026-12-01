@@ -69,11 +69,11 @@ curriculum:
 - id: ega-multiple-choice
   title: Fjölvalspróf (aukera anitzeko, a-b-c-d), útilokun villusvara og val á málsniði
 - id: ega-listening
-  title: Entzunaren ulermena, glósur, spár og önnur hlustun
+  title: Hlustunarskilningur (Entzunaren ulermena), glósur, ályktanir og endurtekin hlustun
 - id: ega-reading
   title: Irakurriaren ulermena, yfirlestur, leit að upplýsingum, meginatriði og smáatriði
 - id: ega-vocab-screening
-  title: Orðaforði í forprófi, samheiti, falsvinir, hitz-eraketa og orðasambönd
+  title: Orðaforði í forprófi, samheiti, villandi lík orð, orðmyndun (hitz-eraketa) og orðasambönd
 - id: ega-grammar-screening
   title: Málfræði í forprófi (ergatibo, deklinabidea, perpaus erlatiboa, aspektua)
 - id: ega-idatzia-structure
@@ -85,7 +85,7 @@ curriculum:
 - id: ega-cohesion
   title: Samhengi í texta (erreferentzia baliabideak, ordezkapena, pronominalizazioa)
 - id: ega-formal-letter
-  title: 'Formúlur og málsnið í formlegu bréfi (Gutun formala (1. idazlana): kexa, eskaera, erreklamazioa)'
+  title: 'Fast orðalag og málsnið í formlegu bréfi (Gutun formala, 1. idazlana: kexa, eskaera, erreklamazioa)'
 - id: ega-personal-letter
   title: Gutun pertsonala, rétt uppbygging í óformlegu bréfi
 - id: ega-opinion-piece

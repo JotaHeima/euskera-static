@@ -98,41 +98,41 @@ exercises:
     es: olía
 ---
 
-Talað um **lífstíll ** og **umhverfið ** er klassískt A2 blokk: það blandar nýja orðabóka með setningum skyldu og ráðgjöf (*behar dugu*, *komeni da*, *garrantzitsua da*) sem þú hefur þekkt síðan A1.
+**Lífsvenjur** og **umhverfismál** eru algeng viðfangsefni á A2-stigi. Hér notarðu nýjan orðaforða ásamt orðasamböndum á borð við *behar dugu*, *komeni da* og *garrantzitsua da*, sem þú þekkir frá A1-stigi.
 
-## Heilbrigðir ávanar
+## Heilbrigðar venjur
 
 | Íslenska | Baskneska |
 |---|---|
 | Að stunda íþróttir | *kirola egin* |
-| Að ganga / að ganga | *paseatu* / *ibili* |
-| Til að hlaupa | *korrika egin* |
+| Að fara í göngutúr / að ganga | *paseatu* / *ibili* |
+| Að hlaupa | *korrika egin* |
 | Að hjóla | *bizikletaz ibili* |
-| Að borða ávextir og grænmeti | *fruta eta barazkiak jan* |
+| Að borða ávexti og grænmeti | *fruta eta barazkiak jan* |
 | Að drekka vatn | *ura edan* |
 | Að sofa vel | *ondo lo egin* |
 | Að reykja | *erre* |
 | Að drekka áfengi | *alkohola edan* |
-| Ekki að nota salt of mikið | *gatzaz ez abusatu* |
+| Að nota salt í hófi | *gatzaz ez abusatu* |
 
-> Týpískar setningar:
+> Algengar setningar:
 >
 > - *Kirola egiten dut astean hiru aldiz.* — Ég stunda íþróttir þrisvar í viku.
-> - *Erretzeari utzi diot.* — Ég hef hætt að reykja.
+> - *Erretzeari utzi diot.* — Ég er hætt(ur) að reykja.
 > - *Ez dut alkoholik edaten astegunetan.* — Ég drekk ekki áfengi á vikudögum.
 
-## Tíðni: *X aldiz*
+## Tíðni með *X aldiz*
 
-Til að segja:X sinnum "þú notar formúluna **númer + aldiz**:
+Til að segja „X sinnum“ notarðu **tölu + aldiz**.
 
 | Íslenska | Baskneska |
 |---|---|
 | Einu sinni á dag | *Egunean behin* |
 | Tvisvar í viku | *Astean bi aldiz* / *birritan* |
-| Þrír sinnum á mánuði. | *Hilean hiru aldiz* |
+| Þrisvar í mánuði | *Hilean hiru aldiz* |
 | Oft | *Askotan* |
 | Stundum | *Batzuetan* |
-| Seldomstar name | *Gutxitan* |
+| Sjaldan | *Gutxitan* |
 | Aldrei | *Inoiz ez* |
 
 ## Umhverfi — *ingurumena*
@@ -143,48 +143,48 @@ Til að segja:X sinnum "þú notar formúluna **númer + aldiz**:
 | Náttúran | *natura* |
 | Mengun | *kutsadura* |
 | Rusl | *zaborra* |
-| Til að endurvinna | *birziklatu* |
-| Til að minnka | *gutxitu* / *murriztu* |
-| Til að endurnýta | *berrerabili* |
-| Endurnýjanleg orku | *energia berriztagarria* |
+| Að endurvinna | *birziklatu* |
+| Að draga úr / að minnka | *gutxitu* / *murriztu* |
+| Að endurnýta | *berrerabili* |
+| Endurnýjanleg orka | *energia berriztagarria* |
 | Loftslagsbreytingar | *klima-aldaketa* |
-| Hnatthlũnun | *berotze globala* |
+| Hnattræn hlýnun | *berotze globala* |
 
-## Rúnstykkin
+## Flokkunartunnur
 
-| Venjulegur litur | Baskneska | Til hvers |
+| Algengur litur | Baskneska | Flokkur úrgangs |
 |---|---|---|
 | Blár | *edukiontzi urdina* | papera / pappír |
 | Gulur | *edukiontzi horia* | plastikoa / plast |
 | Grænn | *edukiontzi berdea* | beira / gler |
 | Brúnn | *edukiontzi marroia* | organikoa / lífrænn úrgangur |
-| Grár | *edukiontzi grisa* | hondakinak / önnur úrgangsefni |
+| Grár | *edukiontzi grisa* | hondakinak / óflokkaður úrgangur |
 
-## Gagnleg orð til að gefa álit
+## Að láta í ljós skoðun
 
 - *Garrantzitsua da birziklatzea.* — Það er mikilvægt að endurvinna.
-- *Komeni da kirola egitea.* — Góð hugmynd að stunda íþróttir.
+- *Komeni da kirola egitea.* — Það er ráðlegt að stunda íþróttir.
 - *Beharrezkoa da kutsadura gutxitzea.* — Það er nauðsynlegt að draga úr mengun.
-- *Ez dut uste plastikoa ona denik.* — Mér finnst plast ekki gott.
+- *Ez dut uste plastikoa ona denik.* — Ég held að plast sé ekki gott.
 
-> Þessi mannvirki (*-tzea + viðmerki + da*) eru formúlan A2 fyrir "Það er mikilvægt / góð hugmynd / nauðsynlegt að gera X". Við munum vinna í dýpt á þeim í einingu 4.
+> Setningagerðin (*-tzea + lýsingarorð + da*) nýtist til að segja að það sé mikilvægt, ráðlegt eða nauðsynlegt að gera eitthvað. Hún er tekin nánar fyrir í 4. kafla.
 
 ## Líf í nágrenninu
 
 | Íslenska | Baskneska |
 |---|---|
-| Nágrenni | *auzoa* |
+| Hverfi | *auzoa* |
 | Nágranni | *bizilaguna* |
-| Sambönd | *elkartea* |
-| Sjálfboðaliðar | *boluntariotza* |
-| Hjómstæðisveislur | *auzoko jaiak* |
-| Taka þátt í | *parte hartu* |
-| iCalImp | *bilera* |
+| Félag | *elkartea* |
+| Sjálfboðastarf | *boluntariotza* |
+| Hverfishátíðir | *auzoko jaiak* |
+| Að taka þátt | *parte hartu* |
+| Fundur | *bilera* |
 
 > *Gure auzoan jaiak antolatzeko bilera dago ostegunean. Ainarak parte hartzen du beti.*
 
-## Dæmi í smáritun
+## Stuttur dæmatexti
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 
-> **Kultúrleg viðmerking:** nágrannasambönd *auzo-elkarteak* ( eru grundvallaratriði samfélagslífs í mörgum bæjum á Euskal Herria. Þeir skipuleggja veislur, baskíska verkstæði, fjallútferðir og umhverfisátöku.
+> **Menning:** Íbúasamtök (*auzo-elkarteak*) gegna mikilvægu hlutverki í félagslífi margra bæja í Baskalandi. Þau skipuleggja hátíðir, vinnustofur í basknesku, fjallgöngur og umhverfisátak. Þátttaka gefur gott tækifæri til að nota tungumálið í daglegu lífi.

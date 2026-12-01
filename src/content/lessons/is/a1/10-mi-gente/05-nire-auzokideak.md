@@ -16,31 +16,31 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: Hvaða röð er eðlilegasta til að kynna eldri nágranna sem býr einn?
+  prompt: Í hvaða röð er eðlilegast að kynna eldri nágrannakonu sem býr ein?
   options:
   - Hau ... da → bera ... da → bera ... egiten du
   - Bera ... egiten du → hau ... da → bera ... da
   - Hura ... egiten du → hau ... naiz → bera ... zara
   - Ni ... naiz → zu ... zara → bera ... da
   answer: 0
-  explanation: Fyrst kynnaðu þau (Hau X da ), svo bætirðu við smáatriðum (Bera Y da ) og loksins segirðu hvað þeir gera (Bera Z egiten du ).
+  explanation: Kynntu hana fyrst (*Hau X da*), bættu við upplýsingum (*Bera Y da*) og segðu loks hvað hún gerir (*Bera Z egiten du*).
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" þýðir...'
   options:
-  - Granninn minn er 75 ára og er í lífeyri
-  - Granninn minn var hættur fyrir 75 árum
-  - Nágrann minn vinnur á 75-num
-  - Ég er með 75 eftirlaunaða nágranna
+  - Nágranni minn er 75 ára og er á eftirlaunum
+  - Nágranni minn fór á eftirlaun fyrir 75 árum
+  - Nágranni minn vinnur í húsi númer 75
+  - Ég á 75 nágranna sem eru á eftirlaunum
   answer: 0
-  explanation: '"75 urteko jubilatua" = 75 ára eftirlaunaður.X-eko Y" gefur til kynna aldur/atribbit + nafnorð.'
+  explanation: '*75 urteko jubilatua* merkir „75 ára manneskja á eftirlaunum“. Í mynstrinu *X-eko Y* lýsir fyrri hlutinn aldri eða eiginleika nafnorðsins.'
 - id: ex-10-05-fb1
   type: fill-in-blank
-  prompt: Grannar mínir eru góð. Nire bizilagunak ___ dira.
+  prompt: „Nágrannar mínir eru viðkunnanlegir“ = Nire bizilagunak ___ dira.
   answers:
   - atseginak
   - jatorrak
-  explanation: '"Atseginak" eða "jatorrak" eru tvö algengustu eignaorð fyrir "góð/þægilegt" í fleirtöldu.'
+  explanation: '*Atseginak* og *jatorrak* eru algeng lýsingarorð í fleirtölu um fólk sem er viðkunnanlegt eða vingjarnlegt.'
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
@@ -51,7 +51,7 @@ exercises:
   - eu: alaia
     es: glaðlyndur
   - eu: lasaia
-    es: hlédrægur
+    es: rólegur
   - eu: berritsua
     es: málglaður
   - eu: zaratatsua
@@ -95,21 +95,21 @@ exercises:
     es: Hann/hún er alltaf glöð/glaður
 ---
 
-This lesson integrates everything from unit 10. Here you'll practice something concrete and useful: **describing three of your neighbors** with simple but connected sentences. It's the A1 level acid test — and it's exactly what you work on in the first classroom presentations.
+Hér rifjarðu upp það sem þú lærðir í tíundu einingu og æfir þig í að **lýsa þremur nágrönnum** með einföldum setningum sem tengjast hver annarri. Þetta er algengt verkefni í fyrstu kynningum á A1-stigi.
 
-## Stöðönnun (tilbjóðandi röð)
+## Uppbygging lýsingar
 
-Ef þú hefur þau byggir lýsingin sig sjálf:
+Veldu atriði úr þessum lista fyrir hvern nágranna:
 
-1. **Upphaf** — *Hau nire bizilaguna da. Bera X-koa da. * (hvar þeir eru frá)
-2. **Alda / hjónabandsstöðu** — *X urte ditu. Ezkonduta / Bakarrik dago. *
-3. **Starfsgrein** — *Bera Y da. * eða *Y-an lan egiten du. *
-4. **Persónuleiki** — *Oso jatorra da. * eða *Lasaia / Berritsua da. *
-5. **Persónulegur smáatriði** — eitthvað sem þú fylgist með: þegar þú sérð þá, hvað þeir gera.
+1. **Kynning og uppruni** — *Hau nire bizilaguna da. Bera X-koa da.*
+2. **Aldur og hjúskaparstaða** — *X urte ditu. Ezkonduta / Bakarrik dago.*
+3. **Starf** — *Bera Y da.* eða *Y-an lan egiten du.*
+4. **Skapgerð** — *Oso jatorra da.* eða *Lasaia / Berritsua da.*
+5. **Eigin athugun** — segðu hvenær þú hittir viðkomandi eða hvað hann eða hún gerir.
 
-> Þú þarf ekki að segja öll fimm staðið.
+> Þrjú atriði duga í stutta lýsingu.
 
-## Orðaforða fyrir persónuleika nágrannar
+## Orðaforði um skapgerð
 
 | Baskneska | Íslenska |
 |---|---|
@@ -117,13 +117,13 @@ Ef þú hefur þau byggir lýsingin sig sjálf:
 | *atsegina* | viðkunnanlegur |
 | *alaia* | glaðlyndur |
 | *lasaia* | rólegur |
-| *isila* | þöggt, friðlýst |
+| *isila* | þögull |
 | *berritsua* | málglaður |
 | *zaratatsua* | hávær |
-| *zakarra* | óhöfð/blind |
+| *zakarra* | hranalegur / ókurteis |
 | *jakintsua* | vitur |
 
-## Ljósmynd
+## Dæmi um lýsingu
 
 > *Nire atarian hiru bizilagun nagusi ditugu — bakoitza solairu batean.*
 >
@@ -133,9 +133,9 @@ Ef þú hefur þau byggir lýsingin sig sjálf:
 >
 > ***Hirugarrena Hodei eta Maialen dira.*** *Hauek nire ikaskideak ere badira: euskaltegira elkarrekin joaten gara. Hirugarren solairuan bizi dira eta ikasleak dira. Alaiak eta zaratatsuak dira: asteburuetan musika ozen entzuten dute.*
 
-## Nú lýsirðu þremur nágrönnum þínum.
+## Lýstu þremur nágrönnum
 
-Fylgdu þessu snið og fyllið í það með raunverulegum upplýsingar (eða bætið þær upp ef þú vilt):
+Fylltu út sniðið með raunverulegum eða uppspunnum upplýsingum:
 
 > *Nire bizilagunetatik hiru aukeratuko ditut.*
 >
@@ -145,19 +145,19 @@ Fylgdu þessu snið og fyllið í það með raunverulegum upplýsingar (eða b�
 >
 > *Hirugarrena _________ da. Hau nire _________ ere bada. _________ ditu, eta _________(e)an lan egiten du. _________-rekin bizi da.*
 
-## Nýtlegar tengingarorð
+## Gagnleg tengiorð
 
-Ef þú vilt tengja lýsingarnar betur, hjálpa þessi einföld tenglar:
+Þessi einföldu tengiorð hjálpa þér að láta lýsinguna renna betur:
 
 | Baskneska | Íslenska |
 |---|---|
 | *eta* | og |
 | *baina* | en |
-| *baita ere* | líka, líka |
+| *baita ere* | líka |
 | *gainera* | auk þess, að auki |
-| *adibidez* | t.d |
+| *adibidez* | til dæmis |
 | *batzuetan* | stundum |
 
-> S.l.: *Bera lasaia da, **baina**asteburuetan zaratatsua bihurtzen da.**Adibidez**, ostiraletan musika entzuten du gauean. *
+> Til dæmis: *Bera lasaia da, **baina** asteburuetan zaratatsua bihurtzen da. **Adibidez**, ostiraletan musika entzuten du gauean.*
 
-> **Final tip:**your first descriptions of neighbors won't be perfect. The important thing is that the listener understands**who they are**, **what they do**, and **how you see them**. With that foundation, grammar corrections will come on their own with practice.
+> Lýstu fólkinu þannig að sá sem hlustar skilji **hver það er**, **hvað það gerir** og **hvernig þér finnst það vera**. Með æfingu gengur þér betur að beygja orðin og tengja setningarnar.

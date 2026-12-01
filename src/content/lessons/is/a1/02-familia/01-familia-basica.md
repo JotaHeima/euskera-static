@@ -29,14 +29,14 @@ exercises:
     es: dóttir
 - id: ex-fb-mc1
   type: multiple-choice
-  prompt: Maialen Hvað er orðið "systur" frá mati Maialen?
+  prompt: Maialen á systur. Hvaða orð notar Maialen um systur sína?
   options:
   - arreba
   - ahizpa
   - anaia
   - ama
   answer: 1
-  explanation: Á baska kalla konur systur sína "ahizpa"; karlmaður kallar hana "arreba".
+  explanation: Á basknesku segir kona „ahizpa“ um systur sína. Karl notar „arreba“.
 - id: ex-fb-fc
   type: flashcards
   cards:
@@ -60,37 +60,37 @@ exercises:
     es: systkini
 ---
 
-Baski hefur mjög áhugavert eiginleika í fjölskyldusagnarforða: **orðið fyrir "systur" fer eftir því hver talar**.
+Á basknesku fer **orðið yfir systur** eftir því hver talar.
 
-## Grunnfræði
+## Grunnorðaforði
 
-| Euskera | Íslenska |
+| Baskneska | Íslenska |
 |---|---|
 | *aita* | faðir |
 | *ama* | móðir |
 | *gurasoak* | foreldrar |
 | *seme* | sonur |
 | *alaba* | dóttir |
-| *seme-alabak* | sonar og dætur |
+| *seme-alabak* | synir og dætur |
 
-## Sérsögn "bróður/systir"
+## Orð yfir bræður og systur
 
-- **anaia** — bróðir (sagnir af bæði karlum og konum)
-- **arreba**— systir,** sagði af manni **
-- **ahizpa**— systir,** sagði af konu **
+- **anaia** — bróðir, hvort sem mælandinn er karl eða kona
+- **arreba** — systir, þegar karl talar um systur sína
+- **ahizpa** — systir, þegar kona talar um systur sína
 
-Því:
+Hér segja Egoitz og Maialen frá systkinum sínum.
 
-> **Egoitz** segir: * " Nire arreba Maialen da. " * (Systur mín er Maialen.)
+> **Egoitz** segir *„Nire arreba Maialen da.“* (Systir mín er Maialen.)
 >
-> **Maialen** segir: * " Nire ahizpa Naia da. " * (Systur mín er Naia.)
+> **Maialen** segir *„Nire ahizpa Naia da.“* (Systir mín er Naia.)
 >
-> Bæði Egoitz og Maialen segja: * " Nire anaia Hodei da. " * (bróðir minn er Hodei.)
+> Bæði Egoitz og Maialen segja *„Nire anaia Hodei da.“* (Bróðir minn er Hodei.)
 
-Þetta endurspeglar mjög gamla mismunun á baska. Það hefur ekki beina jafngildingu á íslensku og er lært með notkun.
+Þessi munur á orðunum yfir systur á sér langa sögu í basknesku. Þú lærir að nota orðin með æfingu.
 
-## Nýtlegar fjölmenningar
+## Gagnlegar fleirtölumyndir
 
-- **anai-arrebak** — bræður og systur (almenni form, án greiningar)
+- **anai-arrebak** — bræður og systur (almennt heiti)
 - **gurasoak** — foreldrar
 - **seme-alabak** — sonir og dætur

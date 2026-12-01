@@ -29,7 +29,7 @@ exercises:
   - Asko gustatzen zait sukaldatzea
   - Sukaldea gustatzen naiz
   answer: 2
-  explanation: 'Notaðu *gustatzen zait* og sögn í *-tzea*: (asko) gustatzen zait sukalda**tzea**. NOR-NORI tekur hér *zait*.'
+  explanation: Notaðu *gustatzen zait* ásamt sögn í *-tzea*, eins og í (asko) gustatzen zait sukalda**tzea**. Í NOR-NORI þarftu hér *zait*. Í síðasta valkostinum stendur *naiz*.
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: Mér finnst gaman að taka myndir = argazkiak ___ gustatzen zait.
@@ -69,7 +69,7 @@ exercises:
   - eu: jostea
     es: að sauma
   - eu: baratzea zaintzea
-    es: að sinna garðinum
+    es: að sinna matjurtagarðinum
   - eu: denbora librea
     es: frítími
   - eu: gogokoena
@@ -91,56 +91,56 @@ exercises:
     es: Ég er að elda
 ---
 
-Hvað gerirðu þegar þú ert ekki að gera neitt? **áhugamál** — and the piece of grammar that governs them: the verb turned into a noun with **-tzea** (*irakurtzea* = "lestur").
+Hvað gerirðu í frítímanum? Hér lærirðu að tala um **áhugamál** og mynda nafnorð úr sögn með **-tzea**. Til dæmis getur *irakurtzea* merkt „að lesa“ eða „lestur“.
 
-## Sá hluti: -t(z)ea
+## Nafnorðsmyndin -t(z)ea
 
-Frá A1 þekkir þú *gustatzen zait* með hlutum (*kafea gustatzen zait*). Til að líða ** virkni**, verkið verður nafnorð:
+Á A1-stigi lærðirðu að nota *gustatzen zait* um það sem þér líkar, til dæmis *kafea gustatzen zait*. Þegar þér finnst gaman **að gera eitthvað** notarðu sögnina í nafnorðsmynd.
 
 > **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **sukaldatu → sukaldatzea**
 
 | Íslenska | Baskneska |
 |---|---|
 | Mér finnst gaman að lesa | *Irakurtzea gustatzen zait* |
-| Ég elska að elda | *Asko gustatzen zait sukaldatzea* |
-| Hann syngur vel. | *Abestea gustatzen zaio* |
-| Við erum hrifnar af ferðalögum. | *Bidaiatzea gustatzen zaigu* |
-| Ég vil ekki vakna snemma | *Ez zait batere gustatzen goiz jaikitzea* |
+| Mér finnst mjög gaman að elda | *Asko gustatzen zait sukaldatzea* |
+| Honum eða henni finnst gaman að syngja | *Abestea gustatzen zaio* |
+| Okkur finnst gaman að ferðast | *Bidaiatzea gustatzen zaigu* |
+| Mér finnst alls ekki gaman að fara snemma á fætur | *Ez zait batere gustatzen goiz jaikitzea* |
 
-Allt NOR-NORI sem þú veist þegar er (*zait, zaio, zaigu…*) enn í forystu, aðeins "því" breytir.
+NOR-NORI-myndirnar sem þú þekkir (*zait, zaio, zaigu…*) gilda líka hér. Það eina sem breytist er hvað þér finnst gaman að gera.
 
-## Áhugamálskatalinn
+## Algeng áhugamál
 
 | Íslenska | Baskneska |
 |---|---|
-| Lesing / ritun | *irakurtzea / idaztea* |
+| Að lesa / að skrifa | *irakurtzea / idaztea* |
 | Að hlusta á tónlist | *musika entzutea* |
-| Söngur / dansur | *abestea / dantzatzea* |
-| Cooking | *sukaldatzea* |
-| Taka myndir | *argazkiak ateratzea* |
-| Malar / teikningar | *margotzea / marraztea* |
-| Ferðalög | *bidaiatzea* |
-| Að gera garðinn | *baratzea zaintzea* |
-| tölvuleikirName | *bideo-jokoak* |
-| Þegning / prjóna | *jostea / puntua egitea* |
+| Að syngja / að dansa | *abestea / dantzatzea* |
+| Að elda | *sukaldatzea* |
+| Að taka myndir | *argazkiak ateratzea* |
+| Að mála / að teikna | *margotzea / marraztea* |
+| Að ferðast | *bidaiatzea* |
+| Að sinna matjurtagarðinum | *baratzea zaintzea* |
+| Tölvuleikir | *bideo-jokoak* |
+| Að sauma / að prjóna | *jostea / puntua egitea* |
 
-## Að spyrja og sýna sig fram
+## Að spyrja og segja frá áhugamálum
 
 > ***Zer egitea gustatzen zaizu** denbora librean?* — Hvað finnst þér gaman að gera í frístundum?
 >
-> ***Zein da zure zaletasunik gogokoena**?* — Hvert er uppáhalds tómstundagaman þitt?
+> ***Zein da zure zaletasunik gogokoena**?* — Hvert er uppáhaldsáhugamálið þitt?
 >
-> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Læblegasta áhugamál mitt er að elda: hverja helgi reyni ég á nýju uppskrift.
+> *Nire zaletasunik gogokoena **sukaldatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Uppáhaldsáhugamálið mitt er að elda. Ég prófa nýja uppskrift um hverja helgi.
 
-## Þrjár byggingar, þrjár kjarnsýrur (fínt)
+## Að hafa gaman af, kunna eða vera að gera
 
-| Gerð | Dæmi | Það þũðir |
+| Gerð | Dæmi | Merking |
 |---|---|---|
-| **-tzea gustatzen zait** | *Margotzea gustatzen zait* | Mér líkar þetta (hobbí) |
-| **-tzen dakit** | *Margotzen dakit* | Ég veit hvernig ég skal gera það. |
-| **-tzen ari naiz** | *Margotzen ari naiz* | Ég er að gera það (nú) |
+| **-tzea gustatzen zait** | *Margotzea gustatzen zait* | Mér finnst gaman að gera það (áhugamál). |
+| **-tzen dakit** | *Margotzen dakit* | Ég kann að gera það (færni). |
+| **-tzen ari naiz** | *Margotzen ari naiz* | Ég er að gera það (núna). |
 
-> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — Ég kann ekki að prjóna en mig langar að læra. *gustatuko litzaidake* lína B1 — we're leaving it here as an appetizer.)
+> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — Ég kann ekki að prjóna en mig langar að læra. Þú lærir að nota *gustatuko litzaidake* á B1-stigi.
 
 ## Samtal
 

@@ -13,37 +13,37 @@ covers:
 exercises:
 - id: ex-neur-mc1
   type: multiple-choice
-  prompt: '"kilo epli" á baska er...'
+  prompt: Hvernig segirðu „eitt kíló af eplum“ á basknesku?
   options:
   - Sagar bat
   - Kilo bat sagar
   - Bat sagar kilo
   - Kiloa bat sagar
   answer: 1
-  explanation: 'Í baska er magn **fyrst** og vörunni er notað án greinar: *kilo bat sagar*.'
+  explanation: 'Á basknesku kemur magnið fyrst og varan er nefnd án greinis: *kilo bat sagar*.'
 - id: ex-neur-mc2
   type: multiple-choice
-  prompt: '"Tússíu egg" á baska er...'
+  prompt: Hvernig segirðu „tylft af eggjum“?
   options:
   - Arrautza dozena
   - Arrautza bat dozena
   - Dozena bat arrautza
   - Dozena arrautzak
   answer: 2
-  explanation: '" *Dozena bat* " fylgir sömu mynstri og *kilo bat*: magn + vöru án vara.'
+  explanation: '*Dozena bat* fylgir sama mynstri og *kilo bat*: fyrst magn og síðan vara án greinis.'
 - id: ex-neur-fb1
   type: fill-in-blank
-  prompt: '"Hálf kilo tómát" = kilo ___ tomate.'
+  prompt: „Hálft kíló af tómötum“ = kilo ___ tomate.
   answers:
   - erdi
-  explanation: '*Kilo erdi* — "half kilo". *Erdi* (half) fer AFT EINNINGU, öfugt af því hvernig það virkar á íslensku.'
+  explanation: '*Kilo erdi* merkir „hálft kíló“. *Erdi* („hálfur“) kemur á eftir mælieiningunni, öfugt við íslensku.'
 - id: ex-neur-fb2
   type: fill-in-blank
-  prompt: '"Meira" á baska (að biðja um aðeins meira í búðinni) = ___.'
+  prompt: „Meira“ á basknesku (þegar þú biður um meira í búðinni) = ___.
   answers:
   - gehiago
   - Gehiago
-  explanation: '*Gehiago* (meira) og *gutxiago* ( minna) eru tveir grundvallar samanburðarfyrirkomulagarnir til að stilla upp magn.'
+  explanation: '*Gehiago* merkir „meira“ og *gutxiago* merkir „minna“. Bæði orðin eru notuð þegar magn er borið saman.'
 - id: ex-neur-fc
   type: flashcards
   cards:
@@ -77,55 +77,55 @@ exercises:
     es: nóg
 ---
 
-Að vita hvernig á að biðja um ákveðnar magn er munurinn á "eppli" og "kilo epli".
+Það er munur á að biðja um eitt epli og að biðja um kíló af eplum. Á basknesku fylgir magn og vara reglulegu mynstri.
 
-## Grunnmyndin
+## Setningamynstrið
 
-> **MÁKNIG + VARK ( án vara)**
+> **MAGN + VARA (án greinis)**
 
-| Euskera | Íslenska |
+| Baskneska | Íslenska |
 |---|---|
-| *kilo bat sagar* | kilo af epli |
-| *bi kilo tomate* | 2 kíló af tómötum |
-| *kilo erdi piper* | hálf kilo af pipar |
-| *200 g txorizo* | 200 gr. af chorizo |
-| *litro bat ur* | litur af vatni |
-| *litro erdi esne* | hálf lítur mjólk |
-| *dozena bat arrautza* | tug eggja |
-| *pakete bat makarroi* | pakka af makaroní |
-| *botila bat ardo* | Flaska af víni |
-| *lata bat tomate* | tómátaskrú |
+| *kilo bat sagar* | eitt kíló af eplum |
+| *bi kilo tomate* | tvö kíló af tómötum |
+| *kilo erdi piper* | hálft kíló af paprikum |
+| *200 g txorizo* | 200 grömm af chorizo-pylsu |
+| *litro bat ur* | einn lítri af vatni |
+| *litro erdi esne* | hálfur lítri af mjólk |
+| *dozena bat arrautza* | tylft af eggjum |
+| *pakete bat makarroi* | einn pakki af makkarónum |
+| *botila bat ardo* | ein flaska af víni |
+| *lata bat tomate* | ein dós af tómötum |
 
-> **Aðsögn:** vörunni er sagt **án greinar** (*sagar*, ekki *sagarra*).
+> **Athugaðu:** vörunafnið er **án greinis** (*sagar* í stað *sagarra*).
 
-## Númer fyrst, vörur eftir
+## Talan kemur á undan vörunni
 
-Skilyrðið skiptir máli:
+Röðin skiptir máli:
 
-- *Bi kilo sagar* — 2 kíló epli (RÉKIR)
-- ~~ Sagar bi kilo ~~ — Þú segir það ekki svona
+- *Bi kilo sagar* — tvö kíló af eplum (rétt).
+- ~~Sagar bi kilo~~ — röng orðaröð.
 
-## Tölur
+## Áætlað magn
 
-| Euskera | Íslenska |
+| Baskneska | Íslenska |
 |---|---|
 | *gehiago* | meira |
 | *gutxiago* | minna |
 | *pixka bat* | svolítið |
 | *asko* | mikið |
-| *gutxi* | litla |
+| *gutxi* | lítið |
 | *nahikoa* | nóg |
 
-Týpísk dæmi í grænmetisverslunni:
+Algengar setningar í ávaxta- og grænmetisbúðinni:
 
-- *Gehiago, mesedez, * — Smá meira, vinsamlegast.
-- *Hori da, nahikoa da. * — Það er það, það er nóg.
-- *Gutxiago, mesedez. * — Lækra, vinsamlegast.
+- *Gehiago, mesedez.* — Aðeins meira, takk.
+- *Hori da, nahikoa da.* — Svona, þetta er nóg.
+- *Gutxiago, mesedez.* — Minna, takk.
 
-## Dæmifrásögn
+## Algengar setningar
 
-- *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — Gefðu mér kilo Eplur og tug egg, endilega.
-- *Litro bat esne hartuko dut.* — Ég skal taka lítur af mjólk.
-- *Bi botila ur, mesedez. * — Tvær flösur af vatni, vinsamlegast.
+- *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — Má ég fá kíló af eplum og tylft af eggjum?
+- *Litro bat esne hartuko dut.* — Ég tek einn lítra af mjólk.
+- *Bi botila ur, mesedez.* — Tvær flöskur af vatni, takk.
 
-> **Menningarmerki:** á markaði (azoka) og hefðbundnum markaðsskjöldum, allt er enn "við augun" vögt: þú biður um *kilo bat sagar* Og seljarinn stillir það í nákvæmlega þyngd. Það er algengt að heyra *pixka bat gehiago, mesedez* Þegar skalan hækkar.
+> **Menning.** Á mörkuðum (*azoka*) er enn algengt að áætla magnið áður en varan fer á vogina. Ef þú biður um *kilo bat sagar* bætir seljandinn við eða tekur úr þar til kílóið næst. Þú gætir heyrt *pixka bat gehiago, mesedez* („aðeins meira, takk“).

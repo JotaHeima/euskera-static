@@ -101,119 +101,119 @@ exercises:
     es: frakki
 ---
 
-Í A1 lærði þú grunnorðabókin fyrir **klæðing** og **heim **. Í A2 verðurðu stækkað í nánari svæði: ** stærðir, búningshús, viðbúnaður**, og **húsnæði sem félagslegur rými** (leigu, eigandi, hverfi, garð).
+Á A1-stigi lærðirðu algeng orð um **föt og heimili**. Hér bætast við stærðir, mátunarklefar og fylgihlutir, auk orðaforða um leigu, eignarhald og hverfið.
 
-## Föt: A2 orðasöfnun
+## Orðaforði um fatnað
 
 | Flokkur | Íslenska | Baskneska |
 |---|---|---|
 | Skyrtur | skyrta | *alkandora* |
-| | bolur | *kamiseta* |
-| | Póluskyrtu | *poloa* |
+| | stuttermabolur | *kamiseta* |
+| | pólóbolur | *poloa* |
 | Buxur | buxur | *galtzak* / *prakak* |
 | | gallabuxur | *bakeroak* |
-| | fótganga | *galtza estuak* |
-| Fötur og kjól | pils | *gona* |
+| | leggings / þröngar buxur | *galtza estuak* |
+| Pils og kjólar | pils | *gona* |
 | | kjóll | *soineko* |
-| Ytri umbúðir | peysu | *jertsea* |
-| | Lag | *txandala* |
+| Peysur og yfirhafnir | peysa | *jertsea* |
+| | íþróttagalli | *txandala* |
 | | jakki | *jaka* |
-| | frakki | *beroki(a)* |
-| | regnjakkicolor | *euri-jantzia* |
-| Fótaföt | skór | *zapatak* |
+| | frakki / kápa | *beroki(a)* |
+| | regnjakki | *euri-jantzia* |
+| Skófatnaður | skór | *zapatak* |
 | | stígvél | *botak* |
-| | Laumar | *zapatilak* |
-| | skór | *sandaliak* |
-| Aukahlutir | belti | *gerrikoa* |
+| | strigaskór | *zapatilak* |
+| | sandalar | *sandaliak* |
+| Fylgihlutir | belti | *gerrikoa* |
 | | bindi | *gorbata* |
 | | trefill | *bufanda / lepokoa* |
 | | hanskar | *eskularruak* |
 | | sokkar | *galtzerdiak* |
-| | hetta | *txapela* (Typískur beret) / *kapela* |
+| | húfa | *txapela* (hefðbundin baskahúfa) / *kapela* |
 
-## Í fatasköpunni.
+## Í fataverslun
 
 | Íslenska | Baskneska |
 |---|---|
-| Hefurðu stærri? | *Neurri **handiagorik** baduzu?* |
-| Lækri stærð, vinsamlegast. | *Neurri txikiago bat, mesedez* |
+| Áttu þetta í stærri stærð? | *Neurri **handiagorik** baduzu?* |
+| Einni stærð minni, takk | *Neurri txikiago bat, mesedez* |
 | Má ég máta þetta? | *Proba dezaket?* |
-| Skeldaherbergið | *Aldagela* |
+| Mátunarklefi | *Aldagela* |
 | Hvað kostar þetta? | *Zenbat balio du?* |
-| Hún er á útsölu | *Beherapenetan dago* |
-| Ég tek það. | *Hartu egingo dut* |
-| Ég er ekki vel í þessu. | *Ez zait ondo geratzen* |
-| Það er of þröngt | *Estu geratzen zait* |
-| Það er of laust. | *Lasai geratzen zait* |
+| Þetta er á útsölu | *Beherapenetan dago* |
+| Ég tek þetta | *Hartu egingo dut* |
+| Þetta fer mér ekki vel | *Ez zait ondo geratzen* |
+| Þetta er of þröngt á mig | *Estu geratzen zait* |
+| Þetta er of vítt á mig | *Lasai geratzen zait* |
 
-## Stærðir
+## Fatastærðir
 
 | Stærð | Baskneska |
 |---|---|
-| Lítið | *txikia (S)* |
+| Lítil | *txikia (S)* |
 | Miðlungs | *ertaina (M)* |
-| Stórt | *handia (L)* |
-| Stærð 38, 40, 42 | *38, 40, 42 neurriak* |
+| Stór | *handia (L)* |
+| Stærðir 38, 40 og 42 | *38, 40, 42 neurriak* |
 
-## Húsnæði: A2 orðasöfnun
+## Orðaforði um húsnæði
 
 | Íslenska | Baskneska |
 |---|---|
-| Hrífandi | *etxebizitza* |
+| Húsnæði | *etxebizitza* |
 | Íbúð | *pisua* |
-| Eina fjölskylduhús | *familia bakarreko etxea* |
-| FarmhouseCity in British Columbia Canada | *baserria* |
-| Gamli bærinn / hverfið | *alde zaharra / auzoa* |
-| Byggt | *eraikina* |
+| Einbýlishús | *familia bakarreko etxea* |
+| Bæjarhús / sveitabær | *baserria* |
+| Gamli bærinn / hverfi | *alde zaharra / auzoa* |
+| Húseign / bygging | *eraikina* |
 
-### Nýir hlutar
+### Fleiri hlutar hússins
 
 | Íslenska | Baskneska |
 |---|---|
-| Terracestar name | *terraza* |
-| BalconyCity in British Columbia Canada | *balkoia* |
-| Garðurinn | *lorategia* |
-| GarageCity name (optional, probably does not need a translation) | *garajea* |
-| Geymsluherbergi | *trastelekua* |
+| Verönd | *terraza* |
+| Svalir | *balkoia* |
+| Garður | *lorategia* |
+| Bílskúr | *garajea* |
+| Geymsla | *trastelekua* |
 | Lyfta | *igogailua* |
-| Entrance Hall | *atari* |
+| Inngangur / anddyri | *atari* |
 
-## Leigu / kaup
+## Að leigja eða kaupa
 
 | Íslenska | Baskneska |
 |---|---|
-| Það er fyrir leigu | *Alokairuan dago* |
-| Það er til sölu. | *Salgai dago* |
-| Ég vil leigja | *Alokatu nahi dut* |
+| Til leigu | *Alokairuan dago* |
+| Til sölu | *Salgai dago* |
+| Mig langar að leigja | *Alokatu nahi dut* |
 | Mig langar að kaupa | *Erosi nahi dut* |
 | Eigandi | *Jabea* |
-| Tenant | *Maizterra* |
-| Draga frá | *Kontratua* |
-| Greiðslur | *Fidantza* |
-| Leigu / mánaðarleg greiðsla | *Hileko alokairua* |
-| Samtök | *Komunitatea* |
+| Leigjandi | *Maizterra* |
+| Samningur | *Kontratua* |
+| Tryggingarfé | *Fidantza* |
+| Mánaðarleiga | *Hileko alokairua* |
+| Húsfélag | *Komunitatea* |
 | Nágrannar | *Bizilagunak* |
 
-## Lýsing á heimili
+## Að lýsa húsnæði
 
-| Eiginleikar | Baskneska |
+| Eiginleiki | Baskneska |
 |---|---|
-| Sunnyweather forecast | *Eguzkitsua* |
+| Sólríkt | *Eguzkitsua* |
 | Bjart | *Argitsua* |
-| Sparble | *Zabala* |
+| Rúmgott | *Zabala* |
 | Lítið | *Txikia* |
 | Gamalt | *Zaharra* |
-| Nýrnaflutningur | *Berriztatua* / *Berritua* |
-| Vel tengt | *Ondo komunikatua* |
-| Þögn | *Lasaia* |
-| Noisy | *Zaratatsua* |
-| Miðstöðvar | *Erdialdean dago* |
+| Endurnýjað | *Berriztatua* / *Berritua* |
+| Með góðum samgöngutengingum | *Ondo komunikatua* |
+| Rólegt | *Lasaia* |
+| Hávært | *Zaratatsua* |
+| Í miðbænum | *Erdialdean dago* |
 
-## Mini- text: íbúðar auglýsing
+## Stuttur texti um íbúð til leigu
 
 > *Donostiako alde zaharrean **etxebizitza** berria **alokairuan**. Hiru logela, sukalde berriztatua, egongela zabala eta bi komun. **Terraza** txiki bat **lorategira** ematen duena. Eraikinak **igogailua** dauka, eta auzoa oso **lasaia eta argitsua** da. Hileko alokairua: 1.100 euro. **Fidantza**: bi hilabete. Interesatuek deitu **jabeari**.*
 
-## Mini-Hræðasvið í versluninni
+## Stutt samtal í fataverslun
 
 > *— Egun on. **Galtza beltzak** behar ditut.*
 >
@@ -231,4 +231,4 @@ exercises:
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Menningarbréf:** Í mörgum Basque - bæjum er verslunin enn sterk.. *Dendari* og *bezeroa* (Viðskiptavini) er venjulega í nánu sambandi: spurningar eru beinar, það er ekki eins formlegt og þú getur samið um verð í litlum verslunum. *eskerrik asko* og *agur* when you leave — always.
+> **Menning:** Verslun í heimabyggð stendur enn sterk í mörgum bæjum í Baskalandi. Verslunarfólk (*dendari*) og viðskiptavinir (*bezeroa*) þekkjast oft vel. Fólk spyr beint og í smærri búðum má stundum semja um verð. Þegar þú ferð út geturðu sagt *eskerrik asko* og *agur*.

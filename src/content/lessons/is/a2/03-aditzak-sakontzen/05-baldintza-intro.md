@@ -27,7 +27,7 @@ exercises:
   - Ég á mikla peninga og kaupi hús
   - Ég mun eiga mikla peninga og kaupa hús
   - Ef ég ætti mikla peninga myndi ég kaupa hús
-  - Ef ég ætti mikla peninga keypti ég hús
+  - Þegar ég átti mikla peninga keypti ég hús
   answer: 2
   explanation: Þetta er óraunverulegt skilyrði. *Banu* merkir „ef ég ætti það“ og *erosiko nuke* „ég myndi kaupa“.
 - id: ex-a2-ad5-fb1
@@ -82,92 +82,92 @@ exercises:
     es: Ef við ættum
 ---
 
-The **Stencils** (*baldintza*) Í Baskneska eru nokkrar myndir. A2Við höldum okkur við **tveir mest gagnlegir**:
+Baskneska hefur nokkrar leiðir til að tjá skilyrði (*baldintza*). Á A2-stigi skoðum við tvær algengar gerðir:
 
-1. **Sannilegt ástand (líkleg framtíð):** * ef það rignar á morgun, ég ætla ekki að fara*.
-2. ** Óverulegur ástand (tilgátur):** *Ef ég hefði peninga myndi ég kaupa hús*.
+1. **Mögulegt skilyrði:** Ef það rignir á morgun fer ég ekki.
+2. **Hugsað skilyrði:** Ef ég ætti peninga myndi ég kaupa hús.
 
-Þessi lexía er **Inngangur**: nóg til að þekkja myndirnar og búa til einfaldar setningar. B1 Einingin mun renna dũpra inn í það.
+Hér lærirðu að þekkja myndirnar og nota þær í einföldum setningum. Á B1-stigi skoðum við þær nánar.
 
-## Tegund 1: alvarlegt ástand — *ba-* + nú þegar
+## Mögulegt skilyrði með *ba-* og nútíð
 
-Fyrir áætlunar um ** líklega framtíð ** eða nútíð, Basque notar fororð **ba-** á nútíma aðstoðar.
+Þegar skilyrðið getur ræst nú eða síðar tekur hjálparsögnin í nútíð forskeytið **ba-**.
 
-> **ba- + sem nú er aðstoðarmaður,.. + framtíð**
+> **ba- + hjálparsögn í nútíð, ... + framtíð**
 
 | Íslenska | Baskneska |
 |---|---|
-| Ef það rignar, fer ég ekki. | *Euria egiten **badu**, ez naiz joango* |
-| Ef þú hefur tíma, komdu. | *Astia **baduzu**, etorri* |
-| Ef þú vilt hringdu í mig. | *Nahi **baduzu**, deitu niri* |
-| Ef ég verð ríkur einhvern tíma.. | *Aberatsa **banaiz** noizbait...* |
+| Ef það rignir fer ég ekki | *Euria egiten **badu**, ez naiz joango* |
+| Ef þú hefur tíma skaltu koma | *Astia **baduzu**, etorri* |
+| Ef þú vilt skaltu hringja í mig | *Nahi **baduzu**, deitu niri* |
+| Ef ég verð ríkur einhvern tíma … | *Aberatsa **banaiz** noizbait...* |
 
-### Formið með *ba-* (present)
+### Nútíðarmyndir með *ba-*
 
-| Verb | Án ba- | Með ba- |
+| Sögn | Án *ba-* | Með *ba-* |
 |---|---|---|
-| *naiz* | Ég er | **banaiz** (Ef ég er) |
-| *zara* | ert þú | **bazara** (ef þú ert) |
+| *naiz* | ég er | **banaiz** (ef ég er) |
+| *zara* | þú ert | **bazara** (ef þú ert) |
 | *da* | er | **bada** (ef það er) |
-| *gara* | erum við | **bagara** (ef við erum) |
-| *dut* | Ég hef það. | **badut** ( ef ég á hana) |
-| *du* | er með hann | **badu** ( ef hann/hún hefur það) |
-| *dute* | hafa þau | **badute** ( ef þeir hafa það) |
+| *gara* | við erum | **bagara** (ef við erum) |
+| *dut* | ég hef það | **badut** (ef ég hef það) |
+| *du* | hann/hún hefur það | **badu** (ef hann/hún hefur það) |
+| *dute* | þau hafa það | **badute** (ef þau hafa það) |
 
-> **Careful!** *Ba-* hefur einnig staðfest notkun: *bai, badator* = "já, hann/hon er að koma". Samstæðingin er það sem misskilgreinar það: ef setningin hefur annað hluta ("..then.."), það er skilyrði.
+> **Athugaðu:** *Ba-* getur líka gefið til kynna játun. *Bai, badator* merkir „já, hann/hún er að koma“. Merkingin ræðst af samhenginu. Skilyrði fylgir yfirleitt afleiðing („þá …“).
 
-## Tegund 2: Óraunverulegt ástand — *banintz / banu*
+## Hugsað skilyrði með *banintz* og *banu*
 
-Fyrir óverulegar eða mjög ólíklegar álit ("ef ég væri..", "ef ég hefði.."), notar Baski sérstakar eyðublöð:
+Sérstakar sagnmyndir lýsa óraunhæfu eða ólíklegu skilyrði, eins og „ef ég væri …“ eða „ef ég ætti …“.
 
-### *izan* form í óraunverulegu skilyrðalagi
+### Myndir *izan* við hugsað skilyrði
 
 | Fornafn | Mynd | Íslenska |
 |---|---|---|
 | ni | **banintz** | ef ég væri |
-| zu | **bazina** | ef þú varst |
+| zu | **bazina** | ef þú værir |
 | hura | **balitz** | ef hann/hún/það væri |
 | gu | **bagina** | ef við værum |
-| zuek | **bazinete** | ef þú (pl.) var |
-| haiek | **balira** | ef þeir voru |
+| zuek | **bazinete** | ef þið væruð |
+| haiek | **balira** | ef þau væru |
 
-### *ukan* form í óraunverulegu skilyrðalagi
-
-| Fornafn | Mynd | Íslenska |
-|---|---|---|
-| nik | **banu** | Ef ég hefði það |
-| zuk | **bazenu** | ef þú hefur haft það |
-| hark | **balu** | ef hann/hún hafði það |
-| guk | **bagenu** | Ef við hefðum það |
-| haiek | **balute** | ef þeir höfðu það |
-
-> **Memorize þetta sex fyrst**: *banintz, balitz, banu, balu, bagenu, balute*. Þeir eru þeir sem birtast í einhverjum óverulegum skilyrðilegum setningu.
-
-## Áhrif: *-ko/-go + nuke / nintzateke*
-
-"Bull would buy / would go / would be" er myndað með **-ko/-go** ( sama merki og framtíð) + sérstakt aðstoðarbúnaður:
-
-### NOR-NORK Skilyrt ("Ég myndi [orð] það")
+### Myndir *ukan* við hugsað skilyrði
 
 | Fornafn | Mynd | Íslenska |
 |---|---|---|
-| nik | **nuke** | I would — it |
-| zuk | **zenuke** | you would — it |
-| hark | **luke** | Hann myndi |
-| guk | **genuke** | we would — it |
-| haiek | **lukete** | they would — it |
+| nik | **banu** | ef ég hefði það |
+| zuk | **bazenu** | ef þú hefðir það |
+| hark | **balu** | ef hann/hún hefði það |
+| guk | **bagenu** | ef við hefðum það |
+| haiek | **balute** | ef þau hefðu það |
 
-### NOR Skilyrt ("Ég myndi ◆", ómótanlegt)
+> Byrjaðu á að læra myndirnar *banintz, balitz, banu, balu, bagenu, balute*.
+
+## Afleiðingin með *-ko/-go* og *nuke* eða *nintzateke*
+
+Til að segja „myndi kaupa“, „myndi fara“ eða „væri“ notarðu **-ko/-go**, sömu endingar og í framtíð, með sérstakri hjálparsögn.
+
+### Afleiðing með NOR-NORK („ég myndi gera það“)
 
 | Fornafn | Mynd | Íslenska |
 |---|---|---|
-| ni | **nintzateke** | I would — |
-| zu | **zinateke** | you would — |
-| hura | **litzateke** | Hann/hún væri |
-| gu | **ginateke** | we would — |
-| haiek | **lirateke** | they would — |
+| nik | **nuke** | ég myndi gera það |
+| zuk | **zenuke** | þú myndir gera það |
+| hark | **luke** | hann/hún myndi gera það |
+| guk | **genuke** | við myndum gera það |
+| haiek | **lukete** | þau myndu gera það |
 
-## Fyrirmynd setning
+### Afleiðing með NOR („ég myndi fara“)
+
+| Fornafn | Mynd | Íslenska |
+|---|---|---|
+| ni | **nintzateke** | ég myndi fara / væri |
+| zu | **zinateke** | þú myndir fara / værir |
+| hura | **litzateke** | hann/hún myndi fara / væri |
+| gu | **ginateke** | við myndum fara / værum |
+| haiek | **lirateke** | þau myndu fara / væru |
+
+## Dæmi um skilyrði og afleiðingu
 
 > **baldintza + ondorioa**
 
@@ -175,33 +175,33 @@ Fyrir óverulegar eða mjög ólíklegar álit ("ef ég væri..", "ef ég hefði
 >
 > *Lurralde berri batean **bizi banintz**, beste hizkuntza bat **ikasiko nuke**.* — Ef ég byggi í nýju landi myndi ég læra annað tungumál.
 >
-> *Anboto hemen **balitz**, lasaiago **egongo ginateke**.* — Ef Anboto Við værum hér, við yrðum rólegri.
+> *Anboto hemen **balitz**, lasaiago **egongo ginateke**.* — Ef Anboto væri hér værum við rólegri.
 >
 > *Aberatsak **balira**, mundu osoa **bisitatuko lukete**.* — Ef þeir væru ríkir myndu þeir heimsækja allan heiminn.
 
-## Samanburður tveggja tegunda
+## Mögulegt og hugsað skilyrði
 
-| Tegund | "Ef" | "þá" |
+| Gerð | Skilyrði („ef“) | Afleiðing („þá“) |
 |---|---|---|
-| Real (líkleg framtíð) | *ba-* + nú þegar: *baduzu, bada* | Framtíðar: *-ko/-go + naiz/dut* (joango naiz, erosiko dut) |
-| Óveruleikinn (hugsögn) | *ba-* + skilyrði: *banu, balitz* | Stencils: *-ko/-go + nuke/nintzateke* |
+| Mögulegt | *ba-* + nútíð: *baduzu, bada* | Framtíð: *-ko/-go + naiz/dut* (joango naiz, erosiko dut) |
+| Hugsað | *ba-* + skilyrðismynd: *banu, balitz* | *-ko/-go + nuke/nintzateke* |
 
-## Samræmis dæmi
+## Dæmi til samanburðar
 
-- **Real:** *Astia **baduzu**, lagunduko **dizut**.* — Ef þú hefur tíma hjálpa ég þér.
-- **Óraunverulegt:** *Astia **bazenu**, lagunduko **zenidake**.* — Ef þú hefðir tíma myndirðu hjálpa mér.
+- **Mögulegt:** *Astia **baduzu**, lagunduko **dizut**.* — Ef þú hefur tíma hjálpa ég þér.
+- **Hugsað:** *Astia **bazenu**, lagunduko **zenidake**.* — Ef þú hefðir tíma myndirðu hjálpa mér.
 
-## Mjög gagnlegar set orðalag
+## Gagnleg orðasambönd
 
 | Íslenska | Baskneska |
 |---|---|
-| Viltu hafa..? | *Nahi **zenuke**…?* |
-| Mig langar.. | *Gustatuko **litzaidake**…* |
-| Það væri gaman.. | *Polita **litzateke**…* |
-| Ég myndi gleðilega fara. | *Gustura **joango nintzateke*** |
-| Ég myndi hugsa um það. | *Pentsatuko **nuke*** |
+| Myndirðu vilja …? | *Nahi **zenuke**…?* |
+| Mig langaði til að … / Mér þætti gaman að … | *Gustatuko **litzaidake**…* |
+| Það væri fallegt … | *Polita **litzateke**…* |
+| Ég myndi gjarnan fara | *Gustura **joango nintzateke*** |
+| Ég myndi hugsa málið | *Pentsatuko **nuke*** |
 
-## Mini-Viðræður
+## Stutt samtal
 
 > *— Olatz, **nahi zenuke** zinemara joan?*
 >
@@ -209,4 +209,4 @@ Fyrir óverulegar eða mjög ólíklegar álit ("ef ég væri..", "ef ég hefði
 >
 > *— Lasai. Bihar **etortzen bazara**, sarrera bat **erosiko dizut**.*
 
-> **Læsi athugasemd:** *baldintza* er einn af punktum þar sem A2 opnar dyrnar til B1. Á opinberum A2 stigi, það er nóg að ** viðurkenna það** og framleiða einföld setningar af tegundinni *banintz... -ko nuke*. Fullur samsetningu á skilyrði er umfært í B1.
+> **Ábending:** Á A2-stigi er nóg að þekkja *baldintza* og geta myndað einfaldar setningar eins og *banintz... -ko nuke*. Á B1-stigi lærirðu fleiri skilyrðismyndir.

@@ -13,36 +13,36 @@ covers:
 exercises:
 - id: ex-kont-mc1
   type: multiple-choice
-  prompt: Hvernig biðirðu um reikninginn?
+  prompt: Hvernig biðurðu um reikninginn?
   options:
   - Eskerrik asko
   - Kontua, mesedez
   - Zer da hau?
   - Bukatu dut
   answer: 1
-  explanation: '*Kontua, mesedez* er alþjóðleg leið til að biðja um reikninginn.'
+  explanation: '*Kontua, mesedez* er algeng og kurteis leið til að biðja um reikninginn.'
 - id: ex-kont-mc2
   type: multiple-choice
   prompt: '"Kobratuko al didazu?" þýðir...'
   options:
   - Hvað kostar þetta?
   - Má ég borga?
-  - Hefurðu gjald?
+  - Áttu skiptimynt?
   - Viltu meira?
   answer: 1
-  explanation: '* Kobratu * — til að taka á móti; *al* — spurninguþáttur; *didazu* — "(tu) mig/til mín".'
+  explanation: '*Kobratu* merkir „að innheimta“, *al* er spurnarögn og *didazu* vísar til þess sem tekur við greiðslunni (þú) og þess sem borgar (ég). Framtíðarmyndin gerir spurninguna kurteislega.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: '"Mætti ég borga með kortinu?" = Txartelaz ___ dezaket?'
+  prompt: „Má ég borga með korti?“ = Txartelaz ___ dezaket?
   answers:
   - ordain
-  explanation: '* Ordaindu * — til að greiða. *Ordain dezaket? * — "má ég borga?".'
+  explanation: '*Ordaindu* merkir „að borga“. *Ordain dezaket?* merkir „má ég borga?“'
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: '"Ég á ekki gjaldmiðil" = Ez ___ kanbiorik.'
+  prompt: „Ég á ekki skiptimynt“ = Ez ___ kanbiorik.
   answers:
   - daukat
-  explanation: '*Daukat* — "Ég hef" (frá * eduki * ). Með neikningu + óskiljanlegt hlut → *kanbio**rik***.'
+  explanation: '*Daukat* er mynd af *eduki* og merkir „ég hef“. Með neitun og óákveðnu andlagi fær *kanbio* endinguna *-rik*.'
 - id: ex-kont-fc
   type: flashcards
   cards:
@@ -59,11 +59,11 @@ exercises:
   - eu: Txartelaz ordain dezaket?
     es: Má ég borga með korti?
   - eu: dirua
-    es: reiðufé
+    es: peningar
   - eu: txartela
     es: kort
   - eu: kanbioa
-    es: afgangur (við greiðslu)
+    es: afgangur til baka
   - eu: Ez daukat kanbiorik
     es: Ég á ekki skiptimynt
   - eu: Tori!
@@ -72,63 +72,63 @@ exercises:
     es: Takk kærlega, maturinn var ljúffengur
 ---
 
-Endur máltíðarins hefur sitt eigið litla skrip: að biðja um reikninginn, borga og kveðja.
+Að máltíð lokinni biðurðu um reikninginn, borgar og kveður.
 
-## Ég bið um reikninginn
+## Að biðja um reikninginn
 
-Þrír leiðir, allir réttir:
+Þrjár algengar leiðir:
 
-| Euskera | Íslenska | Tón |
+| Baskneska | Íslenska | Málsnið |
 |---|---|---|
-| **Kontua, mesedez.** | Viltu fá reikninginn? | hlutlaus, skýr |
-| **Atera kontua, mesedez.** | Færðu mér reikninginn, snälla. | hlutlaus |
-| **Kobratuko al didazu?** | Má ég borga? | venjulegt (framtíðar) |
+| **Kontua, mesedez.** | Reikninginn, takk. | hlutlaust og skýrt |
+| **Atera kontua, mesedez.** | Viltu koma með reikninginn, takk? | hlutlaust |
+| **Kobratuko al didazu?** | Má ég borga? | kurteist (framtíðarmynd) |
 
-`Kobratuko al didazu?` er alltaf heyrð í óformlegum barum og veitingastaðum. *Al* er spurningu og *didazu* er "(tu til) mig" (NOR-NORI-NORK).
+Þú heyrir *Kobratuko al didazu?* oft á börum og óformlegum veitingastöðum. *Al* er spurnarögn og *didazu* er NOR-NORI-NORK-myndin fyrir „þú … mér“.
 
 ## Heildarverð
 
-- **Zenbat da dena?** — Hvað er allt?
-- **Hamabost euro eta hogei zentimo. ** — 15 evra og 20 sent.
+- **Zenbat da dena?** — Hvað kostar þetta allt saman?
+- **Hamabost euro eta hogei zentimo.** — Fimmtán evrur og tuttugu sent.
 
-## Greiðslur
+## Að borga
 
-| Euskera | Íslenska |
+| Baskneska | Íslenska |
 |---|---|
 | *Txartelaz ordain dezaket?* | Má ég borga með korti? |
-| *Eskudirutan ordainduko dut.* | Ég borga í peninga. |
-| *Tori!* | Hér er! |
-| *Hemen daukazu kanbioa.* | Hér er gjaldskiptið. |
-| *Ez daukat kanbiorik.* | Ég á ekki gjaldmiðil. |
+| *Eskudirutan ordainduko dut.* | Ég ætla að borga með reiðufé. |
+| *Tori!* | Gjörðu svo vel! (þegar þú réttir fram peningana) |
+| *Hemen daukazu kanbioa.* | Hér er afgangurinn. |
+| *Ez daukat kanbiorik.* | Ég á ekki skiptimynt. |
 
-> *Eskudiru* = "peningar í hendi" → peninga. *Txartel* = kort. *Kanbio* er lánorð og notað algengt.
+> *Eskudiru* merkir bókstaflega „peningar í hendi“, það er reiðufé. *Txartel* merkir „kort“. *Kanbio* er algengt tökuorð um afganginn sem er skilað við greiðslu.
 
-## Ráðlög
+## Þjórfé
 
-Í Baska landi, **Að fá fletta er ekki skylt.**Venjuleg venja er:
+Í Baskalandi er **ekki skylda að gefa þjórfé**. Venjan er þessi:
 
-- Í barum og í óformlegum máltíðum: látið lausir mynt af gjaldskiptunum (50 sent til 1 euro).
-- Í veitingastaðnum með hærri reikning: 1-2 evrur fyrir mann ef þú naut máltíðar.
-- Það er aldrei þörf á 10% sem finnst í öðrum löndum.
+- Á bar eða eftir óformlega máltíð má skilja eftir lausamynt úr afganginum (50 sent til ein evra).
+- Ef reikningurinn er hærri má skilja eftir eina til tvær evrur á mann ef þér líkaði maturinn.
+- Það er ekki ætlast til að þú gefir tíu prósent eins og venja er sums staðar.
 
-## Ég segi kveðju
+## Að kveðja
 
-- **Eskerrik asko, oso ondo zegoen!** Takk fyrir, það var gott!
-- **Zuri! Agur! ** — Þú ert velkomin! Farvæl!
-- **Hurrengora arte!** Sjáumst næst!
+- **Eskerrik asko, oso ondo zegoen!** — Takk kærlega, þetta var mjög gott!
+- **Zuri! Agur!** — Takk sömuleiðis! Bless!
+- **Hurrengora arte!** — Sjáumst næst!
 
-## Fullur mini-seðill
+## Samtal frá reikningi til kveðju
 
-> — *Aizu, kobratuko al didazu, mesedez? * (Fyrtum fyrirgefningu, get ég borgað, endilega?)
+> — *Aizu, kobratuko al didazu, mesedez?* — Afsakaðu, má ég borga?
 >
-> — *Bai, banoa. Hamazortzi euro eta berrogeita hamar zentimo. * (Já, ég kem. 18 evrar og 50 sent.)
+> — *Bai, banoa. Hamazortzi euro eta berrogeita hamar zentimo.* — Já, ég kem. Átján evrur og fimmtíu sent.
 >
-> — *Txartelaz ordain dezaket? * (Ég get borgað með kortinu?)
+> — *Txartelaz ordain dezaket?* — Má ég borga með korti?
 >
-> — *Bai, noski. * (Já, auðvitað.)
+> — *Bai, noski.* — Já, auðvitað.
 >
-> — *Eskerrik asko! Oso ondo zegoen. * (Þakka þér, það var gott.)
+> — *Eskerrik asko! Oso ondo zegoen.* — Takk kærlega! Þetta var mjög gott.
 >
-> — *Zuri! Agur! * (Hvafnið velkomna!
+> — *Zuri! Agur!* — Takk sömuleiðis! Bless!
 
-> **Menningarmerki:** að láta afskipti af kaffi sem smá tippi fyrir þjóninn er nokkuð algeng gest í baskneska barum, sérstaklega ef þú dvelur lengi til að spjalla. Það er ekki búist við, en það er þakkað.
+> **Menning.** Á börum í Baskalandi skilur fólk stundum eftir smámyntina sem það fær til baka þegar það borgar fyrir kaffið, sérstaklega ef það situr lengi og spjallar. Þjónninn kann að meta það, en ætlast ekki til þess.

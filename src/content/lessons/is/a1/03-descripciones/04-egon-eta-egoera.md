@@ -13,33 +13,33 @@ covers:
 exercises:
 - id: ex-egon-mc1
   type: multiple-choice
-  prompt: Hver er forminn af "egon" fyrir "ég"?
+  prompt: Hvaða mynd hefur „egon“ með „ég“?
   options:
   - naiz
   - nago
   - dut
   - daude
   answer: 1
-  explanation: '*nago* = "Ég er". Verkið *egon* hefur sína eigin samsetningu, öðruvísi en *izan*.'
+  explanation: '*Nago* merkir „ég er“. Sögnin *egon* beygist öðruvísi en *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
-  prompt: Þú vilt segja "ég er þreyttur". Hver er náttúruleg mynd?
+  prompt: Hvernig segirðu „Ég er þreytt eða þreyttur“?
   options:
   - Ni nekatua naiz
   - Ni nekatuta nago
   - Ni nekatuan nago
   - Ni nekatua dut
   answer: 1
-  explanation: Til tímabundins ástands ("í dag er ég þreyttur") nota *egon* + *nekatuta* ( án síðustu `-a` ).
+  explanation: Um tímabundið ástand er notað *nekatuta* með *egon*. Þá bætist enginn `-a`-greinir við.
 - id: ex-egon-fb1
   type: fill-in-blank
-  prompt: Maialen pozik ___. (Maialen er ánægður)
+  prompt: Maialen pozik ___. (Maialen er ánægð.)
   answers:
   - dago
-  explanation: '*dago* = "er" (þriðja manneskja).'
+  explanation: '*Dago* merkir „er“ í þriðju persónu.'
 - id: ex-egon-fb2
   type: fill-in-blank
-  prompt: Gu nekatuta ___. (Við erum þreyttir)
+  prompt: Gu nekatuta ___. (Við erum þreytt.)
   answers:
   - gaude
   explanation: '*gaude* = "Við erum".'
@@ -75,7 +75,7 @@ exercises:
   - eu: ondo
     es: vel
   - eu: gaizki
-    es: vondur
+    es: illa
   - eu: Nola zaude?
     es: Hvernig hefurðu það?
   - eu: Zer moduz zaude?
@@ -101,65 +101,65 @@ exercises:
     es: rólegur (núna)
 ---
 
-In Basque there are two verbs where English uses just one. You already know **izan**("to be" for qualities). Now it's time for**egon**, which translates as "to be" when we talk about **temporary states**: how someone is today, right now, at this moment.
+Í íslensku notum við sögnina „að vera“ bæði til að lýsa eiginleikum og ástandi. Í basknesku hefurðu þegar kynnst **izan** til að lýsa eiginleikum. Nú lærirðu **egon**, sem lýsir **tímabundnu ástandi**, til dæmis líðan einhvers í dag eða einmitt núna.
 
-## Paradigma egon
+## Beyging *egon*
 
-| Símæli | Egon | Íslenska |
+| Fornafn | Egon | Íslenska |
 |---|---|---|
 | ni | **nago** | Ég er |
-| hi | **hago** | Þú ert (óformlegur, við notum það ekki í A1) |
+| hi | **hago** | þú ert (óformlegt, kemur ekki fyrir í A1-æfingum) |
 | zu | **zaude** | þú ert |
 | hura | **dago** | hann/hún er |
 | gu | **gaude** | við erum |
 | zuek | **zaudete** | þið eruð |
 | haiek | **daude** | þeir/þær/þau eru |
 
-> Athugið að þið hafið séð nokkur af þessum eyðublöðum: í *zer moduz? * er eðlilegt svar *ondo nago* ("Ég er vel"). Endingar líka á þeim sem eru í *izan* (*-zu* / *-zue* / *-de* ) en ræturinn er annar (`nag-`, `daud-`).
+> Svarið *ondo nago* („ég hef það gott“) við *zer moduz?* er dæmi um *egon*. Sumar endingarnar líkjast endingum *izan*, svo sem *-zu*, *-zue* og *-de*. Stofnarnir eru aðrir, til dæmis `nag-` og `daud-`.
 
-## Týpískir staðir: engin loks -a
+## Algengt ástand — án `-a`
 
-Stórfelld fæl: þegar eignaorð fer með **egon**, þá tekur það **ekki** taka síðustu `-a`:
+Með **egon** bætist enginn `-a`-greinir við lýsingarorðið.
 
-- **Izan** (stöðugt gæði): * Ég er glaður * → *Ni alai**a** naiz. * (með `-a`)
-- **Egon** (tímalegur staður): * Ég er hamingjusamur í dag * → *Ni pozik nago. * ( án `-a`)
+- **Izan** (eiginleiki) — *Ni alai**a** naiz.* (Ég er glaðlyndur.)
+- **Egon** (líðan núna) — *Ni pozik nago.* (Ég er glöð eða glaður.)
 
-| Þjóð | Íslenska |
+| Ástand | Íslenska |
 |---|---|
 | *pozik* | glaður |
 | *triste* | dapur |
 | *nekatuta* | þreyttur |
 | *haserre* | reiður |
-| *lasai* | rólegur (í þessari stundu) |
-| *urduri* | Dæmilega nervös (nú) |
+| *lasai* | rólegur (núna) |
+| *urduri* | taugaspenntur (núna) |
 | *gaixorik* | veikur |
 | *ondo* | vel |
-| *gaizki* | illa / illa |
+| *gaizki* | illa |
 
-> Sumir þeirra enda á `-ik` (*pozik*, *gaixorik* ) eða `-ta` (*nekatuta*, *ezkonduta* ); aðrir eru viðgerðir (*ondo*, *gaizki* ); aðrir eru einfaldlega óbreytt orð (*haserre*, *triste* ). Enginn af þeim tekur `-a` sem er einkenni til eignaorðanna með *izan*.
+> Sum orð enda á `-ik` (*pozik*, *gaixorik*) eða `-ta` (*nekatuta*, *ezkonduta*). Önnur eru atviksorð (*ondo*, *gaizki*) eða óbreytt orð (*haserre*, *triste*). Lýsingarorðin með *izan* fá hins vegar greininn `-a`.
 
-## Týpísk orðalag
+## Algengar setningar
 
-- *Ni pozik **nago**.* Ég er hamingjusöm.
-- *Maialen triste **dago**.* — Maialen er sorglegt.
+- *Ni pozik **nago**.* — Ég er glöð eða glaður.
+- *Maialen triste **dago**.* — Maialen er döpur.
 - *Zu nekatuta **zaude**?* — Ertu þreytt?
-- *Gu haserre **gaude**. * — Við erum reið.
+- *Gu haserre **gaude**.* — Við erum reið.
 - *Haiek gaixorik **daude**.* — Þeir eru veikir.
 
-## Spurning um ástandi einhvers
+## Að spyrja um líðan
 
-- **Nola zaude?** Hvernig gengur þér?
-- **Zer moduz? ** — Hvernig gengur?
-- **Ondo, eskerrik asko. Eta zu?** -Hvernig er?
-- **Nekatuta nago.** Ég er þreytt.
-- **Pixka bat gaixorik nago.** Ég er svolítið veikur.
+- **Nola zaude?** — Hvernig hefurðu það?
+- **Zer moduz?** — Hvað segirðu gott? (óformlegt)
+- **Ondo, eskerrik asko. Eta zu?** — Gott, takk fyrir. En þú?
+- **Nekatuta nago.** — Ég er þreytt eða þreyttur.
+- **Pixka bat gaixorik nago.** — Mér líður svolítið illa.
 
-## Egon einnig staðfestir
+## Að segja hvar eitthvað er með *egon*
 
-Fyrir utan ríki, **egon**er notað til að segja** þar sem ** einhver eða eitthvað er:
+Með **egon** segirðu líka **hvar** manneskja eða hlutur er.
 
-- *Etxean nago. * — Ég er heima.
+- *Etxean nago.* — Ég er heima.
 - *Maialen lanean dago.* — Maialen er í vinnunni.
-- *Liburuak mahaian daude.* Bækurnar eru á borðinu.
+- *Liburuak mahaian daude.* — Bækurnar eru á borðinu.
 
-> Þetta á furðulega hátt yfirlagast *izan*: *Ni ikaslea naiz* ("ég er nemandi" = starfsgrein, gæði), en *Ni ikastetxean nago* ("ég er í skóla" = staðsetningu). Í næsta námskeiðum munum við sjá þær í andstæðum.
+> *Ni ikaslea naiz* merkir „ég er nemandi“ og segir hvað þú gerir. *Ni ikastetxean nago* merkir „ég er í skólanum“ og segir hvar þú ert. Í næstu kennslustund berðu saman *izan* og *egon*.

@@ -35,24 +35,24 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" kemur frá *ogi* (brauð); eftirliðinn *-degi* þýðir "staður þar sem það er...".'
+  explanation: '*Okindegia* er dregið af *ogi* („brauð“). Endingin *-degi* merkir „staður þar sem eitthvað er að finna“.'
 - id: ex-dendak-mc2
   type: multiple-choice
-  prompt: Ef þú vilt kaupa * legatza * í hvaða búð ertu að fara?
+  prompt: Þú ætlar að kaupa *legatza* (lýsing). Í hvaða búð ferðu?
   options:
   - Harategira
   - Okindegira
   - Arrandegira
   - Fruta-dendara
   answer: 2
-  explanation: '*Arrandegia* kemur frá *arrain* (fiskur). Eftirfylgni *-ra* gefur til kynna áfangastað: "Ég er að fara til fiskverslunar".'
+  explanation: '*Arrandegia* er dregið af *arrain* („fiskur“). Endingin *-ra* táknar áfangastað: „ég fer í fiskbúðina“.'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: Slagsmálið = ___ (fullur orð, einangreint með greini).
+  prompt: „Kjötbúðin“ = ___ (allt orðið í eintölu með greini).
   answers:
   - harategia
   - Harategia
-  explanation: Frá *haragi* (kjöti) + *-tegi* (staður, afbrigði af *-degi*) + *-a* (greinin).
+  explanation: Orðið er myndað úr *haragi* („kjöt“), endingunni *-tegi* (afbrigði af *-degi*) og greininum *-a*.
 - id: ex-dendak-fc
   type: flashcards
   cards:
@@ -86,30 +86,30 @@ exercises:
     es: bókabúð
 ---
 
-Þegar þú ferð í verslun í Euskal Herria hefur hverja vöru yfirleitt sína eigin sérstöku búð, sérstaklega í borgum og hverfum.
+Í Baskalandi eru sérverslanir fyrir ýmsar vörur, einkum í smábæjum og hverfum. Ef þú kannt nöfnin ratarðu betur og skilur hvað stendur á skiltunum.
 
 ## Matvöruverslanir
 
 | Baskneska | Íslenska | Hvað er selt |
 |---|---|---|
-| *harategia* | kjötbúð | haragia (kjöti) |
+| *harategia* | kjötbúð | haragia (kjöt) |
 | *okindegia* | bakarí | ogia (brauð) |
 | *arrandegia* | fiskbúð | arraina (fiskur) |
 | *fruta-denda* | grænmetis- og ávaxtabúð | frutak, barazkiak |
 | *supermerkatua* | stórmarkaður | Allt |
-| *hipermerkatua* | risaverslun | stórverslanir |
-| *azoka* / *plaza* | markaður / rúm | ýmsar stólur |
+| *hipermerkatua* | risaverslun | mikið úrval undir einu þaki |
+| *azoka* / *plaza* | markaður / torg | ýmsir sölubásar |
 
-## Högruðu vísbendingin: *-degi*
+## Endingin *-degi*
 
-Margir verslunar nöfn enda á **-degi**, gamall eftirfylgjur sem þýðir "staður þar sem:
+Mörg verslunarheiti enda á **-degi**, gamalli endingu sem merkir „staður þar sem eitthvað er að finna“:
 
-- *ogi* (brauð) → **okindegia** (bakar)
-- *haragi* (kjötið) → **harategia** (sjútthús)
-- *arrain* (fiskur) → **arrandegia** (fiskverslunar)
-- *gozo* (sæta) → **gozotegia** (bakkaverkstæði)
+- *ogi* (brauð) → **okindegia** (bakarí)
+- *haragi* (kjöt) → **harategia** (kjötbúð)
+- *arrain* (fiskur) → **arrandegia** (fiskbúð)
+- *gozo* (sætt) → **gozotegia** (kökubúð)
 
-> Þegar þú uppgötvar *-degi* mynstrið, geturðu þekkt aðrar verslanir jafnvel þótt þú hafir ekki séð þær áður.
+> Ef þú þekkir endinguna *-degi* geturðu áttað þig á því hvað er selt í búð, jafnvel þótt þú hafir aldrei séð heitið áður.
 
 ## Aðrir gagnlegir staðir
 
@@ -120,12 +120,12 @@ Margir verslunar nöfn enda á **-degi**, gamall eftirfylgjur sem þýðir "sta�
 | *postetxea* | pósthús |
 | *tabako-denda* | tóbaksverslun |
 
-## Ég segi hvert þú ert að fara.
+## Að segja hvert þú ferð
 
-Til að fara í verslun skaltu nota **NORA**-hólfið með eftirfylgni `-ra` (sæti til áfangastaðar):
+Þegar þú segir í hvaða búð þú ætlar notarðu stefnufallið **NORA** og endinguna *-ra*:
 
-- *Okindegi**ra** noa. * — Ég ætla í bakkann.
-- *Harategi**ra** joango naiz.* Ég ætla í húsnæðisbúðina.
-- *Fruta-denda**ra** joaten naiz astero.* Ég fer í grænmetisversluninni í viku.
+- *Okindegi**ra** noa.* — Ég fer í bakaríið.
+- *Harategi**ra** joango naiz.* — Ég ætla í kjötbúðina.
+- *Fruta-denda**ra** joaten naiz astero.* — Ég fer í ávaxtabúðina í hverri viku.
 
-> **Menningarmerki:** Margir fjölskyldur gera enn verslanir sínar aðskilin: fisk í nágrenninu *arrandegia*, brauð á *okindegia*"Það er algengt að heyra"*okindegira noa*"eins og venjulegur orð.
+> **Menning.** Margar fjölskyldur kaupa fisk í hverfisfiskbúðinni (*arrandegia*) og brauð í bakaríinu (*okindegia*), en annað í stórmarkaðinum. Þú heyrir því oft *okindegira noa* („ég fer í bakaríið“).

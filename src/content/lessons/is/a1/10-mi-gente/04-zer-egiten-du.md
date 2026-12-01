@@ -21,29 +21,29 @@ exercises:
   - Ospitala lan egiten du
   - Ospitalean lan egin du
   answer: 0
-  explanation: '" Ospitalean " = á sjúkrahúsinu (lokativ -ean), "lan egiten du " = hann/hún vinnur (3rd person).'
+  explanation: '*Ospitalean* merkir „á sjúkrahúsinu“ (staðarendingin *-ean*). *Lan egiten du* merkir „hann eða hún vinnur“ (þriðja persóna).'
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Hann býr í Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '"Bizi da" = hann/hún lifir (orðskonar: "er að lifa"). Fyrir fyrsta manneskjuna væri það "bizi naiz".'
+  explanation: '*Bizi da* merkir „hann eða hún býr“. Í fyrstu persónu segirðu *bizi naiz* („ég bý“).'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: '"Bera euskaltegian lan egiten du" — Hvaða atvinnu hentar best?'
+  prompt: „Bera euskaltegian lan egiten du“ — hvaða starf er líklegast?
   options:
   - sukaldaria
   - irakaslea
   - mekanikaria
   - zerbitzaria
   answer: 1
-  explanation: Ef þeir vinna á euskaltegi, þá eru þeir líklega kennari (irakaslea).
+  explanation: Sá sem vinnur í baskneskuskóla (*euskaltegi*) er líklega kennari (*irakaslea*).
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Hann er 40 ára = Berrogei urte ___.
   answers:
   - ditu
-  explanation: '" Ditu " = hann/hún hefur (3rd person, plural object — years are counted in the plural).'
+  explanation: „Ditu“ merkir „hann eða hún á“ í þriðju persónu með andlag í fleirtölu. Árin eru hér í fleirtölu.
 - id: ex-10-04-fc
   type: flashcards
   cards:
@@ -66,11 +66,11 @@ exercises:
   - eu: Iruñean bizi da
     es: Hann/hún býr í Pamplona
   - eu: Hogeita hamar urte ditu
-    es: Hann/hún er þrítug/ur
+    es: Hann eða hún er 30 ára
   - eu: Ezkonduta dago
-    es: Hann/hún er gift/ur
+    es: Hún er gift / hann er giftur
   - eu: Ezkongabea da
-    es: Hann/hún er ógift/ur
+    es: Hún er ógift / hann er ógiftur
   - eu: Bi seme-alaba ditu
     es: Hann/hún á tvö börn
   - eu: Bakarrik bizi da
@@ -79,71 +79,71 @@ exercises:
     es: Hann/hún býr með vinum sínum
 ---
 
-Once you know how to introduce someone (*Hau X da*), the next natural step is to **tell what that person does**: where they live, where they work, how old they are, and what their day-to-day life is like. All the conjugation is in the **third person**, so that's what we'll practice here.
+Þú kannt nú að kynna fólk með *Hau X da*. Næst lærirðu að segja hvar manneskjan býr og vinnur, hvað hún er gömul og hvernig venjulegur dagur hennar lítur út. Hér æfirðu sagnir í **þriðju persónu**.
 
 ## Spurningarnar
 
 | Spurning | Íslenska |
 |---|---|
 | *Non bizi da?* | Hvar býr hann/hún? |
-| *Norekin bizi da?* | Hver býr hjá honum? |
-| *Zenbat urte ditu?* | Hversu gamall er hann? |
-| *Zer da bera?* / *Zer egiten du?* | Hvað er hann/hún? |
+| *Norekin bizi da?* | Með hverjum býr viðkomandi? |
+| *Zenbat urte ditu?* | Hvað er viðkomandi gamall? |
+| *Zer da bera?* / *Zer egiten du?* | Hvað er viðkomandi? / Hvað gerir viðkomandi? |
 | *Non egiten du lan?* | Hvar vinnur hann/hún? |
-| *Ezkonduta dago?* | Er hann giftur? |
+| *Ezkonduta dago?* | Er viðkomandi giftur? |
 
-## Svarið fyrir lögun
+## Myndun svara
 
-Sameinaðu það sem þú hefur lært. Stjórnstaða er: **fyrirvara + viðbót + virkju**.
+Settu saman **frumlag, viðbætur og sögn**:
 
-| Umfjöllun | Dæmi fyrirmynd |
+| Efni | Dæmi |
 |---|---|
-| Íbúð | *Bera **Iruñean bizi da**. * — Hann býr í Pamplona. |
-| Samfélag | *Bera **bikotekidearekin bizi da**. * — Hann/hún býr með félagi sínum. |
-| Aldur | *Bera**k hogeita hamar urte ditu**. * — Hann/hún er 30 ára gamall. |
-| Starfsgreinar | *Bera **medikua da**. * — Hann/hún er læknir. |
-| Starf | *Bera**k ospitalean lan egiten du**. * — Hann vinnur á sjúkrahúsi. |
+| Búseta | *Bera **Iruñean bizi da**.* — Hann býr í Pamplona. |
+| Heimilisfélagar | *Bera **bikotekidearekin bizi da**.* — Viðkomandi býr með maka sínum. |
+| Aldur | *Bera**k hogeita hamar urte ditu**.* — Viðkomandi er 30 ára. |
+| Starfsheiti | *Bera **medikua da**.* — Viðkomandi er læknir. |
+| Vinnustaður | *Bera**k ospitalean lan egiten du**.* — Hann vinnur á sjúkrahúsi. |
 
-## Staðsetning `-(e)an` fyrir vinnustaðinn
+## Staðarendingin `-(e)an` um vinnustaðinn
 
-Þú þekkir nú þegar eftirfylgni **`-(e)an`** ("in/at") frá einingunni á hverfum og búsetu. Hér notar þú það til að segja hvar einhver vinnur.
+Þú þekkir staðarendinguna **-(e)an** („í“ eða „á“) úr kaflanum um heimilið og hverfið. Hér notarðu hana til að segja hvar einhver vinnur.
 
 | Staður | Sagt er |
 |---|---|
-| ospitala (sjúkrahúsi) | *ospitale**an** lan egiten du* |
-| eskola (skóla) | *eskola**n** lan egiten du* |
+| ospitala (sjúkrahús) | *ospitale**an** lan egiten du* |
+| eskola (skóli) | *eskola**n** lan egiten du* |
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (skrifstofa) | *bulego**an** lan egiten du* |
-| denda (verslunarstöð) | *denda**n** lan egiten du* |
-| euskaltegia (Baskspránakademía) | *euskaltegi**an** lan egiten du* |
+| denda (búð) | *denda**n** lan egiten du* |
+| euskaltegia (baskneskuskóli) | *euskaltegi**an** lan egiten du* |
 | etxean (heima) | *etxean lan egiten du* |
 
-> Munið: ef orðið endar með lífrænu `-a` (tabern**a** ), þá er það áfram → *tabernan*. Ef það endar með samhljómsorð (Madril ), þá leggur þú inn `-e-` → *Madrilen*.
+> Ef *-a* er hluti af stofni orðsins, eins og í *tabern**a***, helst það: *tabernan*. Ef orðið endar á samhljóða, eins og *Madril*, kemur *-e-* á milli: *Madrilen*.
 
-## Starfsgrein + staður = heildarsýn
+## Starf og vinnustaður
 
-Með því að sameina starf og staðsetningu er það sem gerir lýsinguna þína um nágranninn fullgild:
+Með því að nefna bæði starfið og vinnustaðinn verður lýsingin skýrari:
 
-> *Bera **erizaina**da, eta**ospitalean lan egiten du**. **Iruñean bizi da, bikotekidearekin**, eta **bi seme-alaba ditu**.*
+> *Bera **erizaina** da, eta **ospitalean lan egiten du**. **Iruñean bizi da, bikotekidearekin**, eta **bi seme-alaba ditu**.*
 
-> *Hau Maialen da. Bera **kazetaria**da,**egunkari batean lan egiten du**. **Bilbokoa da, baina orain Donostian bizi da**.*
+> *Hau Maialen da. Bera **kazetaria** da, **egunkari batean lan egiten du**. **Bilbokoa da, baina orain Donostian bizi da**.*
 
-## Hjúskaparsamband (notalegt orðasafn)
+## Orðaforði um hjúskaparstöðu
 
-| Euskera | Íslenska |
+| Baskneska | Íslenska |
 |---|---|
-| *ezkonduta dago* | hann/hún er gift/ur |
-| *ezkongabea da* | hann/hún er ógift/ur |
-| *banatuta dago* | hann/hún er aðskilinn |
-| *dibortziatuta dago* | hann/hún er skilt |
-| *alargun da* | hann/hún er ekkja |
+| *ezkonduta dago* | hún er gift / hann er giftur |
+| *ezkongabea da* | hún er ógift / hann er ógiftur |
+| *banatuta dago* | þau eru skilin að borði og sæng |
+| *dibortziatuta dago* | hjónabandinu er lokið með skilnaði |
+| *alargun da* | hún er ekkja / hann er ekkill |
 
-## Einföld venjuleg
+## Einfaldar daglegar venjur
 
-Til að lýsa því sem einhver gerir venjulega, skoðaðu **`-tzen` + du** mynstur sem þú hefur séð þegar fyrir heimilisverki:
+Notaðu mynstrið **-tzen + du** um venjubundnar athafnir, eins og þegar þú lýstir heimilisstörfum:
 
-- *Goizean **lana hasten du** zortzietan. * — Hann/hún byrjar að vinna klukkan átta.
-- *Eguerdian **etxean bazkaltzen du**. * — Um hádegi borðar hann/hún hádeginu heima.
-- *Arratsaldean **kirola egiten du**. * — Á síðdegis er hann/hún íþróttamenn.
+- *Goizean **lana hasten du** zortzietan.* — Viðkomandi byrjar að vinna klukkan átta.
+- *Eguerdian **etxean bazkaltzen du**.* — Viðkomandi borðar hádegismat heima.
+- *Arratsaldean **kirola egiten du**.* — Eftir hádegi stundar viðkomandi íþróttir.
 
-> Fyrir A1 eru einstakar setningar nóg, þú þarft ekki að hlekka saman allan daginn. Ef þú getur sagt þrjú greið hluti um nágrann, þá ertu þegar að kynna þau vel.
+> Á A1 duga stakar setningar. Þrjár skýrar upplýsingar um nágranna geta myndað góða kynningu.

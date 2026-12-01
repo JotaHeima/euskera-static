@@ -5,7 +5,7 @@ code: 03-kirolak
 unit: 09-natura-kirola-aisia
 level: a2
 order: 3
-title: Kirolak — íþróttir á boltavellinum og við ármynnið
+title: Kirolak — íþróttir í Baskalandi
 estimatedMinutes: 13
 covers:
 - a2-sports
@@ -14,22 +14,22 @@ exercises:
   type: multiple-choice
   prompt: „Partida irabazi dugu!“ Hvernig fór leikurinn?
   options:
-  - Þú tapaðir
-  - Þú gerðir jafntefli
-  - Þú vannst
-  - Því hefur verið aflýst
+  - Við töpuðum
+  - Við gerðum jafntefli
+  - Við unnum
+  - Leiknum var aflýst
   answer: 2
   explanation: '*Irabazi* merkir „að vinna“, *galdu* merkir „að tapa“ og *berdindu* merkir „að gera jafntefli“.'
 - id: ex-a2-na3-mc2
   type: multiple-choice
-  prompt: Hvaða íþrótt er stunduð á *frontoi*-vellinum?
+  prompt: Hvaða íþrótt er leikin á *frontoia*?
   options:
   - Igeriketa
   - Pilota
   - Txirrindularitza
   - Arrauna
   answer: 1
-  explanation: '*Pilota*, baskneskur boltaleikur, er spilaður á *frontoia*. Hin svörin eru sund, hjólreiðar og róður.'
+  explanation: '*Pilota* er baskneskur boltaleikur sem fer fram á sérgerðum velli (*frontoia*). Hin svörin eru sund, hjólreiðar og róður.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
   prompt: Ég æfi tvisvar í viku = astean bitan ___ egiten dut.
@@ -56,9 +56,9 @@ exercises:
   - eu: txirrindularitza
     es: hjólreiðar
   - eu: korrika egin
-    es: hlaup
+    es: að hlaupa
   - eu: pilota
-    es: baskneskur pelota-boltaleikur
+    es: baskneski boltaleikurinn pilota
   - eu: arrauna
     es: róður
   - eu: mendi-ibilia
@@ -77,11 +77,11 @@ exercises:
   type: match-pairs
   pairs:
   - eu: frontoia
-    es: pelota-boltaleikur
+    es: baskneski boltaleikurinn pilota
   - eu: igerilekua
     es: sund
   - eu: itsasoa
-    es: róður (á trainera-bátum)
+    es: kappróður á trainera-bátum
   - eu: errepidea
     es: hjólreiðar
   - eu: zelaia
@@ -90,51 +90,51 @@ exercises:
     es: fjallgöngur
 ---
 
-Önnur stopp í einingunni: **íþróttir** — the ones you do and the ones you watch. And in the Basque Country, that includes sports you won't see anywhere else in the world.
+Hér fjöllum við um **íþróttir**, bæði þær sem þú stundar og þær sem þú horfir á. Í Baskalandi eru stundaðar íþróttir sem þú sérð hvergi annars staðar.
 
-## Íþróttir allan tímann
+## Algengar íþróttir
 
 | Íslenska | Baskneska |
 |---|---|
-| Sportið | *kirola* |
-| Ruðningur | *futbola* |
-| BasketballCity name (optional, probably does not need a translation) | *saskibaloia* |
+| Íþróttin | *kirola* |
+| Fótbolti | *futbola* |
+| Körfubolti | *saskibaloia* |
 | Sund | *igeriketa* |
-| Cycling | *txirrindularitza* |
-| Keyrandi | *korrika egin* |
-| HikingCity in Ontario Canada | *mendi-ibilia* |
-| Íþróttahúsinu | *gimnasioa* |
+| Hjólreiðar | *txirrindularitza* |
+| Að hlaupa | *korrika egin* |
+| Fjallgöngur | *mendi-ibilia* |
+| Líkamsræktarstöðin | *gimnasioa* |
 
-## Þeir sem búa á svæðinu
+## Baskneskar íþróttir
 
-| Sportið | Hvað er þetta? |
+| Íþrótt | Lýsing |
 |---|---|
-| *pilota* | Baska pelota í *frontoia* |
-| *arrauna* | rowing — the *traineras* og Flag La Concha |
-| *herri kirolak* | sveitaíþróttir: *aizkora* (exp), *harri-jasotzea* (stein), *soka-tira* |
+| *pilota* | Baskneskur boltaleikur sem er spilaður á sérgerðum velli (*frontoia*). |
+| *arrauna* | Kappróður á *traineras*, meðal annars í keppninni um La Concha-fánann. |
+| *herri kirolak* | Hefðbundnar sveitaíþróttir á borð við axarhögg (*aizkora*), steinlyftur (*harri-jasotzea*) og reiptog (*soka-tira*). |
 
-> *Herriko frontoian **pilota partida** dago larunbatean.* — Á laugardaginn er sala í forsvari bæjarins.
+> *Herriko frontoian **pilota partida** dago larunbatean.* — Á laugardaginn er keppt í *pilota* á vellinum í bænum.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — Í september horfum við á regaturnar: komum og hrósum fyrir trainera bæjarins okkar!
+> *Irailean **estropadak** ikusten ditugu: gure herriko traineroa animatzera!* — Í september horfum við á róðrarkeppnina og hvetjum róðrarlið bæjarins!
 
-## Æfingar: Verfin
+## Sagnir um íþróttir
 
-> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Ég æfi tvisvar í viku og á sunnudögum.
+> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Ég stunda íþróttir. Ég æfi tvisvar í viku og hleyp á sunnudögum.
 >
-> ***Igeri badakizu**?* — Kanntu að synda? *jakin*: *igeri dakit*, *dantzan dakit*…)
+> ***Igeri badakizu**?* — Kanntu að synda? Með *jakin* geturðu sagt hvað þú kannt, til dæmis *igeri dakit* (ég kann að synda) eða *dantzan dakit* (ég kann að dansa).
 >
 > *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — Þegar ég var ungur spilaði ég fótbolta en núna horfi ég bara á.
 
-## Samsvörun
+## Leikurinn
 
 | Íslenska | Baskneska |
 |---|---|
 | Liðið | *taldea* |
-| Samsvörun | *partida* |
-| Að vinna / tapa / jafnast | *irabazi / galdu / berdindu* |
+| Leikurinn | *partida* |
+| Að vinna / tapa / gera jafntefli | *irabazi / galdu / berdindu* |
 | Niðurstaðan | *emaitza* |
 | Að skora mark | *gola sartu* |
-| Úti á akrinum | *zelaia* |
+| Völlurinn | *zelaia* |
 
 > *— Ikusi zenuen atzoko partida? **Zenbat** bukatu zen?*
 >
@@ -144,7 +144,7 @@ exercises:
 >
 > *— Bai, igandean. **Zelaira joango gara**? Sarrera nire kontu!*
 
-## Samsíða: skrá sig í eitthvað
+## Samtal um að skrá sig í íþrótt
 
 > *— Kirol pixka bat egin nahi dut, baina gimnasioa **aspergarria** iruditzen zait.*
 >

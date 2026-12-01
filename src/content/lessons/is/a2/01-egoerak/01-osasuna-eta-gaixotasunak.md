@@ -97,76 +97,76 @@ exercises:
     es: apótek
 ---
 
-A2 opnar dyrnar fyrir að tala um hvernig þér líður líkamlega: þegar þú ert veikur, hvað er sársaukafullt og hvað læknirinn hefur mælt fyrir. Grunnbyggingin sem þú þekkir nú þegar frá A1 (*mina daukat*) er stækkað með ákveðnum orðabókum, heilbrigðisstarfsfólki og samræðum við ráðgjöf.
+Á A2-stigi lærirðu að lýsa því hvernig þér líður, hvar þig verkjar og hvaða fyrirmæli læknirinn gaf þér. Við byggjum á því sem þú lærðir á A1-stigi (*mina daukat*) og bætum við orðaforða um einkenni og heilbrigðisþjónustu og dæmum um samtöl við lækni.
 
-## Hvernig á að segja "ég er veikur"
+## Að segja frá veikindum
 
-Í Baskneska eru tvær algengar leiðir:
+Á basknesku eru eftirfarandi orðasambönd algeng:
 
-- **Gaixorik nago.** — Ég er veikur. *egon*)
-- **Ez nago ondo.** — Ég er ekki vel.
-- **Min hartu dut.** — Ég hef sárt mér.
-- **Gaixotu egin naiz.** — Ég hef veikst, *naiz*).
+- **Gaixorik nago.** — Ég er veik(ur). (Tímabundið ástand, með *egon*.)
+- **Ez nago ondo.** — Mér líður illa.
+- **Min hartu dut.** — Ég hef meitt mig.
+- **Gaixotu egin naiz.** — Ég hef veikst. (Áhrifslaus sögn með *naiz*.)
 
-> **Grammar minnismiði:** *gaixorik* tekur viðskeytið -**rik** (fylki), eins og *pozik* (glaður), *nekatuta*, *triste*. Mundu: fylki = *egon*.
+> **Málfræði:** *gaixorik* endar á -**rik** og lýsir ástandi, rétt eins og *pozik* (glaður), *nekatuta* og *triste*. Notaðu *egon* þegar þú lýsir svona ástandi.
 
-## Symptoms — the universal formula X **daukat**
+## Einkenni með *X daukat*
 
-Eins og í A1, einkenni eru byggð með *eduki* (ef þú ert með:
+Líkt og á A1-stigi lýsum við flestum einkennum með *eduki* („að hafa“ eða „að vera með“):
 
 | Íslenska | Baskneska |
 |---|---|
 | Ég er með hita | *Sukarra **daukat*** |
 | Ég er með hósta | *Eztula **daukat*** |
-| Ég er kvefaður | *Katarroa **daukat*** |
+| Ég er með kvef | *Katarroa **daukat*** |
 | Ég er með flensu | *Gripea **daukat*** |
 | Mig svimar | *Zorabiatuta nago* |
 | Mér er óglatt | *Goragalea **daukat*** |
 
 ## Verkir: *mina*
 
-**Pain** er nafnorð á basknesku (*mina*) og það er sameinað við líkamshluta í **NONGO (-ko)**, sem virkar sem fylgi til að tilgreina "hvaða sársauka":
+**Verkur** er nafnorð á basknesku (*mina*). Til að tilgreina staðsetningu hans fær heiti líkamshlutans **NONGO-endinguna -ko**.
 
-> ** líkamsdeild + -ko + mina + daukat**
+> **líkamshluti + -ko + mina + daukat**
 
 | Íslenska | Baskneska |
 |---|---|
 | Ég er með höfuðverk. | *Buruko mina daukat* |
-| Ég er með hálsverk. | *Eztarriko mina daukat* |
+| Ég er með verk í hálsinum. | *Eztarriko mina daukat* |
 | Ég er með magaverk. | *Sabeleko mina daukat* |
 | Ég er með tannverk. | *Hortzeko mina daukat* |
 | Ég er með bakverk. | *Bizkarreko mina daukat* |
-| Ég finn fyrir fótunum. | *Oinetako mina daukat* |
+| Mér er illt í fótunum. | *Oinetako mina daukat* |
 
-Annað mjög algengt form, sérstaklega þegar eitthvað er að sárt "nú í stund":
+Önnur algeng leið, sérstaklega þegar þú finnur fyrir verknum í augnablikinu:
 
-- *Buruak min ematen dit.* — Höfuðverk.
+- *Buruak min ematen dit.* — Mér er illt í höfðinu.
 
-## Á læknastovninum.
+## Hjá lækninum
 
 | Íslenska | Baskneska |
 |---|---|
-| Hvað er að? | *Zer duzu?* / *Zer gertatzen zaizu?* |
+| Hvað amar að þér? / Hvað er að? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Síðan hvenær? | *Noiztik?* |
 | Er þetta sárt? | *Min ematen dizu?* |
 | Taktu eina töflu á átta klukkustunda fresti | *Hartu pilula bat zortzi orduro* |
-| Hvíld | *Hartu atseden* |
+| Hvíldu þig | *Hartu atseden* |
 | Komdu aftur eftir viku | *Itzuli astebete barru* |
 
-## Starfsmenn og staðir
+## Heilbrigðisstarfsfólk og stofnanir
 
-| Staður / persóna | Baskneska |
+| Staður eða starfsheiti | Baskneska |
 |---|---|
-| Heilsumiðstöð | *anbulatorioa* |
+| Heilsugæslustöð | *anbulatorioa* |
 | Sjúkrahús | *ospitalea* |
-| Neyðarherbergi | *larrialdiak* |
-| Fjölskylduræknir / Landlæknir | *familia-medikua* |
+| Bráðamóttaka | *larrialdiak* |
+| Heimilislæknir | *familia-medikua* |
 | Hjúkrunarfræðingur | *erizaina* |
 | Lyfjafræðingur | *botikaria* |
-| Lyfjafræði | *botika* / *farmazia* |
-| Staðsetning | *aurretiazko hitzordua* |
+| Apótek | *botika* / *farmazia* |
+| Fyrirfram bókaður tími | *aurretiazko hitzordua* |
 
-## Mini-Viðræður
+## Stutt samtal
 
 > *— Egun on. **Zer duzu**?*
 >
@@ -178,4 +178,4 @@ Annað mjög algengt form, sérstaklega þegar eitthvað er að sárt "nú í st
 >
 > *— Ondo. **Hartu** pilula hauek **zortzi orduro**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
-> **Kultúrleg viðmerking:** í Baskalandi, lyfjafræðingurinn *"botikaria"* () er ennþá í mörgum litlum bæjum sá fyrsti sem fá ráðgjöf vegna smávegis mála: forkæla, insektbítna, sveiflunar. Lyfjastofan virkar sem sía áður en farið er til fjölskyldulæknis.
+> **Menning:** Í mörgum smábæjum í Baskalandi er algengt að leita fyrst til lyfjafræðingsins (*botikaria*) vegna vægra einkenna, til dæmis kvefs, skordýrabits eða svima. Í apótekinu er hægt að fá ráð áður en leitað er til heimilislæknis.

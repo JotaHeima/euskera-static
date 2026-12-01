@@ -15,7 +15,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: bakarrik
-    es: ein/n
+    es: ein / einn
   - eu: lagunarekin
     es: með vini
   - eu: gurasoekin
@@ -28,30 +28,30 @@ exercises:
     es: með meðleigjendum
 - id: ex-09-04-mc1
   type: multiple-choice
-  prompt: Eftirfylgni -rekin (samfélag) þýðir...
+  prompt: Hvað merkir félagsfallsendingin `-rekin`?
   options:
-  - til að
+  - í átt að
   - frá
   - með
-  - án þess að
+  - án
   answer: 2
-  explanation: '"-rekin" vísar til félags: "lagunarekin" = "með vinum".'
+  explanation: Endingin `-rekin` merkir „með“ þegar talað er um félagsskap. *Lagunarekin* merkir „með vininum“.
 - id: ex-09-04-fb1
   type: fill-in-blank
-  prompt: Ég bý hjá foreldrum mínum. Gurasoe___ bizi naiz.
+  prompt: Ég bý með foreldrum mínum = Gurasoe___ bizi naiz.
   answers:
   - kin
-  explanation: 'Í fjölmenni er eftirfylgni " -ekin": guraso + -ekin = gurasoekin (með foreldrum).'
+  explanation: Endingin í fleirtölu er `-ekin`. *Guraso* + *-ekin* verður að *gurasoekin* („með foreldrunum“).
 - id: ex-09-04-mc2
   type: multiple-choice
   prompt: '"Bikotekidearekin bizi naiz" þýðir...'
   options:
   - Ég bý ein/einn
-  - Ég bý hjá félagi mínum
-  - Ég bý hjá íbúðarfélagi
-  - Ég bý hjá bróður mínum
+  - Ég bý með maka mínum
+  - Ég bý með meðleigjanda
+  - Ég bý með bróður mínum
   answer: 1
-  explanation: '"Bikotekide" = félagi (orðabirgðandi: "aðili parsins"). -arekin "með félagi".'
+  explanation: '*Bikotekide* merkir „maki“ (bókstaflega „annar aðili parsins“). Með endingunni `-arekin` verður merkingin „með makanum“.'
 - id: ex-09-04-fc
   type: flashcards
   cards:
@@ -85,57 +85,57 @@ exercises:
     es: Ég á íbúðina
 ---
 
-Eitt af grundvallarspurnunum til að kynnast einhverjum er **Norekin bizi zara?**"Hver býrðu með?" Svarið er eftirfarandi.**`-(r)ekin`**, kallað **félagslega**, sem er "með" félagsorð á baska.
+Þegar þú ert að kynnast einhverjum geturðu spurt **Norekin bizi zara?** („Með hverjum býrðu?“). Í svarinu notarðu félagsfallsendinguna **`-(r)ekin`**, sem merkir „með“ þegar talað er um félagsskap.
 
-## `-rekin` eftirfylgni
+## Endingin `-rekin`
 
-Hún er bætt við nafnorðinu sem hefur þegar grein sína:
+Í eintölu bætirðu endingunni við nafnorðið með greininum.
 
-| Hlutfall | + -(r)ekin | Merking |
+| Eintala | + -(r)ekin | Merking |
 |---|---|---|
-| laguna (vinurinn) | **lagunarekin** | með vinum |
-| ama (móðir) | **amarekin** | með móður sinni |
-| anaia (bróðirinn) | **anaiarekin** | með bróðurinn |
+| laguna (vinurinn) | **lagunarekin** | með vininum |
+| ama (móðirin) | **amarekin** | með móðurinni |
+| anaia (bróðirinn) | **anaiarekin** | með bróðurnum |
 | txakurra (hundurinn) | **txakurrarekin** | með hundinum |
-| bikotekidea (aðili) | **bikotekidearekin** | með félagi |
+| bikotekidea (makinn) | **bikotekidearekin** | með makanum |
 
-> Með eigin nafnorð og með *bat*, **-(e)kin** er bætt beint, án greinar: *Miren + ekin → Mirenekin* (með Miren), *lagun batekin* (með vinum).
+> Með sérnöfnum og *bat* bætist **-(e)kin** beint við án greinis: *Miren + ekin → Mirenekin* (með Miren), *lagun batekin* (með vini).
 
 ## Fleirtala
 
 | Fleirtala | + -ekin | Merking |
 |---|---|---|
-| gurasoak (foreldrar) | **gurasoekin** | með foreldrum |
-| lagunak (vinirnir) | **lagunekin** | með vinum |
-| pisukideak (flatmates) | **pisukideekin** | með íbúðarfélaga |
-| seme-alabak (barnið) | **seme-alabekin** | með börnum |
+| gurasoak (foreldrarnir) | **gurasoekin** | með foreldrunum |
+| lagunak (vinirnir) | **lagunekin** | með vinunum |
+| pisukideak (meðleigjendurnir) | **pisukideekin** | með meðleigjendunum |
+| seme-alabak (börnin) | **seme-alabekin** | með börnunum |
 
-## Að búa einn
+## Að búa ein eða einn
 
-Ef þú býrð einn, þarftu ekki að nota `-rekin`:
+Þegar þú býrð ein eða einn notarðu *bakarrik* og sleppir endingunni `-rekin`.
 
-- **Bakarrik bizi naiz.** Ég bý einn.
-- **Bakarrik bizi naiz, baina katu batekin.** Ég bý einn en með kött.
+- **Bakarrik bizi naiz.** — Ég bý ein / einn.
+- **Bakarrik bizi naiz, baina katu batekin.** — Ég bý ein / einn, en er með kött.
 
-## Algengustu íbúðaráætlun
+## Algengar búsetuaðstæður
 
 | Aðstæður | Hvernig á að segja það |
 |---|---|
-| Eina | *Bakarrik bizi naiz.* |
+| Ein / einn | *Bakarrik bizi naiz.* |
 | Með foreldrum | *Gurasoekin bizi naiz.* |
-| Með félagi | *Bikotekidearekin bizi naiz.* |
-| Með eiginmanni / konu | *Senarrarekin / Emaztearekin bizi naiz.* |
-| Með íbúðarfélaga | *Pisukideekin bizi naiz.* |
+| Með maka | *Bikotekidearekin bizi naiz.* |
+| Með eiginmanni / eiginkonu | *Senarrarekin / Emaztearekin bizi naiz.* |
+| Með meðleigjendum | *Pisukideekin bizi naiz.* |
 | Með börnum | *Seme-alabekin bizi naiz.* |
 | Með vini / vinum | *Lagun batekin / Lagunekin bizi naiz.* |
 
-## Leigu eða eignarhald
+## Leiga eða eign
 
-- **Alokairuan bizi naiz. ** — Ég leigji.
-- **Nire pisua da.** Þetta er mín eigin íbúð.
-- **Errenta gora doa. ** — Leigubæturnar hækka. * (samræðileg) *
+- **Alokairuan bizi naiz.** — Ég bý á leigu.
+- **Nire pisua da.** — Ég á íbúðina.
+- **Errenta gora doa.** — Húsaleigan hækkar. *(í daglegu tali)*
 
-## Dæmi um samtal
+## Stutt samtal
 
 > — *Kaixo Maialen! Norekin bizi zara?*
 >
@@ -145,4 +145,4 @@ Ef þú býrð einn, þarftu ekki að nota `-rekin`:
 >
 > — *Ez, txikia. Hiru logela ditu.*
 
-> **Athugasemdir:** *bikotekide* er nútímalegt og hlutlaus orð, sem gildir bæði fyrir gift og ógift pör, hvort sem þau eru heteroseksulegir eða samkynhneigðir. **senarra**og**emaztea** er enn notað.
+> **Athugasemd.** *Bikotekide* er nútímalegt og hlutlaust orð um maka sem má nota um bæði gift og ógift pör, óháð kyni eða kynhneigð. Orðin **senarra** („eiginmaður“) og **emaztea** („eiginkona“) eru enn í notkun.

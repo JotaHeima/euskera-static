@@ -16,7 +16,7 @@ exercises:
   options:
   - Tónleikarnir byrja seint
   - Miðarnir eru uppseldir
-  - Þau hafa lækkað verðið
+  - Verðið hefur lækkað
   - Ferðinni hefur verið aflýst
   answer: 1
   explanation: '*Agortu* merkir „að seljast upp“ eða „að klárast“. *Sarrerak agortu dira* merkir „miðarnir eru uppseldir“.'
@@ -35,13 +35,13 @@ exercises:
   prompt: Ég keypti tvo miða á tónleikana = kontzerturako bi ___ erosi ditut.
   answers:
   - sarrera
-  explanation: '*Sarrera* merkir „miði“ og getur líka merkt „inngangur“. Kontzertu**rako** merkir „á tónleikana“.'
+  explanation: '*Sarrera* merkir „miði“ og getur líka merkt „inngangur“. Viðskeytið í kontzertu**rako** gefur til kynna fyrir hvað miðarnir eru ætlaðir. Hér er átt við miða á tónleikana.'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: Klukkan hvað byrjar sýningin? = zer ordutan ___ da emanaldia?
   answers:
   - hasten
-  explanation: '*Hasi* (að byrja) verður *hasten da* í nútíð. *Emanaldia* merkir „sýning“.'
+  explanation: '*Hasi* merkir „að byrja“. *Hasten da* er nútíðarmyndin þegar átt er við það sem gerist reglulega. *Emanaldia* merkir „sýning“.'
 - id: ex-a2-na5-fc
   type: flashcards
   cards:
@@ -79,7 +79,7 @@ exercises:
   - eu: kontzertua
     es: lifandi tónlist
   - eu: antzokia
-    es: til að sjá leikritið
+    es: til að sjá leikrit
   - eu: museoa
     es: það eru sýningar
   - eu: azoka
@@ -90,21 +90,21 @@ exercises:
     es: til að eyða síðdeginu með börnunum
 ---
 
-Lok einingar: **borgarsiðir** — concerts, theater, museums and fairs. Everything comes together here: making plans (unit 06), (eintök) 06), líkar og vill ekki (forkennslu) og peningarnir fyrir miða (A1). A2 er farin að hljóma eins og raunveruleikinn.
+Við ljúkum námseiningunni með **afþreyingu í bænum**, til dæmis tónleikum, leiksýningum, söfnum og mörkuðum. Hér nýtist það sem þú hefur lært um að gera áætlanir og mæla þér mót (námseining 06), segja frá því sem þér finnst gaman (fyrri kennslustund) og greiða fyrir miða (A1).
 
-## Matseðilinn um helgina
+## Hvað er í boði um helgina?
 
 | Íslenska | Baskneska |
 |---|---|
-| Tónleikarnir. | *kontzertua* |
+| Tónleikarnir | *kontzertua* |
 | Leikhúsið (bygging) | *antzokia* |
-| Leikurinn | *antzezlana* |
-| Geislin | *zinema* |
+| Leikritið | *antzezlana* |
+| Bíóið | *zinema* |
 | Safnið | *museoa* |
 | Sýningin | *erakusketa* |
 | Hátíðin | *jaialdia* |
-| Markaðurinn / messan | *azoka* |
-| Garðurinn | *parkea* |
+| Markaðurinn / kaupstefnan | *azoka* |
+| Almenningsgarðurinn | *parkea* |
 
 ## Miðarnir
 
@@ -112,18 +112,18 @@ Lok einingar: **borgarsiðir** — concerts, theater, museums and fairs. Everyth
 |---|---|
 | Miðinn | *sarrera* |
 | Að kaupa miða | *sarrerak erosi* |
-| Laust | *doan* |
-| Seld út | *agortuta* |
-| Sýningin / sýningurinn | *emanaldia* |
-| Lögin / línan | *ilara* |
+| Ókeypis | *doan* |
+| Uppselt | *agortuta* |
+| Sýningin | *emanaldia* |
+| Biðröðin | *ilara* |
 
-> *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Ég hef keypt miða til tónleika.
+> *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Ég keypti miða á tónleikana, þá síðustu! Það var næstum uppselt.
 >
-> *Museoa **doan da** asteazken arratsaldetan.* — Safnið er ókeypis á miðvikudögum.
+> *Museoa **doan da** asteazken arratsaldetan.* — Ókeypis er inn á safnið síðdegis á miðvikudögum.
 >
-> ***Zer ordutan hasten da** emanaldia?* — Hvenær hefst sũningin?
+> ***Zer ordutan hasten da** emanaldia?* — Klukkan hvað hefst sýningin?
 
-## Áætlunin (allir saman)
+## Að leggja til hvað eigi að gera
 
 > *— Aizu, **zer egingo dugu** larunbatean?*
 >
@@ -135,12 +135,12 @@ Lok einingar: **borgarsiðir** — concerts, theater, museums and fairs. Everyth
 >
 > *— Zortzietan. **Zazpietan geratuko gara**, zerbait afaltzeko.*
 
-## Að segja hvernig gekk (síðar + álit)
+## Að segja hvernig gekk (þátíð og skoðun)
 
-> *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — Tónleikarnir voru ótrúlegir, tveir og hálfur tími, fólk að dansa frá upphafi, yndislegt andrúmsloft.
+> *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — Tónleikarnir voru frábærir. Þeir stóðu í tvo og hálfan tíma og fólk dansaði frá upphafi. Það var yndisleg stemning.
 >
-> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — Leikurinn var góður en of langur. *-egi* Viðskeyti, alltaf áreiðanlegt.)
+> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — Leikritið var gott en of langt, heilir þrír tímar! Hér kemur viðskeytið *-egi* aftur að gagni.
 >
-> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — Á hátíðinni keyptum við ost, brauð og síder, það var þess virði.
+> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — Á markaðnum keyptum við ost, brauð og eplasíder. Það var þess virði.
 
-> **Athugasemd:** Menningarmál Basque hefur sín eigin orð.: *gaztetxea* ("félagslegur klúbbur" fyrir ódũra tónleika), *bertso-saioa* (a hluti af *bertsolaris*), *herriko jaiak*… Og sú stærsta *Azoka* af öllu: **Durangoko Azoka**, the Basque book and record fair in December — an annual pilgrimage for the Basque-speaking reader.
+> **Menning.** Í basknesku menningarlífi kemur ýmis orðaforði fyrir. *Gaztetxea* er félagsmiðstöð sem ungt fólk rekur sjálft og býður oft upp á ódýra tónleika. Á *bertso-saioa* heyrirðu *bertsolaris* spinna vísur og *herriko jaiak* eru bæjarhátíðir. Stærsta kaupstefnan, **Durangoko Azoka**, er haldin í desember. Þar kemur baskneskumælandi fólk saman til að skoða bækur og hljómplötur.

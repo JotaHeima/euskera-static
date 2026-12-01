@@ -22,38 +22,38 @@ exercises:
   - Auzoan tabernan dago?
   - Auzoan tabernara dago?
   answer: 1
-  explanation: '"Bada(go )" lýsir tilvist og "tabernarik" er deildarmerkið "-rik", sem er einkenni fyrirspurnir og nefningar um tilvist.'
+  explanation: „Bada(go)“ segir að eitthvað sé til staðar. „Tabernarik“ hefur deilifallsendinguna „-rik“, sem kemur fyrir í spurningum og neitun um tilvist.
 - id: ex-bd-mc2
   type: multiple-choice
   prompt: '"Ez dago supermerkaturik" þýðir...'
   options:
   - Ég er ekki í stórversluninni.
-  - Það er ekki í búðinni.
-  - Það er engin stórverslun
+  - Stórmarkaðurinn er ekki á staðnum
+  - Það er enginn stórmarkaður
   - Ég ætla í verslunina.
   answer: 2
-  explanation: '"Ez dago + X-rik" = "það er engin X". Spjaldtækni -rik er notað með óskildu nafnorð í neikningar.'
+  explanation: „Ez dago + X-rik“ merkir „það er ekkert X“. Deilifallsendingin „-rik“ kemur á óákveðið nafnorð í neitun.
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: Já, það er = Bai, ___.
   answers:
   - badago
-  explanation: '"Badago" er samsetningu af "bai dago": típískt jáfandi svar við "ba al dago...?".'
+  explanation: „Badago“ er algengt játandi svar við „Ba al dago…?“
 - id: ex-bd-fb2
   type: fill-in-blank
-  prompt: 'Neikning: Hér er engin bakkerja. Hemen ez dago okindegi___.'
+  prompt: Hér er ekkert bakarí = Hemen ez dago okindegi___.
   answers:
   - rik
 - id: ex-bd-mc3
   type: multiple-choice
-  prompt: 'Mikil munur á " dago " og " badago " er:'
+  prompt: Hver er munurinn á „dago“ og „badago“?
   options:
-  - dago = er; badago = er það? eða Já, það er
-  - Það er engin munur
-  - dago er núverandi, badago er liðinn.
-  - badago er bara fleirting
+  - dago = er á staðnum / badago = er til staðar
+  - Orðin merkja það sama
+  - dago er nútíð og badago er þátíð
+  - badago er eingöngu fleirtölumynd
   answer: 0
-  explanation: '"Dago" er hlutlaus form fyrir "það er". "Bada(go )" bætir við þunni á því að það sé til staðar/"er til", venjulega í spurningum (Ba al dago?) og játtar svörum (Bai, badago ).'
+  explanation: „Dago“ er notað um staðsetningu. „Ba“ gefur til kynna tilvist, eins og í „Ba al dago?“ og játandi svarinu „Bai, badago“.
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -92,67 +92,67 @@ exercises:
     es: Hvar er barinn?
 ---
 
-Here there are two different ideas: **to exist**("is there a pharmacy in the neighborhood?") and**to be located** ("the pharmacy is on Main Street"). Basque distinguishes these two things very clearly, and it's something worth getting down early on.
+Á basknesku er skýr munur á því að spyrja hvort eitthvað **sé til staðar** („Er apótek í hverfinu?“) og því að segja **hvar það er** („Apótekið er við aðalgötuna“).
 
-## Að vera til vs. að vera
+## Að vera til staðar og að gefa upp staðsetningu
 
-| Hugmynd | Mönn á baska | Dæmi |
+| Merking | Setningamynstur | Dæmi |
 |---|---|---|
-| **Til að vera**("það er/er") |**bada(go ) ** + nafnorð í deildinni | *Auzoan **badago** tabernarik?* — Er það bar í nágrenninu? |
-| **Til að vera**(stað) | sérstakt nafnorð + staður +**dago** | *Taberna kalean **dago***. — bar Hann er á götunni. |
+| **Að vera til staðar** | **bada(go)** + nafnorð í deilifalli | *Auzoan **badago** tabernarik?* — Er nokkur bar í hverfinu? |
+| **Að vera á tilteknum stað** | tiltekið nafnorð + staður + **dago** | *Taberna kalean **dago***. — Barinn er við götuna. |
 
-Þegar þú spyrð hvort eitthvað **sé til** (ekki hvar það er, en * ef * er til einn), notaðu mynstrið með **bada(go ) **.
+Notaðu **bada(go)** þegar þú spyrð hvort eitthvað sé til staðar.
 
-## Spurningin: Ba al dago...?
+## Spurt með Ba al dago...?
 
 Báðar gerðir eru algengar:
 
-- **Ba al dago + X-rik? ** — staðalforma (með fyrirspurnartölunni *al*).
-- **Bada(go) + X-rik? ** — daglegt form, án *al*.
+- **Ba al dago + X-rik?** — venjuleg mynd með spurnarögninni *al*.
+- **Bada(go) + X-rik?** — algeng mynd í talmáli, án *al*.
 
-Dæmi um:
+Hér eru þrjár dæmaspurningar.
 
-- ***Ba al dago* botikarik herrian?** Er lyfjabúð í bænum?
-- ***Badago* supermerkaturik auzoan?** Er einhver stórverslun í nágrenninu?
-- ***Ba al dago* komun publikorik?** — Eru opinberar baðherbergi?
+- ***Ba al dago* botikarik herrian?** — Er apótek í bænum?
+- ***Badago* supermerkaturik auzoan?** — Er stórmarkaður í hverfinu?
+- ***Ba al dago* komun publikorik?** — Eru almenningssalerni í nágrenninu?
 
-## Já, það er já
+## Játandi svar
 
-Til að svara **"já, það er"**, svarar þú með samruna **bai, badago**:
+Til að svara játandi notarðu *bai* og **badago** eða **badaude**.
 
-- **Bai, badago. ** — Já, það er (ein).
-- **Bai, badaude. ** — Já, það eru (fjölmörg).
+- **Bai, badago.** — Já, það er til (eitt).
+- **Bai, badaude.** — Já, þau eru til (fleiri en eitt).
 
-Og þú getur stækkað um það:
+Þú getur bætt við nánari upplýsingum.
 
-- **Bai, badago botika handi bat eskolaren ondoan.** — Já, það er stór lyfjabúð við hliðina á skólann.
+- **Bai, badago botika handi bat eskolaren ondoan.** — Já, það er stórt apótek við hlið skólans.
 
-## Neikvæð svarið: -rik
+## Neitandi svar með -rik
 
-Til að segja **"það er ekki"**, við notum skiptingu **`-rik`** á nafnorðinu:
+Til að segja að eitthvað sé ekki til staðar fær nafnorðið deilifallsendinguna **`-rik`**.
 
 | Baskneska | Íslenska |
 |---|---|
-| *Ez dago **tabernarik**.* | Það eru engar stangur. |
-| *Ez dago **supermerkaturik**.* | Það er engin stórverslun. |
-| *Ez dago **kafetegirik**.* | Það er engin kaffihús. |
-| *Ez dago **komun publikorik**.* | Það eru engin opinberar klósett. |
+| *Ez dago **tabernarik**.* | Hér er enginn bar. |
+| *Ez dago **supermerkaturik**.* | Hér er enginn stórmarkaður. |
+| *Ez dago **kafetegirik**.* | Hér er ekkert kaffihús. |
+| *Ez dago **komun publikorik**.* | Hér eru engin almenningssalerni. |
 
-> Eftirfylgni **`-rik`** (eða `-ik` eftir samhljómsorð) er "partífið": það merkir óskilgreint nafn í spurningum og neikingum. Við munum einnig sjá það með öðrum gerðum (*Ez dut anaiarik* — "Ég á ekki systkini").
+> Deilifallsendingin **`-rik`**, eða `-ik` á eftir samhljóði, merkir óákveðið nafnorð í spurningum og neitun. Þú sérð hana með fleiri sögnum, til dæmis *Ez dut anaiarik* („Ég á enga bræður“).
 
-## Þegar þú veist það er til staðar — spyrja um staðsetningu
+## Að spyrja um staðsetningu
 
-Þegar það er staðfest að það sé til, er eðlilegt að spyrja **hvar er**, og svo skipta þú yfir til mynstursins frá fyrri kennslu:
+Þegar þú veist að eitthvað er til staðar geturðu spurt hvar það er með mynstrinu úr síðustu kennslustund.
 
-> — *Ba al dago kutxazain automatikorik herrian?* Er einhver bankaútgjald í bænum?
+> — *Ba al dago kutxazain automatikorik herrian?* — Er hraðbanki í bænum?
 >
-> — *Bai, badago. * — Já, það er.
+> — *Bai, badago.* — Já.
 >
-> — ***Non dago?*** Hvar er hún?
+> — ***Non dago?*** — Hvar er hann?
 >
-> — *Banketxearen ondoan dago, * er við hlið banka.
+> — *Banketxearen ondoan dago.* — Hann er við hlið bankans.
 
-## Fullur minidháttur
+## Stutt samtal
 
 > — *Egun on, barkatu! Auzoan **ba al dago** liburutegirik?*
 >
@@ -166,4 +166,4 @@ Til að segja **"það er ekki"**, við notum skiptingu **`-rik`** á nafnorðin
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Mnemonic tip:** for *to exist*, think "**ba**" (= "there is/are") + dago/daude. For *to be* (located), just think of the normal *dago*/*daude*. And `-rik` appears almost every time you say or ask about something in an indefinite way.
+> Mundu að **ba** með *dago* eða *daude* segir að eitthvað sé til staðar. Til að gefa upp staðsetningu notarðu *dago* eða *daude* eitt og sér. Í óákveðnum spurningum og neitun sérðu oft endinguna `-rik`.

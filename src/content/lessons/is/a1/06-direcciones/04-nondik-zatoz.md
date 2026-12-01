@@ -14,50 +14,50 @@ covers:
 exercises:
 - id: ex-nzt-mc1
   type: multiple-choice
-  prompt: '"Ég kom frá Bilbao" segir:'
+  prompt: Hvernig segirðu „Ég kem frá Bilbao“?
   options:
   - Bilbon nator
   - Bilbora nator
   - Bilbotik nator
   - Bilboko nator
   answer: 2
-  explanation: '" Bilbo " + eftirfylgjandi -tik = "Bilbotik " (frá Bilbao, uppruna hreyfingarinnar).'
+  explanation: Við „Bilbo“ bætist upprunaendingin „-tik“. „Bilbotik“ merkir „frá Bilbao“.
 - id: ex-nzt-fb1
   type: fill-in-blank
-  prompt: Ég er kominn heim frá = Etxe___ nator.
+  prompt: Ég kem að heiman = Etxe___ nator.
   answers:
   - tik
-  explanation: '"Etxe" + tik = "etxetik" (frá heimanum, uppruna).'
+  explanation: „Etxe“ með endingunni „-tik“ verður „etxetik“, sem merkir „að heiman“.
 - id: ex-nzt-fb2
   type: fill-in-blank
-  prompt: Þeir koma frá Madrid = Madril___ datoz.
+  prompt: Þau koma frá Madríd = Madril___ datoz.
   answers:
   - dik
   - etik
-  explanation: 'Eftir samhljómsorðinn tekur við fylgiorð: "Madril" → "Madrildik" eða "Madriletik" (bæði eyðublöðin eru samþykktar).'
+  explanation: Eftir samhljóð má nota bæði „Madrildik“ og „Madriletik“. Báðar myndir eru leyfilegar.
 - id: ex-nzt-mc2
   type: multiple-choice
   prompt: Hvað þýðir Lanetik nator?
   options:
-  - Ég ætla að vinna
+  - Ég er að fara í vinnuna
   - Ég er í vinnunni
   - Ég kem úr vinnunni
-  - Verkið er hér
+  - Vinnustaðurinn er hér
   answer: 2
-  explanation: '"Lan" + etik = "lanetik" (frá vinnu, uppruna). "Nator" = Ég kem (syntetískt etorri ).'
+  explanation: „Lan“ með „-etik“ verður „lanetik“ („úr vinnunni“). „Nator“ merkir „ég kem“ og er einföld mynd af „etorri“.
 - id: ex-nzt-mc3
   type: multiple-choice
-  prompt: 'Sameina uppruna og áfangastað: "Ég er frá bankanum og ég ætla í stórmarkaðinn":'
+  prompt: Hvernig segirðu „Ég kem úr bankanum og fer í stórmarkaðinn“?
   options:
   - Bankuan nator eta supermerkatuan noa
   - Bankutik nator eta supermerkatura noa
   - Bankura nator eta supermerkatutik noa
   - Bankura noa eta supermerkatutik nator
   answer: 1
-  explanation: NONDIK = -tik (origin, með etorri); NORA = -ra (leyfi, með joan). Bankutik nator + supermerkatura noa.
+  explanation: NONDIK lýsir uppruna með „-tik“ og *etorri*. NORA lýsir áfangastað með „-ra“ og *joan*. Setningin sameinar *Bankutik nator* og *supermerkatura noa*.
 - id: ex-nzt-fb3
   type: fill-in-blank
-  prompt: 'Spurning: Hvaðan komst þú? = ___ zatoz?'
+  prompt: Hvaðan kemurðu? = ___ zatoz?
   answers:
   - Nondik
   - nondik
@@ -107,82 +107,82 @@ exercises:
     es: Frá Bilbao til Donostia
 ---
 
-If in the previous lesson we learned **NORA**(where you are going), now comes its partner:**NONDIK** — *from where* you come. The suffix is **`-tik`**. By itself it's not difficult; the important thing is **not to mix it up** with NORA.
+Í síðustu kennslustund lærðirðu **NORA**, sem segir hvert þú ferð. Nú lærirðu **NONDIK**, sem segir *hvaðan* þú kemur. Til þess notarðu endinguna **`-tik`**.
 
-## Spurningin: Nondik?
+## Spurt með Nondik?
 
 | Spurning | Íslenska |
 |---|---|
 | ***Nondik* zatoz?** | Hvaðan kemurðu? |
 | ***Nondik* dator?** | Hvaðan kemur hann/hún? |
-| ***Nondik* gatoz?** | Hvað komum við frá? |
-| ***Nondik* datoz?** | Hvað koma þeir frá? |
+| ***Nondik* gatoz?** | Hvaðan komum við? |
+| ***Nondik* datoz?** | Hvaðan koma þau? |
 
-> Náttúrulegt orðorð með NONDIK er **etorri** (að koma): *nator*, *zatoz*, *dator*, *gatoz*, *zatozte*, *datoz*... en það er ekki hægt að gera þetta. **Nondik zatoz?**.
+> Með NONDIK er algengt að nota **etorri** (að koma), sem beygist *nator*, *zatoz*, *dator*, *gatoz*, *zatozte*, *datoz*. Spurningin **Nondik zatoz?** merkir „Hvaðan kemurðu?“
 
-## Sjúfð: -tik
+## Endingin -tik
 
-Hann er bætt við upprunastaðinn og mynstrið passar eftir lokinni:
+Endingin bætist við heiti upprunastaðarins. Form hennar fer eftir síðasta hljóði orðsins.
 
-| Endur staðsins | Mýstur | Dæmi |
+| Síðasta hljóð orðsins | Ending | Dæmi |
 |---|---|---|
-| -a (eign, *eskola* ) | + tik | eskola → **eskolatik** |
-| Vokal án loka -a (*Bilbo*, *etxe* ) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Samhljómsorð (*Madril*, *lan*) | + (e)tik eða + dik | Madril → **Madriletik**/**Madrildik**; lan → **lanetik** |
+| -a sem tilheyrir orðinu (*eskola*) | + tik | eskola → **eskolatik** |
+| Annað sérhljóð (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
+| Samhljóð (*Madril*, *lan*) | + (e)tik eða + dik | Madril → **Madriletik** / **Madrildik**, lan → **lanetik** |
 
-> Athugasemd: eftir samhljómsorð, bæði breytingar (*Madriletik* / *Madrildik*) eru til og eru samþykktar. `-etik` er staðallegri og öruggari þegar skrifað er.
+> Eftir samhljóð koma fyrir báðar myndir, eins og *Madriletik* og *Madrildik*. Í rituðu máli er `-etik` algengt.
 
 ## Dæmi
 
-- **Etxetik nator. ** — Ég er kominn heim.
-- **Lanetik dator. ** — Hann/hon kemur frá vinnu.
-- **Eskolatik gatoz. ** — Við komum frá skóla.
-- **Tabernatik datoz. ** — Þeir koma frá bar.
-- **Bilbotik etorri da. ** — Hann / hún er kominn frá Bilbao.
-- **Iruñetik Donostiara doa. ** — Hann / hún fer frá Pamplona til Donostia.
+- **Etxetik nator.** — Ég kem að heiman.
+- **Lanetik dator.** — Hann eða hún kemur úr vinnunni.
+- **Eskolatik gatoz.** — Við komum úr skólanum.
+- **Tabernatik datoz.** — Þau koma af barnum.
+- **Bilbotik etorri da.** — Hann eða hún kom frá Bilbao.
+- **Iruñetik Donostiara doa.** — Hann eða hún fer frá Pamplona til Donostia.
 
-## NORA og NONDIK saman: nondik nora?
+## NORA og NONDIK saman — nondik nora?
 
-Það er mjög algengt að sameina bæði í einu setningu: **"frá hvar til hvar"**.
+Oft eru bæði upphafsstaður og áfangastaður nefndir í sömu setningu.
 
-- **Hegazkina Bilbotik Madrilera doa. ** — Flugvélin fer frá Bilbao til Madrid.
-- **Autobusa Iruñetik Tutera doa. ** — Búsinn fer frá Pamplona til Tudela.
-- **Idoia bankutik supermerkatura doa.** — Idoia fer frá bankanum í stórverslun.
+- **Hegazkina Bilbotik Madrilera doa.** — Flugvélin fer frá Bilbao til Madrídar.
+- **Autobusa Iruñetik Tutera doa.** — Rútan fer frá Pamplona til Tudela.
+- **Idoia bankutik supermerkatura doa.** — Idoia fer úr bankanum í stórmarkaðinn.
 
-Algengasta spurningin er **Nondik nora? **: "frá hvar til hvaðan?".
+Spurningin **Nondik nora?** merkir „Hvaðan og hvert?“
 
-> **Quick tip:**the three basic questions of place are:***Non?***(to be),***Nora?***(to go),***Nondik?***(to come). And the three corresponding suffixes are:**-an / -ra / -tik**. Almost everything you'll say about places fits into this trio.
+> Þrjár algengustu spurningarnar um stað eru ***Non?*** (hvar?), ***Nora?*** (hvert?) og ***Nondik?*** (hvaðan?). Þeim samsvara endingarnar **-an**, **-ra** og **-tik**.
 
-## Samantekt borðs NON / NORA / NONDIK
+## Yfirlit yfir NON, NORA og NONDIK
 
-| Spurning | Þykir að | Týpískur verbi | Dæmi |
+| Spurning | Ending | Algeng sögn | Dæmi |
 |---|---|---|---|
-| **Non? **(hvar?) |**-an** | egon (að vera) | *Etxe**an** nago. * — Ég er heima. |
-| **Nora? **(hvar á að fara?) |**-ra** | joan (að fara) | *Etxe**ra** noa. * — Ég fer heim. |
-| **Nondik? **(hvar frá?) |**-tik** | etorri (á framhaldi) | *Etxe**tik** nator. * — Ég er kominn heim. |
+| **Non?** (hvar?) | **-an** | egon (að vera) | *Etxe**an** nago.* — Ég er heima. |
+| **Nora?** (hvert?) | **-ra** | joan (að fara) | *Etxe**ra** noa.* — Ég fer heim. |
+| **Nondik?** (hvaðan?) | **-tik** | etorri (að koma) | *Etxe**tik** nator.* — Ég kem að heiman. |
 
-## NONDIK Sögur og sýningarorð
+## Atviksorð og ábendingarorð í NONDIK
 
-Þrír fjarlægðir hafa einnig form sitt NONDIK:
+Staðaratviksorðin þrjú hafa líka mynd í NONDIK-falli.
 
 | NON | NORA | NONDIK | Merking |
 |---|---|---|---|
-| hemen | hona | **hemendik** | Hér frá |
-| hor | horra | **hortik** | Þar frá |
-| han | hara | **handik** | Þá á eftir |
+| hemen | hona | **hemendik** | héðan |
+| hor | horra | **hortik** | þaðan, frá þér |
+| han | hara | **handik** | þaðan, lengra frá |
 
-- **Hemendik gertu dago. ** — Það er nálægt hér.
-- **Handik nator. ** — Ég er frá þarna.
-- **Hortik aurrera, jo eskuinera. ** — Frá þarna, snúa hægri.
+- **Hemendik gertu dago.** — Það er héðan skammt.
+- **Handik nator.** — Ég kem þaðan.
+- **Hortik aurrera, jo eskuinera.** — Farðu áfram þaðan og beygðu til hægri.
 
-## Minniskonversjón
+## Stutt samtal
 
-> — *Aupa, **nondik zatoz**?* Hvað komst þú af?
+> — *Aupa, **nondik zatoz**?* — Hæ, hvaðan kemurðu?
 >
-> — *Lanetik nator. Eta zu, **nora zoaz**?* Ég er að koma úr vinnu og þú hvar ætlar?
+> — *Lanetik nator. Eta zu, **nora zoaz**?* — Ég kem úr vinnunni. En hvert ert þú að fara?
 >
-> — *Supermerkatura noa, afaria erostera.* Ég ætla í stórverslunina og kaupa mér kvöldmat.
+> — *Supermerkatura noa, afaria erostera.* — Ég fer í stórmarkaðinn til að kaupa kvöldmatinn.
 >
-> — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* Ég ætla líka í stórverslunina.
+> — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Ég fer líka í stórmarkaðinn! Förum saman.
 
-> **Typical mistakes to avoid:** confusing *Bilbon* (in Bilbao) with *Bilbora* (to Bilbao) or *Bilbotik* (from Bilbao). And, within NONDIK, don't forget that after a vowel it's `-tik` and after a consonant an `-e-` is inserted or `-dik` is allowed. Practice chaining the three suffixes with the same word: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. When it becomes automatic, you've got it.
+> Æfðu þig í að segja *Bilbon* (í Bilbao), *Bilbora* (til Bilbao) og *Bilbotik* (frá Bilbao). Í NONDIK stendur `-tik` á eftir sérhljóði. Á eftir samhljóði má skjóta inn `-e-` eða nota `-dik`. Segðu síðan allar þrjár myndir sama orðs í röð, til dæmis *etxean / etxera / etxetik* og *Bilbon / Bilbora / Bilbotik*.

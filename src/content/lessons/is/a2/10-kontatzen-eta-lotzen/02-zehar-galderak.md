@@ -29,7 +29,7 @@ exercises:
   - duela
   - dute
   answer: 1
-  explanation: 'Eftir *ea* (hvort) fær hjálparsögnin **-n**: bazkalduko du → bazkalduko du**en**. *-la* (*duela*) er notað í fullyrðingum, t.d. „hann/hún segir að …“.'
+  explanation: 'Eftir *ea* (hvort) fær hjálparsögnin **-(e)n**: bazkalduko du → bazkalduko du**en**. Í fyllisetningu, eins og „hann/hún segir að …“, fær hún **-(e)la** (*duela*).'
 - id: ex-a2-ko2-mc3
   type: multiple-choice
   prompt: Hvaða setning notar „non“ rétt í óbeinni spurningu?
@@ -57,7 +57,7 @@ exercises:
   type: flashcards
   cards:
   - eu: ez dakit... den
-    es: ég veit ekki hvort það er / hvort hann/hún kemur
+    es: ég veit ekki hvort það er …
   - eu: ea etorriko den
     es: sjáum hvort hann/hún kemur
   - eu: galdetu
@@ -73,7 +73,7 @@ exercises:
   - eu: badakizu noiz datorren?
     es: veistu hvenær hann/hún kemur?
   - eu: ikusiko dugu ea...
-    es: sjáum til hvort …
+    es: við sjáum til hvort …
   - eu: ziur ez nago
     es: ég er ekki viss
   - eu: baietz uste dut
@@ -97,11 +97,11 @@ exercises:
     es: hvernig er þetta gert → ég veit ekki hvernig þetta er gert
 ---
 
-Þar til nú, spurðirðu beint: *Etorriko da?* Nú lærirðu að spyrja **Óbeint**: *Ég veit það ekki. **ef hann kemur***, *spyrja hann/hún **ef hann hefur tíma***. Þetta eru *zehar-galderak* (Óbeinar spurningar) og brellur þeirra eru eitt bréf.: **-n**.
+Hingað til hefurðu spurt beint: *Etorriko da?* Nú lærirðu óbeinar spurningar (*zehar-galderak*), eins og „ég veit ekki **hvort hún kemur**“ og „spurðu hann **hvort hann hafi tíma**“. Lykillinn að þeim er endingin **-(e)n**.
 
-## Reglan er að hjálparhellan tekur við. -n
+## Hjálparsögnin fær endinguna -(e)n
 
-| Beinur | Óbeint |
+| Bein spurning | Óbein spurning |
 |---|---|
 | *Etorriko **da**?* | *Ez dakit etorriko **den*** |
 | *Nor **da**?* | *Ez dakit nor **den*** |
@@ -109,31 +109,31 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Hvernig á að festa **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. (Ef það endar með röð , -n; annars, -en. Oyrnið þitt mun fá það sjálf eftir tvo daga.)
+Sjáðu hvernig endingin breytir mynd hjálparsagnarinnar: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten*. Lærðu algengustu myndirnar í samhengi.
 
-## "Ea" — the wildcard word
+## Ea — hvort
 
-Fyrir já/nei, Baska bætir við ***ea*** (= "Sjáum hvort / ef":
+Þegar svarið við spurningunni getur verið já eða nei má setja ***ea*** („hvort“) fremst í óbeinu spurninguna:
 
-> *Galdetu diot **ea gurekin bazkalduko duen**.* — Ég spurði hvort hann vildi borða með okkur.
+> *Galdetu diot **ea gurekin bazkalduko duen**.* — Ég hef spurt hvort hann eða hún borði hádegismat með okkur.
 >
-> *Ikusiko dugu **ea eguraldi ona egiten duen**.* — Sjáum hvort veðrið er gott.
+> *Ikusiko dugu **ea eguraldi ona egiten duen**.* — Við sjáum til hvort veðrið verður gott.
 >
-> ***Ea garaiz iristen garen**!* — Athugum hvort við komum tímanlega!
+> ***Ea garaiz iristen garen**!* — Sjáum hvort við náum að koma tímanlega!
 
-Síðasti sjálfstætt *ea…!* er hrein baska: löngun + spennu í einu orði.
+Í talmáli getur *ea…!* staðið eitt með setningunni. Þá heyrist bæði von og óvissa í orðalaginu.
 
-## Orðorð sem krefjast þeirra
+## Algengar sagnir með óbeinum spurningum
 
 | Íslenska | Baskneska |
 |---|---|
-| Ég veit ekki hvort.. | *Ez dakit … -(e)n* |
-| Veistu ef.. | *Badakizu … -(e)n?* |
-| Spyrðu hann hvort.. | *Galdetu (iezaiozu) ea … -(e)n* |
-| Ég man ekki hvort.. | *Ez naiz gogoratzen … -(e)n* |
-| Ég er ekki viss um hvort.. | *Ez nago ziur … -(e)n* |
+| Ég veit ekki hvort … | *Ez dakit … -(e)n* |
+| Veistu hvort …? | *Badakizu … -(e)n?* |
+| Spurðu hvort … | *Galdetu (iezaiozu) ea … -(e)n* |
+| Ég man ekki hvort … | *Ez naiz gogoratzen … -(e)n* |
+| Ég er ekki viss um hvort … | *Ez nago ziur … -(e)n* |
 
-## Í aðgerð
+## Dæmi í samhengi
 
 > *— **Badakizu zer ordutan hasten den** kontzertua?*
 >
@@ -143,12 +143,12 @@ Síðasti sjálfstætt *ea…!* er hrein baska: löngun + spennu í einu orði.
 >
 > *— Lasai. **Ea zorte ona dugun**!*
 
-## Andstætt með -la (falsvinurinn)
+## Munurinn á -n og -la
 
-Ekki rugla óbeina spurningu með óbeina yfirlýsingu (eining 04):
+Berðu óbeinu spurninguna saman við óbeinu fullyrðinguna úr fjórða kafla:
 
-> *Esan dit etorriko **dela**.* — Hann sagði mér það **að** mun hann koma. (Tíðni → **-la**)
+> *Esan dit etorriko **dela**.* — Viðkomandi sagði mér **að** hann eða hún kæmi. (Fullyrðing → **-la**.)
 >
-> *Galdetu dit **ea** etorriko **den**.* — Hún bað mig **ef** Ég kem. → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — Viðkomandi spurði mig **hvort** ég kæmi. (Spurning → **-n**.)
 
-**Það = -la · Ef = (ea) -n.** Þessi lexía er í töskunni.
+**„Að“ í fullyrðingu = -la. „Hvort“ í óbeinni spurningu = (ea) -n.**

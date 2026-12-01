@@ -14,38 +14,38 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: Hvernig biðirðu um borð fyrir tvo?
+  prompt: Hvernig biðurðu um borð fyrir tvo?
   options:
   - Bi mahaiak, mesedez
   - Mahai bat bi lagunentzat, mesedez
   - Mahai bi lagunak, mesedez
   - Bi lagun mahaian
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = "borð fyrir tvo". *-entzat* vísar í fjölmennta viðfangsefni.'
+  explanation: „Mahai bat bi lagunentzat“ merkir „borð fyrir tvo“. Endingin *-entzat* segir fyrir hverja borðið er.
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" þýðir...'
   options:
   - Ég vil borga
-  - Ég vil gera bókun
-  - Er staður?
-  - Ég er svöng/svangur
+  - Mig langar að panta borð
+  - Er laust borð?
+  - Ég er svöng / svangur
   answer: 1
-  explanation: '*Erreserba egin* "að gera bókun". *Nahi dut* — "Ég vil".'
+  explanation: '*Erreserba egin* merkir „að panta“ og *nahi dut* merkir „ég vil“.'
 - id: ex-jat1-fb1
   type: fill-in-blank
-  prompt: 'Borðmaðurinn spyr: "Í hvern nafni?" = "___ izenean?"'
+  prompt: 'Þjónninn spyr: „Á hvaða nafni?“ = „___ izenean?“'
   answers:
   - Noren
   - noren
-  explanation: '*Noren? * — Spurningarfærið: "þeins?" *Noren izenean? * er staðalformulinn.'
+  explanation: '*Noren?* er eignarfall spurnarfornafnsins og merkir „hvers?“ Þegar spurt er um nafn á bókun er venjan að segja *Noren izenean?*'
 - id: ex-jat1-fb2
   type: fill-in-blank
-  prompt: '"Í morgun" = Bihar ___'
+  prompt: „Fyrir annað kvöld“ = Bihar ___
   answers:
   - gauerako
   - Gauerako
-  explanation: '* Gau * (náttur) + *-rako* (fyrir) → *gauerako* — "fyrir nóttina".'
+  explanation: '*Gau* merkir „nótt“ og *-rako* merkir hér „fyrir“. Saman mynda þau *gauerako*.'
 - id: ex-jat1-fc
   type: flashcards
   cards:
@@ -60,7 +60,7 @@ exercises:
   - eu: hanburgeseria
     es: hamborgarastaður
   - eu: elkartea
-    es: matargerðarfélag
+    es: matreiðslufélag
   - eu: mahaia
     es: borð
   - eu: zerbitzaria
@@ -79,65 +79,65 @@ exercises:
     es: Fyrir annað kvöld
 ---
 
-Fyrsta skrefið þegar þú ferð í veitingastað: að koma inn, heilsa, biðja um borð eða staðfesta bókun. Hér eru grunnformúlurnar.
+Á veitingastað byrjarðu á að heilsa og biðja um borð eða láta vita af bókun. Hér eru algengustu setningarnar.
 
-## Týpur veitinga
+## Tegundir veitingastaða
 
 | Baskneska | Íslenska |
 |---|---|
-| *jatetxea* | restaurant |
-| *erretegia* | Grill / steakhouse |
+| *jatetxea* | veitingastaður |
+| *erretegia* | grillhús eða steikhús |
 | *sagardotegia* | síderhús |
 | *taberna* | bar |
 | *pizzeria* | pítsustaður |
 | *hanburgeseria* | hamborgarastaður |
-| *elkartea* | matargerðarfélag |
+| *elkartea* | matreiðslufélag |
 
-## Persónur í sviðinu
+## Fólk á veitingastaðnum
 
 - **Bezeroa** — viðskiptavinur
-- **Zerbitzaria** — þjón/tænari
+- **Zerbitzaria** — þjónn
 - **Mahaia** — borðið
 
-## Kominn án bókunar
+## Að koma án bókunar
 
 > — *Egun on! Mahai bat bi lagunentzat, mesedez.*
 >
 > — *Bai, jarraitu mesedez. Hemen daukazue mahai bat.*
 
-Hentarlegar orðalag:
+Gagnlegar setningar:
 
-- **Mahai bat, mesedez. ** — Borð, vinsamlegast.
-- **Bi lagunentzat / lau lagunentzat. ** — Fyrir 2 / 4 manns.
-- **Eserlekurik baduzue?** — Ertu með pláss?
+- **Mahai bat, mesedez.** — Borð, takk.
+- **Bi lagunentzat / lau lagunentzat.** — Fyrir tvo / fjóra.
+- **Eserlekurik baduzue?** — Eruð þið með laust borð?
 
-## Að gera bókun
+## Að panta borð
 
-Í símann eða í persónu er það nokkuð venjulegt handrit:
+Svipað orðalag er notað hvort sem þú pantar í síma eða á staðnum:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — Er þetta "Kutixi"verslun?
+> — *Egun on! "Kutixi" jatetxea al da?* — Góðan dag! Er þetta veitingastaðurinn Kutixi?
 >
-> — *Bai, hala da. Zer nahi duzu?* - Já, það er.
+> — *Bai, hala da. Zer nahi duzu?* — Já, það passar. Hvað get ég gert fyrir þig?
 >
-> — *Erreserba bat egin nahi dut, bihar gauerako.* Ég vil gera bókun fyrir morgunkvöld.
+> — *Erreserba bat egin nahi dut, bihar gauerako.* — Mig langar að panta borð fyrir annað kvöld.
 >
-> — *Zenbat lagunentzat? * — Fyrir hve marga?
+> — *Zenbat lagunentzat?* — Fyrir hve marga?
 >
-> — *Lau lagun izango gara. * — Það verður fjórir af okkur.
+> — *Lau lagun izango gara.* — Við verðum fjögur.
 >
-> — *Zer ordutan afaldu nahi duzue?* -Á hvaða tíma vilt þú borða?
+> — *Zer ordutan afaldu nahi duzue?* — Klukkan hvað viljið þið borða?
 >
-> — *Bederatziak aldera. * — Um níu.
+> — *Bederatziak aldera.* — Um níuleytið.
 >
-> — *Noren izenean? * — Í hvern nafni?
+> — *Noren izenean?* — Á hvaða nafni?
 >
-> — *Mikelen izenean. * — Í nafni Mikels.
+> — *Mikelen izenean.* — Á nafni Mikels.
 
-## Orðorð sem þú munt heyra
+## Algengar setningar
 
-- **Itxaron pixka bat, mesedez, ** — Bíddu aðeins.
-- **Jarraitu mesedez. ** — Þangað, vinsamlegast (tilvísir til töflunnar).
-- **Hemen daukazue, ** — Hér ertu.
-- **Karta nahi duzue?** Viltu hafa matseðilinn?
+- **Itxaron pixka bat, mesedez.** — Bíddu aðeins, takk.
+- **Jarraitu mesedez.** — Gjörið svo vel að fylgja mér (þjónninn bendir á borðið).
+- **Hemen daukazue.** — Gjörið svo vel.
+- **Karta nahi duzue?** — Viljið þið matseðilinn?
 
-> **Cultural note:**The**elkarteak** or gastronomic societies are typical spaces in the Basque Country where the food is prepared and cleaned up by the group of members themselves. They don't operate as public restaurants, but it's good to know they exist because you'll hear the word a lot.
+> **Menning.** Í Baskalandi hittast félagar í matreiðslufélögum (**elkarteak**) til að elda, borða saman og ganga frá eftir matinn. Samkomustaðirnir eru á vegum félaganna og almenningur borðar þar yfirleitt ekki.

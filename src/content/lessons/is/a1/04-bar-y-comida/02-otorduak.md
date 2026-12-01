@@ -19,29 +19,29 @@ exercises:
   - síðdegishressing
   - kvöldmatur
   answer: 1
-  explanation: '*bazkaria* er helstu máltíð á hádegi.'
+  explanation: '*Bazkaria* er aðalmáltíðin um miðjan dag.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Hvernig segirðu "miðja morgunmatur"?
+  prompt: Hvernig segirðu „millibiti fyrir hádegi“ (í hléinu um klukkan ellefu)?
   options:
   - gosaria
   - hamaiketakoa
   - bazkaria
   - afaria
   answer: 1
-  explanation: '*hamaiketakoa* (orðskonar: "þessi frá ellefu") er sú morgunmatur, mjög basknesk siðvenja.'
+  explanation: '*Hamaiketakoa* er hefðbundinn baskneskur millibiti um klukkan ellefu. Orðið merkir bókstaflega „það sem er klukkan ellefu“.'
 - id: ex-otr-fb1
   type: fill-in-blank
-  prompt: Til að borða (verbi) = ___.
+  prompt: Að borða (sögn) = ___.
   answers:
   - jan
-  explanation: '*jan* = að borða.'
+  explanation: '*Jan* er grunnmynd sagnarinnar „að borða“.'
 - id: ex-otr-fb2
   type: fill-in-blank
-  prompt: Að drekka (verbi) = ___.
+  prompt: Að drekka (sögn) = ___.
   answers:
   - edan
-  explanation: '*edan* = að drekka.'
+  explanation: '*Edan* merkir „að drekka“.'
 - id: ex-otr-fc
   type: flashcards
   cards:
@@ -50,13 +50,13 @@ exercises:
   - eu: hamaiketakoa
     es: millibiti fyrir hádegi
   - eu: bazkaria
-    es: hádegismatur (máltíð um hádegi)
+    es: hádegismatur
   - eu: askaria
     es: síðdegishressing
   - eu: afaria
     es: kvöldmatur
   - eu: otordua
-    es: máltíð (almennt)
+    es: máltíð
   - eu: jan
     es: að borða
   - eu: edan
@@ -68,9 +68,9 @@ exercises:
   - eu: afaldu
     es: að borða kvöldmat
   - eu: gose naiz
-    es: Ég er svöng/svangur
+    es: Ég er svöng / svangur
   - eu: egarri naiz
-    es: Ég er þyrst/ur
+    es: Ég er þyrst / þyrstur
 - id: ex-otr-mp
   type: match-pairs
   pairs:
@@ -90,49 +90,49 @@ exercises:
     es: að drekka
 ---
 
-Hver máltíð á daginu hefur nafn sitt á baska og að þekkja þau hjálpar þér að tala um daglegt líf. **hamaiketako**.
+Máltíðir dagsins heita hver sínu nafni á basknesku. Þessi orð nýtast þegar þú talar um daglegt líf. Fyrir hádegi fá margir í Baskalandi sér millibita sem kallast **hamaiketako**.
 
 ## Fimm máltíðir dagsins
 
-| Baskneska | Íslenska | Þegar |
+| Baskneska | Íslenska | Hvenær |
 |---|---|---|
-| *gosaria* | morgunmatur | morgun |
+| *gosaria* | morgunmatur | á morgnana |
 | *hamaiketakoa* | millibiti fyrir hádegi | um kl. 11 |
-| *bazkaria* | hádeginu (húsrétt) | 1 og 2 kvölds. |
+| *bazkaria* | hádegismatur (aðalmáltíðin) | kl. 13–14 |
 | *askaria* | síðdegishressing | eftir hádegi |
-| *afaria* | kvöldmatur | kvöld |
+| *afaria* | kvöldmatur | á kvöldin |
 
-> **Hamaiketakoa** literally means "the one from eleven" (*hamaika* = eleven). It's the typical Basque mid-morning break: a *pintxo*, a coffee, or a *zurito* with something. It's not a big breakfast or a full lunch; it's something in between that you have out, at a tavern, with coworkers or friends.
+> **Hamaiketakoa** merkir bókstaflega „það sem er klukkan ellefu“ (*hamaika* = ellefu). Í þessu hefðbundna hléi um miðjan morgun hittast vinnufélagar eða vinir gjarnan á bar og fá sér til dæmis *pintxo*, kaffi eða lítinn bjór (*zurito*) með bita.
 
-## Verbs: jan, edan og sérstakar
+## Sagnir fyrir mat, drykk og máltíðir
 
 | Baskneska | Íslenska |
 |---|---|
-| *jan* | að borða (algengt) |
+| *jan* | að borða |
 | *edan* | að drekka |
 | *gosaldu* | að borða morgunmat |
 | *bazkaldu* | að borða hádegismat |
 | *afaldu* | að borða kvöldmat |
 
-> There are specific verbs for each meal (just like English has "to have breakfast / to have lunch / to have dinner"). At the A1 level, you will recognize them more than you will conjugate them — for now, it's enough to know they exist.
+> Á basknesku eru sérstakar sagnir fyrir það að borða morgunmat, hádegismat og kvöldmat. Á A1-stigi nægir að þekkja sagnirnar.
 
-## Sjúk og þyrstur
+## Hungur og þorsti
 
-Til að segja "ég er svangur" / "ég er þyrstur", notar baska verkið **izan** ("að vera"), rétt eins og íslenskt — ekki "að hafa", eins og spænsku eða frönsku gera:
+Baskneska notar sögnina **izan** („að vera“) um hungur og þorsta, rétt eins og íslenska í „ég er svöng“ og „ég er þyrst“.
 
-- **Gose naiz. ** — Ég er svangur.
-- **Egarri naiz. ** — Ég er þyrstur.
-- **Maialen gose da.** — Maialen er svangur.
-- **Gu egarri gara. ** — Við erum þyrstir.
+- **Gose naiz.** — Ég er svöng / svangur.
+- **Egarri naiz.** — Ég er þyrst / þyrstur.
+- **Maialen gose da.** — Maialen er svöng.
+- **Gu egarri gara.** — Við erum þyrst.
 
-> This construction might surprise you. In Basque, physical sensations like hunger, thirst, and sleepiness are often expressed with *izan* + adjective, as if they were a state of being. You'll also see it with *logura naiz* (I'm sleepy). Be careful: "I'm cold" doesn't follow this pattern — it's said *hotzak nago*, with *egon*.
+> Á basknesku er algengt að lýsa hungri, þorsta og syfju með *izan* ásamt lýsingarorði, til dæmis *logura naiz* (ég er syfjuð eða syfjaður). Um kulda er notað *egon*, eins og í *hotzak nago* (mér er kalt).
 
-## Týpísk orðalag
+## Algengar setningar
 
-- *Goizean gosaria hartzen dut. * — Á morgnana borða ég morgunmat (orðrétt: "Ég fæ morgunmat").
-- *Hamaiketakoa egiten dugu lankideekin, * — Við erum með *hamaiketako* með vinnufélaga.
-- *Etxean bazkaltzen dut. * — Ég borða hádeginu heima.
-- *Afari ona prestatu dugu. * — Við höfum tilbúið góðan kvöldmat.
-- *Gose naiz, zer dago jateko?* Ég er svangur, hvað er til að borða?
+- *Goizean gosaria hartzen dut.* — Á morgnana fæ ég mér morgunmat.
+- *Hamaiketakoa egiten dugu lankideekin.* — Við fáum okkur *hamaiketako* með vinnufélögunum.
+- *Etxean bazkaltzen dut.* — Ég borða hádegismat heima.
+- *Afari ona prestatu dugu.* — Við höfum útbúið góðan kvöldmat.
+- *Gose naiz, zer dago jateko?* — Ég er svöng. Hvað er til að borða?
 
-> **Cultural note:** meal times in the Basque Country are usually similar to the rest of the peninsula: early breakfast, *hamaiketako* around eleven, *bazkaria* around 2-3 p.m., afternoon snack around 6 p.m., dinner at 9 p.m. or later.
+> **Menning.** Á spænska hluta Baskalands eru matmálstímar svipaðir og víða annars staðar á Íberíuskaga. Fólk borðar morgunmat snemma, fær sér *hamaiketako* um ellefu, borðar *bazkaria* um tvö til þrjú, fær sér síðdegishressingu um sex og borðar kvöldmat um níu eða síðar.

@@ -83,33 +83,33 @@ exercises:
     es: Að hvílast
 ---
 
-Þessi lexía er **heildar heimsóknarhermir læknis**. Það sameinar orðaforða úr fyrri kennslustund með tímatáknum (hve oft, fyrir/ eftir) og algengum formúlum. Heimsókn læknisins er eitthvert mest gagnlegt samhengi A2: Hann birtist í öllum opinberum prófum.
+Hér æfirðu heila læknisheimsókn. Þú notar orðaforða úr fyrri kennslustund ásamt algengum orðasamböndum og tímatjáningum um tíðni og hvað gerist fyrir eða eftir tiltekinn tíma. Læknisheimsóknir eru algengt viðfangsefni á opinberum A2-prófum.
 
 ## Að biðja um tíma
 
 > *Egun on. **Hitzordua eskatu nahi dut** familia-medikuarekin.*
 
-Mismunandi:
+Aðrar leiðir til að orða þetta:
 
 - *Hitzordua eman ahal didazu?* — Geturðu gefið mér tíma?
 - *Larrialdietara joan behar dut.* — Ég þarf að fara á bráðamóttökuna.
-- *Bihar goizerako badago tarterik?* — Er pláss fyrir morgundaginn?
+- *Bihar goizerako badago tarterik?* — Er laus tími á morgun fyrir hádegi?
 
-## Frekúð með -**ro**
+## Tíðni með -**ro**
 
-Til að benda á "hverja X tíma" notar Baski eftirfarandi **-ro** í tímansfninu:
+Á basknesku merkir endingin **-ro** „á hverjum“ eða „á X fresti“ þegar hún bætist við tímaeiningu:
 
 | Íslenska | Baskneska |
 |---|---|
 | Á hverri klukkustund | *orduro* |
 | Á tveggja klukkustunda fresti | *bi orduro* |
-| Á hverjum átta tímum | *zortzi orduro* |
+| Á átta klukkustunda fresti | *zortzi orduro* |
 | Daglega | *egunero* |
 | Í hverri viku | *astero* |
 | Í hverjum mánuði | *hilero* |
 | Á hverju ári | *urtero* |
 
-> Það er sama *-ro* sem þú hefur notað í *egunero* ( á hverjum degi) í A1. Hér ertu bara að framlengja það til klukkutíma og öðrum einingum.
+> Þú þekkir þegar endinguna *-ro* úr *egunero* („á hverjum degi“) á A1-stigi. Hér notarðu hana með klukkustundum og öðrum tímaeiningum.
 
 ## Fyrir / eftir mat
 
@@ -120,20 +120,20 @@ Leiðbeiningar læknisins fela oft í sér þessar formúlur:
 - *Goizean baraurik* — á fastandi maga að morgni
 - *Lo egin baino lehen* — fyrir svefn
 
-## "Better" / "verri"
+## Að líða betur eða verr
 
-Til að svara tilfinningum þínum:
+Svona svararðu spurningu um hvernig þér líður:
 
 | Íslenska | Baskneska |
 |---|---|
 | Mér líður betur | *Hobeto nago* |
 | Mér líður verr | *Okerrago nago* |
-| Sama | *Berdin nago* |
-| Miklu betra. | *Askoz hobeto* |
+| Mér líður eins og áður | *Berdin nago* |
+| Miklu betur | *Askoz hobeto* |
 
-> **Athugasemd:** *hobe* (og *hobeto* (adverb) eru óreglulegar. *\*onago* — samanburðar á *ona* er *hobea*. Við sjáum þetta í smáatriðum. 4.
+> **Athugasemd:** Lýsingarorðið *hobe* og atviksorðið *hobeto* eru óregluleg. Miðstig *ona* er *hobea* (*\*onago* er röng mynd). Við skoðum þetta nánar í 4. kafla.
 
-## Fyrirmyndsamræður
+## Dæmi um samtal
 
 > *— Egun on. **Zer duzu**?*
 >
@@ -147,13 +147,13 @@ Til að svara tilfinningum þínum:
 >
 > *— Eskerrik asko, mediku.*
 
-## Lykilorð til að minnast
+## Gagnlegar setningar
 
 - *Hitzordua eskatu nahi dut.* — Mig langar að biðja um tíma.
-- *Min handia daukat hemen.* — Það er mjög sársaukafullt hér.
+- *Min handia daukat hemen.* — Mér er mjög illt hér.
 - *Duela bi egun hasi zen.* — Þetta byrjaði fyrir tveimur dögum.
 - *Errezeta emango dizut.* — Ég læt þig fá lyfseðil.
-- *Errezetarik gabe saltzen al duzue?* — Selurðu hann án lyfs?
-- *Bajan nago.* — Ég er í veikindaskil.
+- *Errezetarik gabe saltzen al duzue?* — Seljið þið þetta án lyfseðils?
+- *Bajan nago.* — Ég er í veikindaleyfi.
 
-> **Kultúrleg viðmerking:** Osakidetza (e. baska lýðheilbrigðisþjónustan) hefur sína eigin tvíþolandi orðatöku; margar eyðublöð og merki birtast fyrst á baska. Að kynna sig orðum eins og *anbulatorioa*, *larrialdiak* eða *errezeta* hjálpar þér að finna leiðina í kringum hvaða miðstöð sem er.
+> **Menning:** Osakidetza, opinbera heilbrigðisþjónustan í Baskalandi, notar tvítyngd fagheiti. Á mörgum eyðublöðum og skiltum birtist baskneskan fyrst. Orð eins og *anbulatorioa*, *larrialdiak* og *errezeta* hjálpa þér að rata og átta þig á upplýsingunum.

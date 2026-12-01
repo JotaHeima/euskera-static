@@ -29,7 +29,7 @@ exercises:
   - Hundurinn hefur sloppið
   - Ég þarf að gefa hundinum að borða
   answer: 1
-  explanation: '*Kalera atera* merkir „að fara út með“ eða „að taka út“. Hér er átt við að fara út með hundinn.'
+  explanation: '*Kalera atera* merkir „að fara með út á götu“. Hér fer sá sem talar út með hundinn sinn.'
 - id: ex-a2-na2-fb1
   type: fill-in-blank
   prompt: Á bænum eru kýr og kindur = baserrian behiak eta ___ daude.
@@ -86,14 +86,14 @@ exercises:
   - eu: ardia
     es: gefur ull og mjólk til ostagerðar
   - eu: txoria
-    es: galar í dögun
+    es: syngur í dögun
   - eu: basurdea
     es: eyðileggur maísakurinn
 ---
 
-Frá landslagi til íbúa sinna: **dýr** — those at home, on the farmstead, and in the forest. A rewarding vocabulary, full of compound words that tell stories (*basurdea* = "Fylkis svín").
+Nú förum við frá landslaginu til **dýranna** sem búa þar, heima hjá fólki, á sveitabæjum og í skóginum. Mörg dýraheiti eru samsett og segja sína sögu. *Basurdea* er til dæmis bókstaflega „svín skógarins“.
 
-## Heima.
+## Gæludýr
 
 | Íslenska | Baskneska |
 |---|---|
@@ -102,43 +102,43 @@ Frá landslagi til íbúa sinna: **dýr** — those at home, on the farmstead, a
 | Fuglinn | *txoria* |
 | Fiskurinn | *arraina* |
 
-> *Gure **txakurrak** hiru urte ditu eta **katuak** hamaika. Nagusia, katua — noski.* — Hundurinn okkar er þrjú ára og kötturinn ellefu.
+> *Gure **txakurrak** hiru urte ditu eta **katuak** hamaika. Nagusia, katua — noski.* — Hundurinn okkar er þriggja ára og kötturinn ellefu ára. Auðvitað ræður kötturinn.
 
-## Á þjóðinni (baserria)
+## Á sveitabænum (baserria)
 
 | Íslenska | Baskneska |
 |---|---|
-| Kýrnar | *behia* |
-| Sauðfjár / lamb | *ardia / arkumea* |
+| Kýrin | *behia* |
+| Kindin / lambið | *ardia / arkumea* |
 | Hesturinn | *zaldia* |
 | Svínið | *txerria* |
-| Hönninn / hönnin | *oiloa / oilarra* |
-| Asninn. | *astoa* |
+| Hænan / haninn | *oiloa / oilarra* |
+| Asninn | *astoa* |
 
 > *Baserrian **behiak, ardiak eta oiloak** dituzte. Goizero **esnea eta arrautzak** hartzen dituzte.* — Á sveitabænum eru kýr, sauðfé og hænsni og á hverjum morgni fá þau mjólk og egg.
 
-## Í skóginum og himninum
+## Dýr í skóginum og fuglar á flugi
 
 | Íslenska | Baskneska |
 |---|---|
-| Villigölturinn | *basurdea* |
+| Villisvínið | *basurdea* |
 | Refurinn | *azeria* |
 | Úlfurinn | *otsoa* |
 | Björninn | *hartza* |
 | Dádýrið | *oreina* |
-| hrægammurinn | *putrea* |
+| Gammurinn | *putrea* |
 | Íkorninn | *urtxintxa* |
 
-> *Mendian **basurde bat ikusi genuen** — eta basurdea guri begira. Denok geldi-geldi!* — Á fjallinu sáum við villt svín og villt svín horfði á okkur.
+> *Mendian **basurde bat ikusi genuen** — eta basurdea guri begira. Denok geldi-geldi!* — Við sáum villisvín uppi á fjalli og það starði á okkur. Öll stóðum við grafkyrr!
 >
-> *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* — Það eru björn í Pyreneunum aftur: fáir, en þeir eru þar.
+> *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* — Birnir lifa aftur í Pýreneafjöllum. Þeir eru fáir en þeir eru þarna.
 
-## Tala um dýrið þitt
+## Að tala um gæludýr
 
 > ***Animaliarik baduzu**?* — Ertu með gæludýr?
 >
-> *Bai, **txakur bat daukat**. Mendira eramaten dut **egunero**.* — Já, ég á hund og fer með hann daglega til fjallsins.
+> *Bai, **txakur bat daukat**. Mendira eramaten dut **egunero**.* — Já, ég á hund. Ég fer með hann í fjallgöngu á hverjum degi.
 >
-> *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — Kötturinn gerir ekkert en allt er samt hans.
+> *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — Kötturinn gerir ekki neitt … en samt á hann allt. 😄
 
-> **Nota:** dýr íbúa allt baska tungumál: *Otsoa aipatu eta otsoa atari* ( tala úlfurinn og úlfurinn er við dyrnar =  tala djöfulinn), *azeria baino azkarragoa* ( snjalltari en rætur).. Og mörg eftirnöfn: Otxoa ( úlf), Artzak ( björn), Azeri… Dýr hafa verið hér í öldum, líka í nöfnum.
+> **Menning.** Dýraheiti koma víða fyrir í basknesku. *Otsoa aipatu eta otsoa atari* merkir bókstaflega „talaðu um úlfinn og þá stendur hann í dyrunum“. Orðasambandið *azeria baino azkarragoa* merkir „slægari en refur“. Dýrin lifa líka í eftirnöfnum á borð við Otxoa (úlfur), Artzak (birnir) og Azeri (refur).

@@ -77,53 +77,53 @@ exercises:
   type: match-pairs
   pairs:
   - eu: Nora joan zineten?
-    es: Hvert fórstu?
+    es: Hvert fóruð þið?
   - eu: Norekin joan zinen?
     es: Með hverjum fórstu?
   - eu: Zer ikusi zenuten?
-    es: Hvað sástu?
+    es: Hvað sáuð þið?
   - eu: Zer moduz bidaia?
     es: Hvernig var ferðin?
   - eu: Primeran, merezi izan zuen
     es: Frábær, hún var þess virði
   - eu: Hurrengoan zurekin!
-    es: Næst förum við saman!
+    es: Næst með þér!
 ---
 
-Ferðarröð: Endur. Vegna þess að ferðinni lýkur ekki þegar þú lendir, endar hún ** þegar þú segir einhverjum frá henni**. Hér setur þú alla fyrri tíma frá 02 til að vinna með nýju orðaforða frá þessari.
+Þegar þú kemur heim geturðu **sagt frá ferðinni**. Notaðu orðaforða þessa kafla með þátíðarmyndunum úr 2. kafla.
 
-## Spurningarnar sem þeir spyrja þig
+## Spurningar sem þú gætir fengið
 
-> ***Zer moduz** oporrak?* — Hvernig var fríið þitt?
+> ***Zer moduz** oporrak?* — Hvernig var fríið?
 >
-> ***Nora joan zineten**?* — Hvar fórstu?
+> ***Nora joan zineten**?* — Hvert fóruð þið?
 >
-> ***Zenbat egun** egon zineten?* — Hve marga daga varstu þar?
+> ***Zenbat egun** egon zineten?* — Hvað voruð þið lengi?
 >
-> ***Zer ikusi zenuten**?* — Hvað sástu?
+> ***Zer ikusi zenuten**?* — Hvað sáuð þið?
 >
-> ***Eguraldi ona** egin zuen?* — Var veðrið gott?
+> ***Eguraldi ona** egin zuen?* — Var gott veður?
 
-## Sagan: Bygging sem virkar.
+## Að byggja upp ferðasögu
 
-**Þegar + hvar + það sem þú gerðir + acdote + úrskurðurinn.**
+**Hvenær + hvar + hvað þið gerðuð + stutt saga + hvernig ykkur líkaði.**
 
 > *Iaz, uztailean, **Siziliara joan ginen** lagun batzuekin. Hamar egun **egon ginen**. Herri txiki batean **lo egin genuen**, itsaso ondoan. Egunero hondartzara **jaisten ginen** eta arratsaldeetan herriak **bisitatzen genituen**. Egun batean **galdu egin ginen** mendian — bi ordu bide okerretik! — baina paisaia **ikusgarria zen**. Bertako janaria **probatu genuen**: goxo-goxoa. **Oso ondo pasatu genuen**; benetan **merezi izan zuen**.*
 
-Athugið að þú hefur þegar náð saman tímanum: *joan ginen* (specifisku punktum í tíma) + *jaisten ginen* (búðir á ferðinni) + *zen* ( lýsing).
+Taktu eftir hvernig þátíðarmyndirnar skiptast: *joan ginen* segir frá afmörkuðum atburði, *jaisten ginen* frá venju í ferðinni og *zen* lýsir aðstæðum.
 
-## Sýna setningar
+## Setningar til að segja hvernig þér líkaði
 
 | Íslenska | Baskneska |
 |---|---|
-| Við skemmtum okkur vel. | *Primeran pasatu genuen* |
+| Við skemmtum okkur konunglega | *Primeran pasatu genuen* |
 | Það var þess virði | *Merezi izan zuen* |
-| Við komum örugglega aftur. | *Itzuliko gara, seguru* |
-| Mér fannst það alls ekki gott. | *Ez zitzaidan batere gustatu* |
+| Við komum örugglega aftur | *Itzuliko gara, seguru* |
+| Mér líkaði það alls ekki | *Ez zitzaidan batere gustatu* |
 | Of margt fólk | *Jende gehiegi* |
-| Næst, með þér. | *Hurrengoan, zurekin* |
+| Næst með þér | *Hurrengoan, zurekin* |
 
-## Bylgjuhamfarirnar (aldrei sigurvegari)
+## Dæmi um þegar eitthvað fer úrskeiðis
 
 > *Itzuleran, **trena galdu genuen**. Hurrengoa bi ordu geroago **ateratzen zen**, eta geltokian afaldu **behar izan genuen**: makinako sandwich bat. Orain barre egiten dugu, baina momentuan… ez zen batere barregarria!* 😄
 

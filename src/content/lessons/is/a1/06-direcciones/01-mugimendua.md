@@ -33,13 +33,13 @@ exercises:
   prompt: Ég fer = Ni ___.
   answers:
   - noa
-  explanation: Sniðbundin form "joan" fyrir "ég" er "noa". Algengt í spurningum eins og "Nora noa?" → "Hvar ætla ég að fara?".
+  explanation: Einföld mynd *joan* með „ég“ er *noa*, eins og í *Nora noa?* („Hvert er ég að fara?“).
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Þú kemur = Zu ___.
   answers:
   - zatoz
-  explanation: '" Zatoz " er samsett form " etorri " fyrir " zu " (þú).'
+  explanation: '*Zatoz* er einföld mynd *etorri* með *zu* („þú“).'
 - id: ex-mu-mc1
   type: multiple-choice
   prompt: '"Nora zoaz?" þýðir...'
@@ -49,15 +49,15 @@ exercises:
   - Hvar ertu?
   - Hvar ertu að ganga?
   answer: 1
-  explanation: '" Nora " = hvert til; " zoaz " = þú ferð (syndaform " joan " fyrir " zu ").'
+  explanation: „Nora“ merkir „hvert“ og „zoaz“ merkir „þú ferð“. Það er einföld mynd *joan* með *zu*.
 - id: ex-mu-mc2
   type: multiple-choice
-  prompt: '"Sartu" og andstæða "irten" þýða:'
+  prompt: Hvað merkja „sartu“ og andstæðan „irten“, í þessari röð?
   options:
-  - að fara inn / út
-  - að fara upp / til að fara niður
-  - að fara / koma
-  - að opna / loka
+  - að fara inn / að fara út
+  - að fara upp / að fara niður
+  - að fara / að koma
+  - að opna / að loka
   answer: 0
 - id: ex-mu-fc
   type: flashcards
@@ -108,9 +108,9 @@ exercises:
     es: að fara niður
 ---
 
-Three basic verbs will come up all the time: **joan**(to go),**etorri**(to come), and**ibili**(to walk, "to move from one place to another"). All three have**synthetic** forms (without an auxiliary verb) that are used very frequently in the present tense — and it's a good idea to learn them as a block.
+Þrjár algengar hreyfingarsagnir eru **joan** (að fara), **etorri** (að koma) og **ibili** (að ganga eða vera á ferð). Allar þrjár hafa **einfaldar sagnmyndir** í nútíð. Þær beygjast sjálfar án hjálparsagnar. Gott er að læra myndir hverrar sagnar saman.
 
-## Joan — til að fara
+## *Joan* — að fara
 
 | Persóna | Formið | Íslenska |
 |---|---|---|
@@ -121,9 +121,9 @@ Three basic verbs will come up all the time: **joan**(to go),**etorri**(to come)
 | zuek | **zoazte** | þið farið |
 | haiek | **doaz** | þeir/þær/þau fara |
 
-> Lykilspurningin: ***Nora zoaz?*** Hvar ætlarðu? Við munum vinna á þessu í kennslunni 03.
+> ***Nora zoaz?*** merkir „Hvert ertu að fara?“ Þú æfir þessa spurningu í þriðju kennslustund.
 
-## Etorri — til að koma
+## *Etorri* — að koma
 
 | Persóna | Formið | Íslenska |
 |---|---|---|
@@ -134,45 +134,45 @@ Three basic verbs will come up all the time: **joan**(to go),**etorri**(to come)
 | zuek | **zatozte** | þið komið |
 | haiek | **datoz** | þeir/þær/þau koma |
 
-> Lykislausnið: ***Nondik zatoz? *** — Hvaðan komst þú? Við munum vinna á þessu í námskeiðinu 04.
+> ***Nondik zatoz?*** merkir „Hvaðan kemurðu?“ Þú æfir þessa spurningu í fjórðu kennslustund.
 
-## Ibili — til að ganga, til að hreyfa sig
+## *Ibili* — að ganga eða vera á ferð
 
 | Persóna | Formið | Íslenska |
 |---|---|---|
-| ni | **nabil** | Ég geng, ég færi mig um. |
+| ni | **nabil** | ég geng, ég er á ferð |
 | zu | **zabiltza** | þú gengur |
 | hura | **dabil** | hann/hún/það gengur |
-| gu | **gabiltza** | Við gengum |
-| zuek | **zabiltzate** | þú (pl.) ganga |
+| gu | **gabiltza** | við göngum |
+| zuek | **zabiltzate** | þið gangið |
 | haiek | **dabiltza** | þeir ganga |
 
-> *Ibili* er einnig notað til að spyrja "hvað ertu að gera": **Zer zabiltza? ** — Hvernig gengur? / Hvað ertu að gera? Það er mjög algeng heilsa á milli fólks sem þekkir hver annan.
+> Þú getur líka spurt **Zer zabiltza?** til að segja „Hvað segirðu gott?“ eða „Hvað ertu að bralla?“ Þannig heilsast kunningjar oft.
 
-## Önnur gagnleg hreyfingarverf
+## Aðrar algengar hreyfingarsagnir
 
 | Baskneska | Íslenska | Dæmi |
 |---|---|---|
-| *sartu* | að fara inn | *Tabernan sartu naiz. * — Ég er kominn inn í bar. |
-| *irten* | að fara, að fara út | *Etxetik irten naiz.* Ég er hættur að vera heima. |
-| *igo* | að fara upp, að klifra | *Eskailerak igo ditut.* Ég er kominn upp trappurnar. |
-| *jaitsi* | að fara niður | *Aldapa jaitsi dut. * — Ég er kominn niður hliðina. |
-| *iritsi / heldu* | að koma | *Iruñera iritsi naiz.* — Ég er kominn í Pamplona. |
+| *sartu* | að fara inn | *Tabernan sartu naiz.* — Ég er komin eða kominn inn á barinn. |
+| *irten* | að fara út | *Etxetik irten naiz.* — Ég fór að heiman. |
+| *igo* | að fara upp, að klifra | *Eskailerak igo ditut.* — Ég fór upp stigann. |
+| *jaitsi* | að fara niður | *Aldapa jaitsi dut.* — Ég fór niður brekkuna. |
+| *iritsi / heldu* | að koma á áfangastað | *Iruñera iritsi naiz.* — Ég er komin eða kominn til Pamplona. |
 
-## Af hverju synthétískar gerðir skipta máli
+## Einfaldar sagnmyndir
 
-In Basque, most verbs are conjugated with an **auxiliary** verb: *jan dut* (I have eaten), *ikusi dut* (I have seen). But a few very common verbs — among them **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — have their own "compact" (*synthetic*) conjugation that is used in the present tense. Since they appear so often, it's easier to memorize the six forms than to use roundabout constructions.
+Flestar baskneskar sagnir beygjast með **hjálparsögn**, eins og *jan dut* (ég hef borðað) og *ikusi dut* (ég hef séð). Nokkrar algengar sagnir, þar á meðal **joan**, **etorri**, **egon**, **ibili**, **eduki** og **jakin**, hafa líka einfaldar nútíðarmyndir. Þær eru svo tíðar að það borgar sig að læra myndirnar sex utan að.
 
-## Minniskonversjón
+## Stutt samtal
 
-> — *Aupa, nora zoaz?* Hvar ertu að fara?
+> — *Aupa, nora zoaz?* — Hæ, hvert ertu að fara?
 >
-> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* Ég ætla í banka og þú hvaðan kemur?
+> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — Ég er að fara í bankann. En hvaðan kemur þú?
 >
-> — *Lanetik **nator**.* Ég er að koma úr vinnunni.
+> — *Lanetik **nator**.* — Ég er að koma úr vinnunni.
 >
-> — *Eta Lide? Zer **dabil**?* — Og LideHvað er hún að gera?
+> — *Eta Lide? Zer **dabil**?* — En Lide? Hvað er hún að gera?
 >
-> — *Enkargutan **dabil**, batetik bestera.* Hún fer í verkefni, frá einum stað til annars.
+> — *Enkargutan **dabil**, batetik bestera.* — Hún er að sinna erindum út um allan bæ.
 
-> **Athugasemd:** samsettir formi eru miðstöðvar byggingarefni A1. Minntu þau í blokkum 2 (ni/zu ) eða 3 (gu/zuek/haiek ) með söng, skrifum og endurtekningum.
+> Æfðu einföldu sagnmyndirnar í tveggja eða þriggja orða hópum, til dæmis *ni/zu* og *gu/zuek/haiek*. Segðu þær upphátt og skrifaðu þær niður.

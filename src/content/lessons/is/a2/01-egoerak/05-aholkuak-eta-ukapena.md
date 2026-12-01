@@ -84,13 +84,13 @@ exercises:
     es: Reyndu að halda ró þinni
 ---
 
-Þessi námskeið samþættir þrjú þema í einingunni: við gefum ** ráð **, bann og tilmæli fyrir heilbrigðan líf. Þú ætlar að læra ** neikvæð álag ** og nokkrar mjög árangursríkar formúlur A2 til að gefa skoðanir um hvað ætti að gerast.
+Í þessari kennslustund nýtirðu orðaforða kaflans til að gefa ráð, setja bönn og mæla með heilbrigðum venjum. Þú lærir **neitandi boðhátt** og nokkur algeng orðasambönd til að segja hvað sé ráðlegt að gera.
 
-## Neikvætt: *ez* + samdráttur
+## Neitandi boðháttur með *ez* og lýsingarhætti þátíðar
 
-Einfaldasta formið og sú sem þú notar mest:
+Þetta er einfaldasta og algengasta formið.
 
-> **ez + þátttakendur**
+> **ez + lýsingarháttur þátíðar**
 
 | Íslenska | Baskneska |
 |---|---|
@@ -99,14 +99,14 @@ Einfaldasta formið og sú sem þú notar mest:
 | Ekki borða of mikið. | *Ez gehiegi jan* / *Ez jan gehiegi* |
 | Ekki hreyfa þig | *Ez mugitu* |
 | Ekki öskra | *Ez oihu egin* |
-| Vertu óhræddur. | *Ez izan beldurrik* |
+| Ekki vera hrædd(ur). | *Ez izan beldurrik* |
 | Ekki hlaupa. | *Ez korrika egin* |
 
-> Hlutdeild *-rik* birtist oft: *ez edan alkohol**ik***, *ez izan beldur**rik***. Það er svipað við að bæta við "hver" á íslensku: "drekktu ekki (einn) áfengi". Þú sást það stutt í A1, og með A2, það er góð hugmynd að geta þekkt það.
+> Hlutdeildarendingin *-rik* er algeng í neitun, til dæmis í *ez edan alkohol**ik*** og *ez izan beldur**rik***. Fyrra dæmið mætti orða „drekktu ekkert áfengi“. Þú sást endinguna á A1-stigi og nú er gott að læra að þekkja hana.
 
-## & Frumstilla: *ez ezazu*
+## Áhersla í neitandi boðhætti með *ez ezazu*
 
-Í formlegri texta eða þegar þú vilt leggja áherslu á banninn kemur eyðublaðinu með *ezazu*:
+Í formlegum texta eða til að leggja áherslu á bannið má nota *ezazu*.
 
 | Íslenska | Baskneska |
 |---|---|
@@ -114,46 +114,46 @@ Einfaldasta formið og sú sem þú notar mest:
 | Ekki gleyma. | *Ez ezazu ahaztu* |
 | Ekki opna. | *Ez ezazu ireki* |
 
-> Þetta form birtist oftar í skriflegri, á táknum og formlegri skrá. *ez hartu*, *ez ahaztu*, og *ez ireki* eru fullkomlega gild og miklu algengari.
+> Þú sérð þessa mynd helst í rituðu máli, á skiltum og í formlegu samhengi. Í daglegu tali eru *ez hartu*, *ez ahaztu* og *ez ireki* mun algengari og alveg réttar.
 
-## Ráðgjöf: *hobe duzu / komeni zaizu*
+## Að gefa ráð með *hobe duzu / komeni zaizu*
 
-Fyrir A2 eru hér tvær formúlur sem eru góðar til að minnast sem blokk:
+Á A2-stigi borgar sig að leggja eftirfarandi tvær setningagerðir á minnið:
 
-### *Hobe duzu + -tzea* — "það er betra að þú.."
+### *Hobe duzu + -tzea* merkir „þú ættir frekar að …“
 
 | Íslenska | Baskneska |
 |---|---|
 | Þú ættir frekar að hvíla þig | *Hobe duzu **deskantsatzea*** |
-| Best að þú farir snemma | *Hobe duzu goiz **joatea*** |
-| Betra að þú borðir ekki svona mikið | *Hobe duzu hainbeste **ez jatea*** |
+| Þú ættir frekar að fara snemma | *Hobe duzu goiz **joatea*** |
+| Það er betra að borða minna | *Hobe duzu hainbeste **ez jatea*** |
 
-Fjarlægari: **hobe litzateke** + *-tzea* — "Það væri betra."
+Varfærnari tillaga er **hobe litzateke** + *-tzea*, „það væri betra að …“.
 
-### *Komeni zaizu / komeni da* — "Það er ráðlegt fyrir þig / það er ráðlegt"
+### *Komeni zaizu / komeni da* merkir „þér væri hollt að … / það er ráðlegt að …“
 
 | Íslenska | Baskneska |
 |---|---|
-| Ráðlegt er að þú gangir meira | *Gehiago **ibiltzea** komeni zaizu* |
-| Það er ráðlagt að borða ávext. | *Fruta **jatea** komeni da* |
+| Þú hefðir gott af því að ganga meira | *Gehiago **ibiltzea** komeni zaizu* |
+| Það er gott að borða ávexti | *Fruta **jatea** komeni da* |
 | Það er ekki ráðlegt að reykja | *Erretzea **ez zaizu komeni*** |
 
-### Önnur gagnleg formúlur
+### Önnur gagnleg orðasambönd
 
-- *Garrantzitsua da + -tzea* — Það er mikilvægt..
-- *Beharrezkoa da + -tzea* — Það er nauðsynlegt..
-- *Saiatu + -tzen* — Til að reyna..
-- *Onena da + -tzea* — Það besta er..
+- *Garrantzitsua da + -tzea* — Það er mikilvægt að …
+- *Beharrezkoa da + -tzea* — Það er nauðsynlegt að …
+- *Saiatu + -tzen* — Að reyna að …
+- *Onena da + -tzea* — Best er að …
 
-> *Onena da goizean goiz altxatzea.* — Best er að vakna snemma á morgnana.
+> *Onena da goizean goiz altxatzea.* — Best er að fara snemma á fætur.
 
-## Hvernig á að gefa nokkrar ábendingar
+## Að gefa fleiri en eitt ráð
 
-Sameina nokkrar formúlur: tilmæli + bann + skýring.
+Þú getur sameinað nokkrar setningagerðir, til dæmis ráðleggingu, bann og skýringu.
 
 > *Bizimodu osasuntsua eduki nahi duzu? **Hartu** fruta egunero. **Egin** kirola astean hiru aldiz. **Ez erre** eta **ez edan alkohol askorik**. Eta gauean, **saiatu** zazpi-zortzi ordu lo egiten. **Hobe duzu** lasai egotea, urduri egotea baino.*
 
-## Mini-Ræður: Á skrifstofu næringarfræðingsins.
+## Stutt samtal hjá næringarfræðingi
 
 > *— Olatz, gehiegi pisatzen duzu eta tentsioa altu daukazu. Aldatu egin behar duzu.*
 >
@@ -161,14 +161,14 @@ Sameina nokkrar formúlur: tilmæli + bann + skýring.
 >
 > *— **Hartu** barazkiak egunero. **Ez jan** azukrea. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
-## Bánir á skilti
+## Bönn á skiltum
 
 Dæmigerð orðasambönd sem þú sérð á börum, almenningsgörðum og rútum:
 
 - *EZ ERRE* — Reykingar bannaðar
 - *EZ UKITU* — Ekki snerta
-- *ARRETA: ZAKURRA. EZ SARTU* — Aðvörun: hundur. Ekki má gefa lyfið inn.
+- *ARRETA: ZAKURRA. EZ SARTU* — Varúð, hundur. Óviðkomandi bannaður aðgangur.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — Gakktu ekki á miðjum veginum.
-- *MESEDEZ, EZ EGIN ZARATARIK* — Ekki hafa hátt.
+- *MESEDEZ, EZ EGIN ZARATARIK* — Vinsamlegast hafið ekki hátt.
 
-> **Kultúrleg viðmerking:** í mörgum baskabæjum eru opinberir skilti ** tvíþótta** eða aðeins á baskíska. Að þekkja algengustu bann (*ez sartu, ez ukitu, ez erre, ez aparkatu*) hjálpar þér að komast sjálfstætt. Það er góð æfingu: þegar þú gengur í gegnum vasknesku bæ, reyndu að lesa allar skiltin áður en þú skoðar spænsku.
+> **Menning:** Í mörgum bæjum í Baskalandi eru skilti á tveimur tungumálum eða eingöngu á basknesku. Þér gengur betur að rata ef þú þekkir algeng bönn eins og *ez sartu, ez ukitu, ez erre, ez aparkatu*. Þegar þú gengur um baskneskumælandi bæ geturðu æft þig með því að lesa skiltin fyrst á basknesku.

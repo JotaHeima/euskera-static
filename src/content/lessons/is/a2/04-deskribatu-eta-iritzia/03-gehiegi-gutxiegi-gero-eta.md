@@ -49,7 +49,7 @@ exercises:
   - eu: txikiegia
     es: of lítið
   - eu: garestiegia
-    es: of dýr
+    es: of dýrt
   - eu: beroegia
     es: of heitt
   - eu: goizegi
@@ -80,120 +80,120 @@ exercises:
   - eu: gero eta gutxiago
     es: sífellt minna
   - eu: pixka bat berandu
-    es: aðeins of seint
+    es: svolítið seint
   - eu: askoz hobeto
-    es: miklu betri
+    es: miklu betur
 ---
 
-Þessi lexía lýkur samanburði við tvö brot til viðbótar:
+Hér notarðu samanburð til að lýsa tvennu:
 
-1. **Færð og galla** (-egi, gehiegi, gutxiegi).
-2. **Vaxandi samanburður** (Meira og meira og minna: *gero eta...*).
+1. **Of miklu eða of litlu** með *-egi, gehiegi* og *gutxiegi*.
+2. **Breytingu eftir því sem tíminn líður** með *gero eta...* („sífellt meira“ eða „sífellt minna“).
 
-Auk nokkurra gagnlegra breyta til að bæta við teljara (*pixka bat, askoz, dezente*).
+Þú lærir líka að útskýra hversu mikill munurinn er með *pixka bat, askoz* og *dezente*.
 
-## Hinn eftirfylgjandi -**egi** — "too"
+## Ending -**egi** merkir „of“
 
-Til að segja eitthvað er **ofurstór**, þú bætir **-egi** við eignaorð (og svo loks **-a** ef það fer með ákveðnum nafnorð):
+Þú bætir **-egi** við lýsingarorð til að segja að eitthvað sé of stórt, of dýrt o.s.frv. Ef orðið er ákveðið bætist **-a** þar á eftir.
 
-| & Móttakandi | Of mikil |
+| Lýsingarorð | Með endingunni -egi |
 |---|---|
-| *handia* (stór) | *handi**egia*** (of stórt) |
-| *txikia* (lítil) | *txiki**egia*** |
-| *garestia* (kostnaðarsamur) | *garesti**egia*** |
-| *beroa* (heit) | *bero**egia*** |
-| *hotza* (kvef) | *hotz**egia*** |
-| *zaila* (júkdómar | *zail**egia*** |
-| *azkarra* (hratt) | *azkarr**egia*** |
+| *handia* (stór) | *handi**egia*** (of stór) |
+| *txikia* (lítill) | *txiki**egia*** |
+| *garestia* (dýr) | *garesti**egia*** |
+| *beroa* (heitur) | *bero**egia*** |
+| *hotza* (kaldur) | *hotz**egia*** |
+| *zaila* (erfiður) | *zail**egia*** |
+| *azkarra* (hraður) | *azkarr**egia*** |
 
-> *Alkandora hau **handiegia** da niretzat.* — Þessi skyrta er of stór fyrir mig.
+> *Alkandora hau **handiegia** da niretzat.* — Þessi skyrta er of stór á mig.
 >
 > *Kafea **beroegi** dago.* — Kaffið er of heitt.
 >
-> *Ikastaroa **zailegia** zen guretzat.* — En það var of erfitt fyrir okkur.
+> *Ikastaroa **zailegia** zen guretzat.* — Námskeiðið var of erfitt fyrir okkur.
 
 ## *Gehiegi* og *gutxiegi*
 
-Sem sjálfstæðar orðorð:
+Þessi orð geta staðið sem sjálfstæð atviksorð:
 
 | Íslenska | Baskneska |
 |---|---|
 | Of mikið | *gehiegi* |
-| Allt of lítið / ekki nóg | *gutxiegi* |
+| Of lítið | *gutxiegi* |
 | Of margt fólk | *jende **gehiegi*** |
-| Allt of lítið vatn. | *ur **gutxiegi*** |
+| Of lítið vatn | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — Ég hef borðað of mikið.
 >
-> *Gutxiegi lo egiten duzu.* — Þú svefnir of lítið.
+> *Gutxiegi lo egiten duzu.* — Þú sefur of lítið.
 >
-> *Hori **gehiegi** da niretzat.* — Það er of mikið fyrir mig.
+> *Hori **gehiegi** da niretzat.* — Þetta er of mikið fyrir mig.
 
-## Framsækinn samanburður: *gero eta + -ago*
+## Breyting með *gero eta + -ago*
 
-Fyrir "**meira og meira X**" eða "** minna og minna X**" notar Baski mjög orðalag formúlu:
+Þú getur notað *gero eta* til að segja „sífellt meira“ eða „sífellt minna“:
 
-> **gero eta + viðmerki/viðmerki-ago(a)**
+> **gero eta + lýsingarorð eða atviksorð með -ago(a)**
 
 | Íslenska | Baskneska |
 |---|---|
-| Allt dýrari | *Gero eta **garestiagoa*** |
+| Sífellt dýrara | *Gero eta **garestiagoa*** |
 | Sífellt kaldara | *Gero eta **hotzagoa*** |
-| Bæri og betri | *Gero eta **hobea*** |
-| Versnandi og verra | *Gero eta **okerragoa*** |
-| Sífellt fleiri | *Gero eta **gehiago*** |
-| Minna og minna | *Gero eta **gutxiago*** |
-| Hratt og hraðar. | *Gero eta **azkarrago*** |
-| Langs og hægri | *Gero eta **polikiago*** |
+| Sífellt betra | *Gero eta **hobea*** |
+| Sífellt verra | *Gero eta **okerragoa*** |
+| Sífellt meira | *Gero eta **gehiago*** |
+| Sífellt minna | *Gero eta **gutxiago*** |
+| Sífellt hraðar | *Gero eta **azkarrago*** |
+| Sífellt hægar | *Gero eta **polikiago*** |
 
-> *Bilbo gero eta handiagoa da.* — Bilbao er að verða stærri og stærri.
+> *Bilbo gero eta handiagoa da.* — Bilbao verður sífellt stærri.
 >
-> *Eguraldia gero eta okerrago dago.* — Veðrið er að versna.
+> *Eguraldia gero eta okerrago dago.* — Veðrið verður sífellt verra.
 >
-> *Gazteek gero eta gutxiago hitz egiten dute euskaraz.* — Ungt fólk talar basknesku æ sjaldnar.
+> *Gazteek gero eta gutxiago hitz egiten dute euskaraz.* — Ungt fólk talar sífellt minna á basknesku.
 
-> **Miðbaugs- oddur:** *gero eta* literally means "later and" — the idea is "later, and later, and then more..". It's the Basque way of expressing progression.
+> *Gero eta* merkir bókstaflega „svo og“. Með miðstigi gefur það til kynna breytingu sem heldur áfram.
 
-## *Hain* — "svo (með eða án þess að gera það)
+## *Hain* merkir „svo“ í játun og neitun
 
 | Íslenska | Baskneska |
 |---|---|
 | Það er svo stórt | *Hain handia da* |
-| Það er ekki svo dýrt. | *Ez da **hain** garestia* |
+| Það er ekki svo dýrt | *Ez da **hain** garestia* |
 | Það er svo fallegt! | *Hain polita da!* |
 
-> Fyrir "ekki sem.." notarðu *bezain* - Fyrirtaks lexía:
+> Til að segja „ekki eins … og …“ notarðu *bezain* úr fyrri kennslustund:
 >
-> *Ez da zuk uste duzun bezain ona.* — Þetta er ekki eins gott og þú heldur.
+> *Ez da zuk uste duzun bezain ona.* — Það er ekki eins gott og þú heldur.
 
-## Mikilvægi
+## Að tilgreina hversu mikill munurinn er
 
-Til að bæta teljari við samanburð:
+Þú getur gefið til kynna hversu mikill munurinn er með eftirfarandi orðum:
 
 | Íslenska | Baskneska | Dæmi |
 |---|---|---|
-| Örlítið | *pixka bat* | *Pixka bat handiagoa* ( aðeins stærri) |
-| Örlítið | *zerbait / zertxobait* | *Zertxobait txikiagoa* ( aðeins minni) |
-| Nokkurn veginn. | *dezente* | *Dezente hobea* ( (Það er bara betra) |
-| Mikið | *askoz* | *Askoz hobea* (miklu betra) |
-| Heilmikið | *askoz hobea / askoz garestiagoa* | |
+| Aðeins | *pixka bat* | *Pixka bat handiagoa* (aðeins stærra) |
+| Örlítið | *zerbait / zertxobait* | *Zertxobait txikiagoa* (örlítið minna) |
+| Talsvert | *dezente* | *Dezente hobea* (talsvert betra) |
+| Miklu | *askoz* | *Askoz hobea* (miklu betra) |
+| Mun meira | *askoz hobea / askoz garestiagoa* | |
 
-> *Etxe hau zurea **baino askoz** handiagoa da.* — Húsið er miklu stærra en þitt.
+> *Etxe hau zurea **baino askoz** handiagoa da.* — Þetta hús er miklu stærra en þitt.
 >
 > *Pixka bat goizago etorriko naiz.* — Ég kem aðeins fyrr.
 
-## *Hain... ezen* / *hainbeste...* (formlegur skrá)
+## *Hain... ezen* og *hainbeste...* í formlegra máli
 
-Handan strangra viða A2 Það er gagnlegt að þekkja þetta:
+Gott er að þekkja líka þessar myndir:
 
-- *Hain* + tilgreining + *non/ezen* — svo.. að : *Hain pozik zegoen, non kantatzen hasi zen* ( hann var svo ánægður að hann byrjaði að syngja).
-- *Hainbeste* — svo mikið/mikið (magn líkamsfræða): *Hainbeste lan dago!*
+- *Hain* + lýsingarorð + *non/ezen*: „svo … að …“. *Hain pozik zegoen, non kantatzen hasi zen* („hann var svo glaður að hann fór að syngja“).
+- *Hainbeste* merkir „svona mikið“ með áherslu. *Hainbeste lan dago!*
 
-## Mini-texti
+## Stuttur texti
 
 > *Garazi sukaldari ona da, baina kafea **beroegi** ipintzen du beti. Lehengo egunean **hain bero** zegoen, ezen ezin nuen edan! Eta hori ez da dena: pintxo bakoitzean olio **gehiegi** botatzen du. **Pixka bat gutxiago** beharko luke. Hala ere, hura **gero eta hobea** da: orain dela urtebete askoz **okerragoa** zen.*
 
-## Mini-Viðræður
+## Stutt samtal
 
 > *— Olatz, etxe berri hori zer moduz?*
 >
@@ -203,4 +203,4 @@ Handan strangra viða A2 Það er gagnlegt að þekkja þetta:
 >
 > *— **Gero eta zailagoa** da etxebizitza on bat aurkitzea. Prezioak **gero eta altuagoak** dira eta etxebizitza on guztiek dute lehia **gehiegi**.*
 
-> **Kultúrleg viðmerking:** skortur á hagkvæmum húsnæði (*etxebizitza*) er endurtekinn efni í öllum A2 hæð umræðu um nútímaviðburði: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Þessi námskeið gefur þér orðabókin til að taka þátt.
+> **Menning:** Skortur á húsnæði á viðráðanlegu verði er algengt umræðuefni. Þú getur notað orðasambönd á borð við *gero eta garestiago* („sífellt dýrara“), *pisu eskuragarri gutxiegi* („of fáar íbúðir á viðráðanlegu verði“) og *askoz okerrago lehen baino* („miklu verra en áður“).

@@ -28,30 +28,30 @@ exercises:
     es: blaðamaður
 - id: ex-10-02-mc1
   type: multiple-choice
-  prompt: Hver er polizia?
+  prompt: Hvað merkir *polizia*?
   options:
-  - Lækni
-  - Lögreglustjóri
-  - Fréttamann
-  - Kokk
+  - Læknir
+  - Lögreglumaður
+  - Blaðamaður
+  - Kokkur
   answer: 1
-  explanation: '"Polizia" = lögreglumaður. Það er lánorð, en baskaformurinn með greininni er "polizia" ( án þess að auka loks -a).'
+  explanation: '*Polizia* merkir „lögreglumaður“. Orðið er tökuorð og fær ekkert annað *-a* þegar það stendur með greini.'
 - id: ex-10-02-mc2
   type: multiple-choice
-  prompt: Mekanikaria virkar með...
+  prompt: Við hvað vinnur *mekanikaria*?
   options:
-  - sjúkir
+  - sjúklinga
   - bækur
   - bílar
   - börn
   answer: 2
-  explanation: '"Mekanikaria" er vélstjóri; þeir vinna yfirleitt í bílskúrum með bílum.'
+  explanation: '*Mekanikaria* merkir „vélvirki“. Vélvirki vinnur oft við bíla á verkstæði.'
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: Ég er nemandi = Ni ___ naiz.
   answers:
   - ikaslea
-  explanation: '"Ikaslea" = nemandi. Mundu að á baska er sagt "ég er X" "Ni X-a naiz", með nafninu + greininni "-a".'
+  explanation: '*Ikaslea* merkir „nemandi“. Þegar þú segir „ég er X“ notarðu *Ni X-a naiz*: nafnorðið fær greininn *-a*.'
 - id: ex-10-02-fc
   type: flashcards
   cards:
@@ -101,9 +101,9 @@ exercises:
     es: Við hvað vinnurðu?
 ---
 
-Í þessari námskeið **er fjallað um** atvinnurekjur sem þú hefur séð þegar í persónuupplýsingunni. Hér er stærri listi, með áherslu á þá sem koma fram í sögum og daglegum samræðum um nágrannar.
+Þú hefur þegar lært nokkur starfsheiti í kaflanum um persónulýsingar. Hér bætum við við heitum sem koma oft fyrir í sögum og spjalli um nágranna.
 
-## Fljótlega yfirlit
+## Stutt upprifjun
 
 | Baskneska | Íslenska |
 |---|---|
@@ -114,7 +114,7 @@ exercises:
 | *jubilatua* | á eftirlaunum |
 | *langabea* | atvinnulaus |
 
-## Fjárhækkun
+## Fleiri starfsheiti
 
 | Baskneska | Íslenska |
 |---|---|
@@ -125,49 +125,49 @@ exercises:
 | *abokatua* | lögfræðingur |
 | *arkitektoa* | arkitekt |
 | *polizia* | lögreglumaður |
-| *suhiltzailea* | slökkvilið |
+| *suhiltzailea* | slökkviliðsmaður |
 | *dendaria* | verslunarmaður |
 | *zerbitzaria* | þjónn |
 | *mekanikaria* | vélvirki |
 | *igeltseroa* | múrari |
 | *nekazaria* | bóndi |
 | *arrantzalea* | sjómaður |
-| *gidaria* | ökumann |
+| *gidaria* | ökumaður |
 | *administrazioko langilea* | stjórnsýslustarfsmaður |
 
-## Þeim er sagt að þeir hafi verið í starfi
+## Endingarnar í starfsheitum
 
-Ef þú tekur eftir, hafa mörg starfsemi einkennandi fylgjur:
+Í mörgum starfsheitum má þekkja þessar endingar:
 
-- **`-ari` / `-lari`** → "þessi sem er tileinkaður...": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → "þessi sem gerir"...: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
-- **`-zain` / `-zai`** → "vörður...": *erizain* (varðarmaður sjúkra = hjúkrunarfræðingur), *atezaina* (dýrmann).
-- **`-tzaile`** → framleiðandi form: *saltzailea* (sölufólk), *suhiltzailea* (eldingar).
+- **-ari / -lari** → „sá sem fæst við …“: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
+- **-le** → „sá sem gerir …“: *irakasle*, *idazle*, *ikasle*, *arrantzale*.
+- **-zain / -zai** → „sá sem gætir …“: *erizain* („sá sem annast sjúka“, hjúkrunarfræðingur), *atezaina* (dyravörður).
+- **-tzaile** → algeng ending, til dæmis í *saltzailea* (sölumaður) og *suhiltzailea* (slökkviliðsmaður).
 
-Að vita hvernig þú getur greint þessa fylgihlutföng hjálpar þér **Gættu** nýr atvinnurekjur án orðabók.
+Ef þú þekkir endingarnar geturðu giskað á merkingu óþekktra starfsheita án orðabókar.
 
-## "Hefur verið atvinnulíf X"
+## Að segja við hvað einhver starfar
 
-Þú veist nú þegar hvernig þeir voru í fyrstu:
+Þú þekkir þetta mynstur úr fyrri köflum:
 
-- **Ni medikua naiz.** Ég er læknir.
-- **Bera kazetaria da. ** — Hann/hún er blaðamaður.
-- **Gu ikasleak gara. ** — Við erum nemendur.
+- **Ni medikua naiz.** — Ég er læknir.
+- **Bera kazetaria da.** — Hann eða hún er blaðamaður.
+- **Gu ikasleak gara.** — Við erum nemendur.
 
-> Mikilvægt: Til að nefna starfsemi almennt þarf `-a`: *medikua*, *kazetaria* greinin. (Í talað máli heyrir þú einnig *mediku naiz*, án greinarinnar; bæði eyðublöðin eru gildir en í þessu námskeiðinu notum við eyðublöðið með `-a`.)
+> Starfsheiti standa hér með greininum *-a*, til dæmis *medikua* og *kazetaria*. Í talmáli heyrirðu líka *mediku naiz* án greinis. Báðar gerðir eru réttar.
 
-## Spurning um atvinnurekjur
+## Að spyrja um starf
 
 | Spurning | Íslenska |
 |---|---|
 | *Zer da zure lanbidea?* | Við hvað starfarðu? |
 | *Zertan egiten duzu lan?* | Við hvað vinnurðu? |
 | *Non egiten duzu lan?* | Hvar vinnurðu? |
-| *Zer da bere lana?* | Hver er hans/ hennar starf? |
+| *Zer da bere lana?* | Við hvað vinnur viðkomandi? |
 
-Og svara um sjálfan þig eða einhvern annan:
+Dæmi um svör um sjálfan þig eða aðra:
 
-- *Ikaslea naiz, baina dendari moduan ere lan egiten dut. * — Ég er nemandi en ég vinn líka sem verslunarstjóri.
-- *Bera erizaina da, ospitalean lan egiten du. * — Hann/hon er hjúkrunarfræðingur, hann/hon vinnur á sjúkrahúsi.
+- *Ikaslea naiz, baina dendari moduan ere lan egiten dut.* — Ég er nemandi en vinn líka við afgreiðslu.
+- *Bera erizaina da, ospitalean lan egiten du.* — Viðkomandi er hjúkrunarfræðingur og vinnur á sjúkrahúsi.
 
-> **Athugasemd:** á baska, segja "ég er karlskjúkrunarfræðingur" eða "ég er kvenkyns sjúkraþjálfari" er sagt á sama hátt: **erizaina naiz**.
+> **Athugaðu.** *Erizaina naiz* merkir „ég er hjúkrunarfræðingur“ óháð kyni. Basknesk nafnorð hafa ekki málfræðilegt kyn.

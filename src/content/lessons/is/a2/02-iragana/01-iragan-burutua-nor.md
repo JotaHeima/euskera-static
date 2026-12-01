@@ -5,7 +5,7 @@ code: 01-iragan-burutua-nor
 unit: 02-iragana
 level: a2
 order: 1
-title: Iragan burutua NOR — þátíð izan og egon
+title: Iragan burutua NOR — izan og egon í þátíð
 estimatedMinutes: 13
 covers:
 - a2-past-nor
@@ -73,7 +73,7 @@ exercises:
   - eu: duela bi urte
     es: fyrir tveimur árum
   - eu: orduan
-    es: síðan
+    es: þá
 - id: ex-a2-ir1-mp
   type: match-pairs
   pairs:
@@ -91,48 +91,48 @@ exercises:
     es: Fyrir ári
 ---
 
-Þú veist þegar **framandi fortíð** (*joan naiz*, *jan dut*) frá A1. Í A2 þú tekur ákveðna skref: **fullkomið fortíð** (*iragan burutua*). Það er jafngildir "ég var / ég gerði / ég sagði" sem þú notar til að segja lokað, fjarlæg eða langt liðinn atburðir.
+Þú þekkir þegar **nýliðna tíð** (*joan naiz*, *jan dut*) frá A1-stigi. Nú lærirðu að nota **lokið horf í þátíð** (*iragan burutua*) til að segja frá liðnum atburðum eins og „ég fór“, „ég gerði“ og „ég sagði“.
 
-Þessi fyrri kennsla snýst um NOR gerfsemi : **izan** og **egon** í fortíðartíma.
+Hér skoðum við tvær **NOR-sagnir**, *izan* og *egon*, í þátíð.
 
-## (Fremst tíma *izan* ( að vera)
+## *Izan* („að vera“) í þátíð
 
 | Fornafn | Þátíð | Íslenska |
 |---|---|---|
 | ni | **nintzen** | ég var |
 | zu | **zinen** | þú varst |
-| hura | **zen** | það var/hann/hún |
+| hura | **zen** | hann/hún/það var |
 | gu | **ginen** | við vorum |
 | zuek | **zineten** | þið voruð |
 | haiek | **ziren** | þau voru |
 
-> Tillaga: Síðasta **n** birtist í öllum myndum (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). Það er klassískt merki fortíðar á baska.
+> Allar myndirnar enda á **n** (n**intzen**, zi**nen**, ze**n**, gi**nen**, zi**ne**ten, zir**en**). Það er algengt einkenni þátíðar í basknesku.
 
-## Síðkomnar *egon* (to be) — synthetic
+## Ósamsettar þátíðarmyndir *egon* („að vera“)
 
-*Egon* hefur samsett form í fyrri tíma, jafngildir núverandi tíma *nago/zaude/dago...*:
+Ósamsettar þátíðarmyndir *egon* svara til nútíðarmyndanna *nago/zaude/dago...*:
 
 | Fornafn | Þátíð | Íslenska |
 |---|---|---|
 | ni | **nengoen** | ég var |
 | zu | **zeunden** | þú varst |
-| hura | **zegoen** | það var/hann/hún |
+| hura | **zegoen** | hann/hún/það var |
 | gu | **geunden** | við vorum |
 | zuek | **zeundeten** | þið voruð |
 | haiek | **zeuden** | þau voru |
 
-> Í hversdagslegu talinu er einnig gildilegt að nota **egon nintzen / egon zen** o.s.frv., með aðstoðarform.
+> Í daglegu tali er líka rétt að nota hjálparsögn og segja **egon nintzen / egon zen** o.s.frv. Ósamsettu myndirnar geta hljómað formlegri eða bókmenntalegri, en þú heyrir þær samt oft.
 
-## Lýsing: fyrri *izan* vs. fortíð *egon*
+## Munurinn á *izan* og *egon* í þátíð
 
-Eins og í nútímanum og í fyrri tíma heldurðu skilningunni á milli:
+Sömu reglur gilda í þátíð og í nútíð:
 
-- **Gæði / auðkenni** → *izan*: *Egoitz medikua zen* (Egoitz var læknir).
-- **Tímabundið ástand / staðsetning** → *egon*: *Egoitz pozik zegoen* (Egoitz var hamingjusamur) / *Egoitz Bilbon zegoen* (Egoitz var í Bilbao).
+- **Eiginleiki eða auðkenni** → *izan*: *Egoitz medikua zen* (Egoitz var læknir).
+- **Tímabundið ástand eða staðsetning** → *egon*: *Egoitz pozik zegoen* (Egoitz var glaður) / *Egoitz Bilbon zegoen* (Egoitz var í Bilbao).
 
-## Fullt fyrri merkjar
+## Tímaorð fyrir liðna atburði
 
-Til að setningin hljómi eins og lokað fortíðarröðun notar Baski tímasetningar:
+Eftirfarandi tímaorð hjálpa þér að segja hvenær liðinn atburður gerðist.
 
 | Íslenska | Baskneska |
 |---|---|
@@ -145,32 +145,32 @@ Til að setningin hljómi eins og lokað fortíðarröðun notar Baski tímasetn
 | Fyrir tveimur árum | *Duela bi urte* |
 | Fyrir löngu síðan | *Aspaldian* / *Duela urte asko* |
 | Þá | *Orduan* |
-| Inn 2010 | *2010ean* |
+| Árið 2010 | *2010ean* |
 
-## Týpískir mynstur
+## Dæmi um notkun
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Í gær var ég heima í allan morgun.
+> *Atzo ni etxean **nintzen** goiz osoan.* — Í gær var ég heima allan morguninn.
 >
-> *Joan den urtean Garazi Frantzian **zegoen**.* — Í fyrra Garazi var í Frakklandi.
+> *Joan den urtean Garazi Frantzian **zegoen**.* — Í fyrra var Garazi í Frakklandi.
 >
-> *Duela hamar urte ikaskideak **ginen**.* — Fyrir tíu árum vorum við bekkjarsystkini.
+> *Duela hamar urte ikaskideak **ginen**.* — Fyrir tíu árum vorum við bekkjarfélagar.
 >
-> *Bart kalean jende asko **zegoen**.* — Í gær var fullt af fólki á götunni.
+> *Bart kalean jende asko **zegoen**.* — Í gærkvöldi var margt fólk á götunni.
 >
 > *Haurrak gu **ginen**, eta orain helduak gara.* — Við vorum börnin og nú erum við fullorðin.
 
-## Negrun
+## Neitun
 
-Alveg eins og í nútíðinni: **ez** fyrir framan sögnina.
+Líkt og í nútíð kemur **ez** á undan sögninni.
 
 > *Atzo ez nintzen lanean egon.* — Í gær var ég ekki í vinnunni.
 >
-> *Ainara ez zegoen pozik orduan.* — Ainara var ekki ánægður þá.
+> *Ainara ez zegoen pozik orduan.* — Ainara var ekki ánægð þá.
 >
-> *Gu ez ginen ikaskideak.* — Við vorum ekki í bekk.
+> *Gu ez ginen ikaskideak.* — Við vorum ekki bekkjarfélagar.
 
-## Mini-texti
+## Stuttur texti
 
 > *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Astebururo telefonoz hitz egiten zuen amarekin.*
 
-> **Athugasemd:** í þessum kafla, *zen* (var) og *zegoen* (var) samvistarlífið ásamt öðrum myndum sem við munum sjá í næstu kennslustundum. 2: að vinna saman úr fyrri formum.
+> **Athugasemd:** Í textanum koma bæði *zen* („var“) og *zegoen* („var“) fyrir, ásamt öðrum myndum sem við skoðum í næstu kennslustundum. Markmið kaflans er að læra að nota ólíkar þátíðarmyndir í frásögn.

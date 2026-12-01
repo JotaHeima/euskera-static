@@ -100,31 +100,31 @@ exercises:
     es: Það er ókeypis
 ---
 
-Síðasti yfirmaður fullorðinslífsins: **pappír**anda: með tíu vel valinum orðum (*agiria, hitzordua, bete, epea…*) you'll survive any counter — in Basque, no less, with a free smile from the civil servant.
+Hér lærirðu orð sem nýtast við **opinber erindi**, eins og *agiria, hitzordua, bete* og *epea*. Með þeim geturðu pantað tíma, fyllt út umsókn og spurt hvaða skjöl þú þarft að koma með.
 
-## Orðabók pappírvinnunnar
+## Orðaforði um opinber erindi
 
 | Íslenska | Baskneska |
 |---|---|
-| Borgarhöllin | *udaletxea* |
-| Skrá yfir bæjarbúa / til að skrá | *errolda / erroldatu* |
-| Skírteini opinberrar skráningar | *errolda-agiria* |
-| Skjalinn / vottorðið | *agiria* |
-| Auðkenniskortið | *NANa* |
-| Ökumennskort | *gidabaimena* |
-| Forritið | *eskabidea* |
-| Til að fylla út | *bete* |
-| Áætlun / skiptin | *hitzordua / txanda* |
-| Tímamörk | *epea* |
-| The counter | *leihatila* |
+| Ráðhús | *udaletxea* |
+| Íbúaskrá / skrá lögheimili | *errolda / erroldatu* |
+| Lögheimilisvottorð | *errolda-agiria* |
+| Skjal / vottorð | *agiria* |
+| Persónuskilríki | *NANa* |
+| Ökuskírteini | *gidabaimena* |
+| Umsókn | *eskabidea* |
+| Að fylla út | *bete* |
+| Bókaður tími / biðröð | *hitzordua / txanda* |
+| Frestur | *epea* |
+| Afgreiðslugluggi | *leihatila* |
 
-## Beiðni um að fá að mæta í viðtal (núverandi helgisiður)
+## Að panta tíma
 
-> ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — Þú verður að panta tíma fyrirfram, á vefnum eða í síma.
+> ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — Panta þarf tíma fyrirfram á vefnum eða í síma.
 >
-> *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — Ég hef tíma til dagsins kl. 11 fyrir bæjarskrá.
+> *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — Ég á bókaðan tíma í dag klukkan ellefu til að skrá lögheimili.
 
-## Við borðið
+## Við afgreiðsluna
 
 > *— Egun on. **Errolda-agiri bat behar dut**, banketxerako.*
 >
@@ -138,12 +138,12 @@ Síðasti yfirmaður fullorðinslífsins: **pappír**anda: með tíu vel valinum
 >
 > *— Ez, lasai, edonoiz etor zaitezke. Baina **hitzordua eskatu** lehenago, e!*
 
-## Þrír frásendur um lífsstörfum
+## Gagnlegar spurningar
 
 > ***Zer agiri ekarri behar ditut**?* — Hvaða skjöl þarf ég að koma með?
 >
-> ***Noiz arte** daukat epea?* — Hver er frestur?
+> ***Noiz arte** daukat epea?* — Hvenær rennur fresturinn út?
 >
-> ***Nork sinatu behar du**?* — Hver þarf að skrifa undir?
+> ***Nork sinatu behar du**?* — Hver á að skrifa undir?
 
-> **Athugasemd:** *hitzordua* er bókstaflega "orðstund" (*hitza* + *ordua*) — Það er sama orðið. samhengið (og andlitið sem þú setur upp) gerir afganginn.
+> **Athugasemd:** *Hitzordua* er sett saman úr *hitza* („orðið“) og *ordua* („tíminn“). Það getur merkt læknistíma, bókaðan tíma í ráðhúsinu eða stefnumót. Samhengið segir til um merkinguna.

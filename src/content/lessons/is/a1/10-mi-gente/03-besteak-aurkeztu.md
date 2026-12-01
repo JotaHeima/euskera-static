@@ -14,33 +14,33 @@ covers:
 exercises:
 - id: ex-10-03-mc1
   type: multiple-choice
-  prompt: Hvernig kynntir þú einhvern sem er við hliðina á þér? "Þetta er vinur minn"
+  prompt: Hvernig kynnirðu vin sem stendur hjá þér? „Þetta er vinur minn.“
   options:
   - Hau nire laguna da
   - Ni nire laguna naiz
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: Til að kynna einhvern notarðu sýnishorninn " hau " (þetta) + fyrirvara + " da " (trjándan persónuskilda).
+  explanation: Þegar þú kynnir einhvern notarðu ábendingarfornafnið *hau* („þetta“), nafn eða lýsingu og svo *da* („er“, þriðja persóna eintölu).
 - id: ex-10-03-fb1
   type: fill-in-blank
-  prompt: Hann er nágrann minn. ___ nire bizilaguna da.
+  prompt: „Hann er nágranni minn“ = ___ nire bizilaguna da.
   answers:
   - Bera
   - bera
   - Hura
   - hura
-  explanation: '"Bera" eða "hura" þýðir hann/hún á baska. "Bera" er algengasta forminn í hversdagslegu talinu.'
+  explanation: '*Bera* og *hura* merkja „hann“ eða „hún“. Í daglegu tali er *bera* algengara.'
 - id: ex-10-03-mc2
   type: multiple-choice
   prompt: '"Bera nire lankidea da" þýðir...'
   options:
-  - Ég er samstarfsmaður hans.
+  - Ég er vinnufélagi hans
   - Þú ert samstarfsmaður minn
   - Hann er vinnufélagi minn.
-  - Við höfum samstarfsmann
+  - Við eigum vinnufélaga
   answer: 2
-  explanation: '" Bera " = hann/hún, "lankidea" = samstarfsmaður, " da " = er.'
+  explanation: '*Bera* merkir „hann“ eða „hún“, *lankidea* merkir „vinnufélagi“ og *da* merkir „er“.'
 - id: ex-10-03-mp
   type: match-pairs
   pairs:
@@ -79,68 +79,68 @@ exercises:
     es: Þekkirðu hann/hana?
 ---
 
-So far you've learned to talk about yourself (*Ni X naiz*) and about the person you're talking to (*Zu X zara*). In this lesson, you'll add the missing piece: **talking about someone else**, introducing them, saying who they are and what they do.
+Þú hefur lært að tala um sjálfa þig eða sjálfan þig (*Ni X naiz*) og viðmælanda þinn (*Zu X zara*). Hér lærirðu að **kynna aðra manneskju**, segja hver hún er og hvað hún gerir.
 
-## Sýningar
+## Ábendingarfornöfn
 
-Á baska eru þrjár næstumshæfni með þremur sýningar. Þú notar þær stöðugt til að kynna einhvern.
+Á basknesku eru þrjú ábendingarfornöfn eftir því hve langt frá þér og viðmælanda þínum hlutirnir eða fólkið eru. Þau nýtast oft þegar þú kynnir fólk.
 
-| Sýningar | Útgangur | Íslenska |
+| Ábendingarfornafn | Fjarlægð | Íslenska |
 |---|---|---|
-| **hau** | nálægt mér | Þetta |
-| **hori** | nálægt þér | að |
+| **hau** | nálægt mér | þessi hér |
+| **hori** | nálægt þér | þessi þarna hjá þér |
 | **hura** | langt frá okkur báðum | sá þarna (lengra frá) |
 
-Og fjölmennleikar þeirra:
+Hér eru samsvarandi fleirtölumyndir:
 
 | Fleirtala | Íslenska |
 |---|---|
-| **hauek** | þessi |
-| **horiek** | þá |
-| **haiek** | þeir (áðan) |
+| **hauek** | þessi hér |
+| **horiek** | þessi þarna hjá þér |
+| **haiek** | þau þarna (lengra frá) |
 
-## Ég kynna ykkur einhvern með Hau ... da
+## Að kynna einhvern með Hau ... da
 
-Grunnformulinn er:
+Grunnmynstrið er:
 
-> **Hau**+ nafn/samband +**da**.
+> **Hau** + nafn eða lýsing á tengslum + **da**.
 
 | Sagt er | Íslenska |
 |---|---|
 | *Hau Maialen da.* | Þetta er Maialen. |
 | *Hau nire laguna da.* | Þetta er vinur minn. |
-| *Hau nire bizilaguna da.* | Þetta er nágrann minn. |
+| *Hau nire bizilaguna da.* | Þetta er nágranni minn. |
 | *Hauek nire lankideak dira.* | Þetta eru vinnufélagar mínir. |
 
-> Athugasemd: fyrir einn einstaklingur, nota **da**, og fyrir marga, **dira**. Það er sama samsetningu af *izan* sem þú veist þegar, í þriðja manneskju.
+> Um eina manneskju notarðu **da**, um fleiri **dira**. Þetta eru myndir sagnarinnar *izan* í þriðju persónu.
 
 ## Hura og bera
 
-Þegar þú hefur þegar kynnt einhvern eða þegar þú talar um manneskju sem er ekki til staðar notarðu **hura**(standardaform) eða**bera** (samræðubrögð, miklu oftar).
+Þegar manneskjan hefur þegar verið kynnt eða er fjarstödd notarðu **hura** eða **bera**. **Bera** er mun algengara í daglegu tali.
 
 | Sagt er | Íslenska |
 |---|---|
 | *Bera Maialen da.* | Hún er Maialen. |
-| *Bera nire bizilaguna da.* | Þetta er nágranni minn. |
+| *Bera nire bizilaguna da.* | Hann eða hún er nágranni minn. |
 | *Bera medikua da.* | Hann er læknir. |
 
-> Á baska, **Engin kynjagreining** í fullnæmum: *bera* Það er ljóst í samhengi eða nafni.
+> Basknesk fornöfn greina ekki á milli kynja. *Bera* getur því merkt bæði „hann“ og „hún“. Samhengið eða nafnið skýrir við hvern er átt.
 
-## Ég setti allt saman
+## Samsett dæmi
 
-Sjáðu þessa venjulegu kynningu sem er algeng í bekknum eða þegar þú hittir nýja nágrannana:
+Hér er dæmi um kynningu í skólastofu eða þegar þú hittir nýja nágranna:
 
-> — *Kaixo, **hau Maite da**. **Bera**Bilbokoa da, baina orain hemen bizi da.**Bera** kazetaria da.*
+> — *Kaixo, **hau Maite da**. **Bera** Bilbokoa da, baina orain hemen bizi da. **Bera** kazetaria da.*
 >
 > — *Pozten naiz zu ezagutzeaz, Maite!*
 >
 > — *Baita ni ere!*
 
-## Neikning: Þetta er ekki...
+## Neitun með „þetta er ekki …“
 
-Eins og þú veist þegar með *izan* kemur neikning fyrir verkið:
+Með *izan* kemur neitunarögnin beint á undan sögninni:
 
-- *Hau **ez da** Egoitz. * — Þetta er ekki Egoitz.
-- *Bera **ez da** mediku, irakaslea da. * — Hann/hon er ekki læknir, hann/hon er kennari.
+- *Hau **ez da** Egoitz.* — Þetta er ekki Egoitz.
+- *Bera **ez da** mediku, irakaslea da.* — Viðkomandi er kennari en ekki læknir.
 
-> **Ráð:** til að forðast að verða ruglað með orða röð, muna að í neikningu, **ez fer alltaf beint fyrir samsett verb **: *ez da*, *ez naiz*, *ez gara*.
+> **Minnisregla.** Settu **ez** beint á undan beygðu sögninni: *ez da*, *ez naiz*, *ez gara*.

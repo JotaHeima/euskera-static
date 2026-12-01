@@ -27,30 +27,30 @@ exercises:
     es: gangur
 - id: ex-09-01-mc1
   type: multiple-choice
-  prompt: Viltu fara í sturtu, hvert herbergi ætlarðu?
+  prompt: Þú ætlar í sturtu. Í hvaða herbergi ferðu?
   options:
   - sukaldea
   - logela
   - komuna
   - egongela
   answer: 2
-  explanation: '"Komuna" er baðherbergi (herbergið með sturtu, vaski o.fl.).'
+  explanation: '*Komuna* er baðherbergið, þar sem sturtan og handlaugin eru.'
 - id: ex-09-01-mc2
   type: multiple-choice
   prompt: '"Egongela" er...'
   options:
-  - svefnherbergi
-  - eldhúsinu
-  - stofunni
-  - þerrassan
+  - svefnherbergið
+  - eldhúsið
+  - stofan
+  - veröndin
   answer: 2
-  explanation: '"Egongela" er samsett af "egon" (að vera) + "gela" (herbergi) — herbergið þar sem þú ert, stofan.'
+  explanation: '*Egongela* er sett saman úr *egon* („að vera“) og *gela* („herbergi“). Það er herbergið þar sem fólk dvelur, stofan.'
 - id: ex-09-01-fb1
   type: fill-in-blank
-  prompt: 'Við svefum í ___ (Íslenska: svefnherbergi).'
+  prompt: Við sofum í ___ (svefnherberginu).
   answers:
   - logela
-  explanation: '" Logela" = "lo " (sömmu) + " gela " (herbergi).'
+  explanation: „Logela“ er sett saman úr „lo“ (svefn) og „gela“ (herbergi).
 - id: ex-09-01-fc
   type: flashcards
   cards:
@@ -71,7 +71,7 @@ exercises:
   - eu: sarrera
     es: inngangur
   - eu: korridorea / pasabidea
-    es: gangur / gönguleið
+    es: gangur
   - eu: balkoia
     es: svalir
   - eu: terraza
@@ -86,53 +86,53 @@ exercises:
     es: Hvar er eldhúsið?
 ---
 
-Byrjum á grundvallaratriði hvers og eins húss: **herbergja**. Algengt orð fyrir "herbergi / sal" er **gela**, og flestir herbergjasafn eru myndaðir með því að sameina rætur við `-gela`.
+Byrjum á herbergjunum. Almenna orðið yfir „herbergi“ eða „sal“ er **gela**. Mörg herbergjaheiti í basknesku eru mynduð með því að bæta `-gela` við aðra orðrót.
 
-## Algerleg orðaskrá
+## Grunnorðaforði
 
 | Baskneska | Íslenska |
 |---|---|
 | *etxea* | húsið |
-| *pisua* | íbúðin / íbúðin (hús í húsnæði) |
+| *pisua* | íbúðin (til dæmis í fjölbýlishúsi) |
 | *gela* | herbergi / salur |
 | *sukaldea* | eldhús |
 | *logela* | svefnherbergi |
 | *komuna* | baðherbergi |
 | *egongela* | stofa |
 | *sarrera* | inngangur |
-| *korridorea* / *pasabidea* | gangur / gönguleið |
+| *korridorea* / *pasabidea* | gangur |
 | *balkoia* | svalir |
 | *terraza* | verönd |
 
-## Hvernig sumir nöfn eru mynduð
+## Hvernig sum heiti myndast
 
-Baski er mjög gagnsæll með þessum orðum. Ef þú lítur á hvernig þeir eru samsettir, munt þú muna þá betur:
+Ef þú skoðar úr hverju heitin eru sett saman verður auðveldara að muna þau.
 
-- **logela** → *lo* (sömmu) + *gela* (herbergi) = "sömmu" → svefnherbergi
-- **egongela** → *egon* (að vera) + *gela* = "varnarstofa" → stofa
-- **sukaldea** → *su* (eld) + *aldea* (svæði) = "eldisvæði" → eldhús
+- **logela** → *lo* (svefn) + *gela* (herbergi) = „svefnherbergi“
+- **egongela** → *egon* (að vera) + *gela* (herbergi) = „herbergi þar sem fólk dvelur“ → stofa
+- **sukaldea** → *su* (eldur) + *aldea* (svæði) = „svæðið við eldinn“ → eldhús
 
-> **Komuna**og**bainugela** eru samhljómsorð: *komuna* er daglegt orð, en *bainugela* (alvöru "baðherbergi") er aðeins formlegri.
+> **Komuna** og **bainugela** merkja bæði „baðherbergi“. *Komuna* er algengara í daglegu tali og *bainugela* er aðeins formlegra.
 
-## Byggð: gólf og lyft
+## Hæðir og lyftur
 
 | Baskneska | Íslenska |
 |---|---|
-| *solairua* | 1. hæð, 2. hæð... |
+| *solairua* | hæð (1. hæð, 2. hæð o.s.frv.) |
 | *igogailua* | lyfta |
 | *eskailera* | stigi |
-| *ataria* | innkeyrsluhöllur / fyrirstöð |
+| *ataria* | anddyri hússins |
 
 Til að segja á hvaða hæð þú býrð:
 
-- *Hirugarren solairuan bizi naiz.* Ég bý á þriðja hæð.
-- *Etxeak igogailua du. * — Húsið er með lyftu.
+- *Hirugarren solairuan bizi naiz.* — Ég bý á þriðju hæð.
+- *Etxeak igogailua du.* — Húsið er með lyftu.
 
-## gagnlegar spurningar
+## Gagnlegar spurningar
 
-- **Zenbat gela ditu zure etxeak?** — Hversu mörg herbergi er í húsi þínu?
-- **Zenbat logela ditu?** — Hversu mörg svefnherbergi hefur hún?
-- **Non dago sukaldea?** Hvar er eldhúsið?
+- **Zenbat gela ditu zure etxeak?** — Hve mörg herbergi eru heima hjá þér?
+- **Zenbat logela ditu?** — Hve mörg svefnherbergi eru þar?
+- **Non dago sukaldea?** — Hvar er eldhúsið?
 - **Etxeak badu balkoirik?** — Er húsið með svalir?
 
-> **Menningarmerki:** í Navarra og Baska-Kastillíu svæðinu, það er algengt að segja *pisua* fyrir byggðarbúð og *etxea* fyrir fjölskyldu / sveit hús.
+> **Menning.** Í Navarra og á svæðum þar sem bæði baskneska og spænska eru töluð er algengt að nota *pisua* um íbúð í bæ eða borg og *etxea* um fjölskylduhús eða hús í sveit. Í daglegu tali skarast merking orðanna.

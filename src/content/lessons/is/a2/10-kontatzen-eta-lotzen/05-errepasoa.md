@@ -106,43 +106,43 @@ exercises:
     es: B1-stig!
 ---
 
-Síðasta lexía í A2. **Það er engin nũ málfræði** — there's something better: proof that everything you've learned works TOGETHER. Exam format: read, listen to your inner voice in Basque, and answer. *Ea zer moduz!*
+Í síðustu kennslustund A2 færðu að reyna á allt sem þú hefur lært. Lestu textann á basknesku og leystu verkefnin eins og í prófi. *Ea zer moduz!*
 
-## Kort yfir það sem þú átt nú þegar.
+## Það sem þú hefur lært
 
-**Fra A1 komstu með **: núverandi tíma, NOR-NORK, mál, tími, verslun, líkar.
+**Á A1** lærðirðu nútíð, NOR-NORK, föllin, klukkuna, orðalag í innkaupum og að segja hvað þér líkar.
 
-**A2 hefur gefið þér:**
+**Á A2** bættist þetta við:
 
-| Blokka | Stjarnan |
+| Efni | Dæmi |
 |---|---|
-| Heilsa og nauðsyn | *Hartu pilula hau!* |
-| Sentent (x3) | *joan nintzen · joaten nintzen · joan ohi nintzen* |
+| Heilsa og boðháttur | *Hartu pilula hau!* |
+| Þrjár leiðir til að tala um fortíð | *joan nintzen · joaten nintzen · joan ohi nintzen* |
 | NOR-NORI-NORK | *eman dizkiot* |
 | Samanburður | *handiagoa, handiena, handiegia* |
-| Opinion og undirstrikun | *uste dut … -la* |
-| ** Framtíðar- og áætlanir** | *joango naiz · asmoa dut* |
-| **Ferðalög** | *joan-etorria, erreserba* |
-| **Röskun/Admin** | *hitzordua, transferentzia* |
-| **Freyja og líkar** | *irakurtzea gustatzen zait* |
-| **Hringandi hugmyndir** | *-nean · aurretik/ondoren · -tzeko/-tzera · ea -n* |
+| Skoðanir og aukasetningar | *uste dut … -la* |
+| Framtíð og áform | *joango naiz · asmoa dut* |
+| Ferðalög | *joan-etorria, erreserba* |
+| Dagleg erindi | *hitzordua, transferentzia* |
+| Tómstundir og áhugamál | *irakurtzea gustatzen zait* |
+| Að tengja setningar | *-nean · aurretik/ondoren · -tzeko/-tzera · ea -n* |
 
-## The final texti (allt stigið í einni málsgrein)
+## Lokatextinn — A2 í einni málsgrein
 
 > *Iaz euskara **ikasten hasi nintzen**. Hasieran dena **zaila iruditzen zitzaidan**: aditzak, kasuak, hitz luzeak… Egunero apur bat **ikasi ohi nuen**, autobusean **nindoanean** edo afaldu **ondoren**. Orain, urtebete **geroago**, gauza asko **esan ditzaket**: nire bizitza **konta dezaket**, planak **egin ditzaket** eta lagunei mezuak euskaraz **bidaltzen dizkiet**. Ez dakit **noiz arte iritsiko naizen**, baina gauza bat **ziur dakit**: datorren urtean **B1 maila egingo dut**. Eta zuk? **Ea elkarrekin ikasten dugun**!*
 
-Það er nákvæmlega það sem A2-þéttindi þýða.
+Skildirðu allan textann? Þá geturðu fylgt dæmigerðum texta á A2-stigi.
 
-## Hinsæri sjálfsmat
+## Metið eigin færni
 
-Þú getur sagt að þú hafir unnið A2 ef þú getur gert þetta án þess að horfa:
+Athugaðu hvort þú getir gert eftirfarandi án þess að fletta upp:
 
-1. ✅ Talk about **það sem þú gerðir** síðustu helgi (3 setningar í fortíðinni)
-2. ✅ Talk about **hvað þú gerir** næstu helgi (3 setningar í framtíðarstreitu).
-3. ✅ Ask for something in a store **og skila honum.** Daginn eftir.
-4. ✅ Leave a **Vista Sem**..hver ert þú, hvað þú vilt og biður um símtal til baka.
-5. ✅ Tell **Ævisaga þín** í sex setningum → nú þegar → amprenaviri).
-6. ✅ Complain about the **veður** með eitthvert vald.
+1. Segðu **hvað þú gerðir** um síðustu helgi í þremur setningum í þátíð.
+2. Segðu **hvað þú ætlar að gera** um næstu helgi í þremur setningum í framtíð.
+3. Biddu um vöru í búð og **skilaðu henni** daginn eftir.
+4. Skildu eftir **símskilaboð**: segðu hver þú ert, hvert erindið er og biddu um að hringt verði til baka.
+5. Segðu **ævisögu þína** í sex setningum um fortíð, nútíð og áform.
+6. Kvartaðu yfir **veðrinu** og segðu hvers vegna.
 
 ## Zorionak!
 

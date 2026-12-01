@@ -12,20 +12,20 @@ covers:
 exercises:
 - id: ex-03-pn-mc1
   type: multiple-choice
-  prompt: Hvernig spyrðu "Hvað heitir þú?" á baska?
+  prompt: Hvernig spyrðu „Hvað heitirðu?“ á basknesku?
   options:
   - Zein da zure izena?
   - Nongoa zara?
   - Zer moduz?
   - Egun on?
   answer: 0
-  explanation: '"Zein" þýðir því; "izena" merkir nafn; bókstaflega Hvað er nafn þitt?".'
+  explanation: „Zein“ merkir „hvaða“ og „izena“ merkir „nafnið“. Bókstaflega er spurt „Hvað er nafnið þitt?“
 - id: ex-03-pn-fb1
   type: fill-in-blank
   prompt: Nire izena Maialen ___.
   answers:
   - da
-  explanation: '"Da" er þriðja manneskjan í "izan" (að vera); efnið hér er "izena".'
+  explanation: „Da“ er mynd sagnarinnar „izan“ (að vera) í þriðju persónu. Frumlagið er „izena“.
 - id: ex-03-pn-fc
   type: flashcards
   cards:
@@ -43,23 +43,23 @@ exercises:
     es: Ég heiti Egoitz
 ---
 
-Það eru tvær jafnan réttar leiðir til að spyrja eftir nafni einhvers:
+Þú getur spurt hvað einhver heitir á tvo vegu.
 
-- **Zein da zure izena?** "Hvað heitirðu?"
-- **Zure izena zein da? ** — Orðskrá getur verið mismunandi; bæði eru náttúruleg.
+- **Zein da zure izena?** — Hvað heitirðu?
+- **Zure izena zein da?** — Hvað heitirðu? Báðar orðaraðir eru algengar.
 
 ## Setningagerð
 
-- **Zein** = hver / hvað (í valspurnum)
-- **izena** = nafn (síðasta `-a` er greinin the )
-- **zure** = þitt / þitt
-- **da** = er
+- **Zein** — hvaða, hvað eða hver í valspurningum
+- **izena** — nafnið. Endingin `-a` er ákveðni greinirinn.
+- **zure** — þinn, þín eða þitt
+- **da** — er
 
 ## Hvernig á að svara
 
-Þú hefur tvö valmöguleika, bæði jafn gildi:
+Bæði svörin eru jafn eðlileg.
 
-1. **Nire izena Egoitz da.** "Nöfn mitt er Egoitz."
-2. **Egoitz naiz. ** — "Ég er Egoitz. " (mönstrinn frá fyrri námskeiðinu)
+1. **Nire izena Egoitz da.** — Ég heiti Egoitz.
+2. **Egoitz naiz.** — Ég er Egoitz. Þetta er sama mynstur og í síðustu kennslustund.
 
-> Grunnleg eignarorð eru *nire* (meina), *zure* (tín), *bere* (hann/hún). Þú munt sjá þá oftara síðar — byrja að kynnast þeim núna.
+> Eignarfornöfnin *nire* (minn, mín eða mitt), *zure* (þinn, þín eða þitt) og *bere* (hans eða hennar) koma oft fyrir í næstu kennslustundum.
