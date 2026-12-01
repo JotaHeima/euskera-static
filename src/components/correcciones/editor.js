@@ -238,6 +238,7 @@ class TranslationEditor extends HTMLElement {
       this.panel(false);
       this.hide();
     }
+    if (enabled) this.loadRefs();
     this.renderQueue();
     this.refresh();
   }
@@ -267,6 +268,7 @@ class TranslationEditor extends HTMLElement {
         if (row.local) marks.push(f);
       }
       this.markLocal(marks);
+      if (this.enabled) this.loadUnits().then((loaded) => loaded.length && this.refresh());
       if (this.hovered && !this.hovered.el.isConnected) {
         const same = this.items.find((f) => f.target === this.hovered.target);
         if (same && !this.ui.pop.hidden) this.hovered = same;
@@ -290,17 +292,23 @@ class TranslationEditor extends HTMLElement {
     for (let el = target; el && el !== document.body; el = el.parentElement) {
       const list = this.byEl.get(el);
       if (!list) continue;
-      const shown = list.filter(visible);
+      const shown = list.filter((f) => visible(f) && !this.untranslated(f));
       const hit = shown.find((f) => !f.attr && rectsOf(f).some((r) => inside(r, x, y)));
-      if (hit) return hit;
+      if (hit) return this.inlineBasque(hit, target) ? null : hit;
       if (!nearest && shown.length) nearest = { el, shown };
     }
-    if (!nearest) return null;
-    const { el, shown } = nearest;
-    const texts = shown.filter((f) => !f.attr);
-    // Relleno de un botón u opción con un único texto: también cuenta.
-    if (el.matches(INTERACTIVE) && texts.length === 1) return texts[0];
-    if (el === target && !texts.length) return shown[0];
+    // Enlace, botón u opción con un único texto traducido y nada en euskera: vale
+    // todo el control (relleno, icono, círculo de progreso…).
+    const control = target.closest(INTERACTIVE);
+    if (control && !control.closest(SKIP) && !control.querySelector('[data-euskera],[lang]:not([lang="is"])')) {
+      const inner = [];
+      for (const el of [control, ...control.querySelectorAll('*')])
+        for (const f of this.byEl.get(el) ?? [])
+          if (!f.attr && visible(f) && !this.untranslated(f)) inner.push(f);
+      if (inner.length === 1) return inner[0];
+    }
+    // Campo o icono sin texto: su marcador o etiqueta.
+    if (nearest?.el === target && !nearest.shown.some((f) => !f.attr)) return nearest.shown[0];
     return null;
   }
 
@@ -483,7 +491,7 @@ class TranslationEditor extends HTMLElement {
     // Otros textos del mismo elemento (p. ej. un título emergente).
     const chips = this.q('[data-chips]');
     chips.replaceChildren();
-    const siblings = (this.byEl.get(f.el) ?? []).filter(visible);
+    const siblings = (this.byEl.get(f.el) ?? []).filter((x) => visible(x) && !this.untranslated(x));
     if (siblings.length > 1)
       for (const other of siblings) {
         const chip = document.createElement('button');
@@ -927,25 +935,66 @@ class TranslationEditor extends HTMLElement {
   }
 
   // ---------- Referencia española ----------
-  async spanish(f) {
+  // Se precarga al activar el modo: sirve para mostrarla y para saber qué no es
+  // traducción (un texto idéntico en la versión española es euskera o un nombre).
+  loadRefs() {
+    this.refs ??= (async () => {
+      const page = new Map();
+      try {
+        const r = await fetch(location.pathname.replace(/^\/is\//, '/es/'), { signal: this.life.signal });
+        if (r.ok)
+          for (const x of fragments(new DOMParser().parseFromString(await r.text(), 'text/html')))
+            if (!page.has(x.target)) page.set(x.target, x.value);
+      } catch {
+        /* Sin referencia: se permite editar y no se muestra el español. */
+      }
+      let bank = null;
+      if (location.pathname.endsWith('/simulakroa/'))
+        bank = (await import('../../data/bank/a1.es.json').catch(() => ({ default: null }))).default;
+      this.refData = { page, bank };
+      this.refresh();
+      return this.refData;
+    })();
+    return this.refs;
+  }
+
+  // Repasos: cada ejercicio viene de una unidad distinta.
+  loadUnits() {
+    this.units ??= new Map();
+    const pending = [];
+    for (const el of document.querySelectorAll('[data-correction-unit]')) {
+      const unit = el.dataset.correctionUnit;
+      if (!unit || this.units.has(unit)) continue;
+      const load = fetch('/es/repaso/' + encodeURIComponent(unit) + '.json', { signal: this.life.signal })
+        .then((r) => (r.ok ? r.json() : null))
+        .catch(() => null)
+        .then((data) => {
+          this.units.set(unit, data);
+          return data;
+        });
+      this.units.set(unit, load);
+      pending.push(load);
+    }
+    return Promise.all(pending);
+  }
+
+  // Valor español del fragmento con lo ya cargado; undefined si no se conoce.
+  refValue(f) {
     const root = f.el.closest('[data-correction-root]');
     const field = f.el.closest('[data-correction-anchor]')?.dataset.correctionAnchor ?? '';
+    const bank = this.refData?.bank;
     if (root?.dataset.correctionAnchor.startsWith('exercise:')) {
       const id = root.dataset.correctionAnchor.slice(9);
-      let list = JSON.parse(document.getElementById('correction-exercises')?.textContent || '[]');
+      this.pageExercises ??= JSON.parse(document.getElementById('correction-exercises')?.textContent || '[]');
+      let list = this.pageExercises;
       const unit = root.closest('[data-correction-unit]')?.dataset.correctionUnit;
       if (unit) {
-        const response = await fetch('/es/repaso/' + encodeURIComponent(unit) + '.json', {
-          signal: this.life.signal,
-        });
-        if (response.ok)
-          list =
-            (await response.json()).lessons.find(
-              (l) => l.id === root.closest('[data-correction-owner]').dataset.correctionOwner,
-            )?.exercises ?? [];
+        const data = this.units?.get(unit);
+        if (!data || data instanceof Promise) return undefined;
+        const owner = root.closest('[data-correction-owner]')?.dataset.correctionOwner;
+        list = data.lessons?.find((l) => l.id === owner)?.exercises ?? [];
       }
-      if (location.pathname.endsWith('/simulakroa/')) {
-        const { default: bank } = await import('../../data/bank/a1.es.json');
+      if (bank)
         list = [
           ...bank.items,
           ...bank.pairSets,
@@ -953,32 +1002,52 @@ class TranslationEditor extends HTMLElement {
           ...bank.listenings.flatMap((r) => r.questions),
           { id: 'sim-fc', cards: bank.cards },
         ];
-      }
       const ex = list.find((item) => item.id === id);
       if (ex) {
-        if (field === 'prompt' || field === 'explanation') return ex[field] || '';
+        if (field === 'prompt' || field === 'explanation') return ex[field] || undefined;
         if (field.startsWith('option:'))
-          return ex.options?.[Number(f.el.closest('[data-option-index]')?.dataset.optionIndex)] || '';
+          return ex.options?.[Number(f.el.closest('[data-option-index]')?.dataset.optionIndex)];
         if (field.startsWith('card:') || field.startsWith('pair:'))
-          return (ex.cards ?? ex.pairs)?.find((i) => i.eu === field.slice(5))?.es || '';
+          return (ex.cards ?? ex.pairs)?.find((i) => i.eu === field.slice(5))?.es;
       }
     }
-    if (root && location.pathname.endsWith('/simulakroa/')) {
-      const { default: bank } = await import('../../data/bank/a1.es.json');
+    if (root && bank) {
       const entry = [...bank.readings, ...bank.listenings, ...bank.writings].find((item) =>
         root.dataset.correctionAnchor.endsWith(':' + item.id),
       );
-      if (entry && ['title', 'task', 'model'].includes(field) && entry[field]) {
+      if (entry && ['title', 'task', 'model'].includes(field) && entry[field])
         return new DOMParser().parseFromString(entry[field], 'text/html').body.textContent.trim();
-      }
     }
-    this.reference ??= fetch(location.pathname.replace(/^\/is\//, '/es/'), { signal: this.life.signal })
-      .then(async (r) =>
-        r.ok ? fragments(new DOMParser().parseFromString(await r.text(), 'text/html')) : [],
-      )
-      .catch(() => []);
-    const paired = (await this.reference).find((item) => item.target === f.target)?.value;
-    if (paired) return paired;
+    return this.refData?.page.get(f.target);
+  }
+
+  // Euskera sin marcar (opciones, cursivas de las tablas…): igual en la versión
+  // española, o igual a la palabra vasca de su tarjeta o pareja.
+  untranslated(f) {
+    const norm = (v) => String(v).replace(/\s+/g, ' ').trim();
+    const text = norm(f.source ?? f.value);
+    const ref = this.refValue(f);
+    if (ref !== undefined && norm(ref) === text) return true;
+    const anchor = f.el.closest('[data-correction-anchor]')?.dataset.correctionAnchor ?? '';
+    return /^(card|pair):/.test(anchor) && norm(anchor.slice(5)) === text;
+  }
+
+  // Una cursiva o negrita dentro de una frase islandesa que aparece tal cual en
+  // la frase española es euskera: sobre ella no se ofrece editar la frase.
+  inlineBasque(f, target) {
+    if (!f.nodes || target === f.el) return false;
+    const inline = target.closest('em, strong, i, b, code, mark');
+    if (!inline || !f.el.contains(inline)) return false;
+    const norm = (v) => v.replace(/\s+/g, ' ').trim().toLocaleLowerCase('is');
+    const word = norm(inline.textContent);
+    const ref = this.refValue(f);
+    return /\p{L}/u.test(word) && typeof ref === 'string' && norm(ref).includes(word);
+  }
+
+  async spanish(f) {
+    await Promise.all([this.loadRefs(), this.loadUnits()]);
+    const value = this.refValue(f);
+    if (value) return value;
     const { spanishForIcelandic } = await import('../../i18n/ui');
     return spanishForIcelandic(f.source) ?? '';
   }

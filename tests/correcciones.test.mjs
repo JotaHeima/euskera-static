@@ -280,3 +280,52 @@ test('cola local: pendiente → publicando → publicado/conflicto → desplegad
   assert.deepEqual(cola.parse('no es json'), []);
   assert.equal(cola.remove(items, ['id50']).length, items.length - 1);
 });
+
+test('el euskera sin marcar no se ofrece para editar: igual que en la versión española', async () => {
+  const { window } = new JSDOM(`<main>
+    <script type="application/json" id="correction-exercises">${JSON.stringify([
+      { id: 'mc', prompt: '¿Cómo saludas?', options: ['Egun on', 'Agur'] },
+      { id: 'fc', cards: [{ eu: 'Kaixo', es: 'Hola' }] },
+    ])}</script>
+    <div data-correction-root data-correction-anchor="exercise:mc">
+      <p data-correction-anchor="prompt">Hvernig heilsarðu?</p>
+      <button data-option-index="0" data-correction-anchor="option:0">Egun on</button>
+      <button data-option-index="1" data-correction-anchor="option:1">Agur</button>
+    </div>
+    <div data-correction-root data-correction-anchor="exercise:fc"><span data-correction-anchor="card:Kaixo">Halló</span></div>
+    <div class="prose"><table><tr><td><em>Egun on</em></td><td>Góðan morgun</td></tr></table>
+    <p><em>Egun on</em> merkir „góðan dag“.</p></div>
+  </main>`);
+  const saved = { HTMLElement: globalThis.HTMLElement, customElements: globalThis.customElements, document: globalThis.document };
+  Object.assign(globalThis, { HTMLElement: window.HTMLElement, customElements: window.customElements, document: window.document });
+  try {
+    await import('../src/components/correcciones/editor.js');
+    const Editor = window.customElements.get('translation-editor');
+    const items = fragments(window.document);
+    // Referencia española de la página (mismos destinos, texto en español).
+    const page = new Map([
+      [items.find((f) => f.value === 'Góðan morgun').target, 'Buenos días'],
+      [items.find((f) => f.value === 'Egun on' && f.el.closest('td')).target, 'Egun on'],
+      [items.find((f) => f.value.startsWith('Egun on merkir')).target, 'Egun on significa «buen día».'],
+    ]);
+    const ctx = Object.assign(Object.create(Editor.prototype), { refData: { page, bank: null } });
+    assert.deepEqual(
+      items.map((f) => [f.value, !ctx.untranslated(f)]),
+      [
+        ['Hvernig heilsarðu?', true],
+        ['Egun on', false], // opción en euskera
+        ['Agur', false],
+        ['Halló', true], // cara traducida de la tarjeta
+        ['Egun on', false], // columna vasca de la tabla
+        ['Góðan morgun', true],
+        ['Egun on merkir „góðan dag“.', true],
+      ],
+    );
+    // Sobre la cursiva vasca de una frase islandesa no se ofrece la frase.
+    const phrase = items.find((f) => f.nodes);
+    assert.equal(ctx.inlineBasque(phrase, phrase.el.querySelector('em')), true);
+    assert.equal(ctx.inlineBasque(phrase, phrase.el), false);
+  } finally {
+    Object.assign(globalThis, saved);
+  }
+});
