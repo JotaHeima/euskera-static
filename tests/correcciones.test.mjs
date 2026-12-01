@@ -10,6 +10,7 @@ import { fragments, applyFragment } from '../src/lib/correcciones/fragmentos.mjs
 import { renderCorrecciones } from '../scripts/render-correcciones.mjs';
 import { onRequestPost } from '../functions/api/correcciones.js';
 import { publicar } from '../functions/api/_lib/publicar-correcciones.mjs';
+import * as cola from '../src/lib/correcciones/cola.mjs';
 
 test('una frase con énfasis admite edición por contexto y se publica ya traducida en HTML estático', async () => {
   const dir = await mkdtemp(join(tmpdir(), 'correcciones-'));
@@ -160,4 +161,122 @@ test('una opción mantiene su identidad tras barajar y sólo recibe la correcci�
     shuffled.map((f) => f.node.data),
     ['Halló', 'Halló', 'Góðan dag', 'Halló'],
   );
+});
+
+
+function harness() {
+  const sqlite = new DatabaseSync(':memory:');
+  sqlite.exec(readFileSync(new URL('../schema-correcciones.sql', import.meta.url), 'utf8'));
+  const db = {
+    prepare(sql) {
+      return {
+        bind(...args) {
+          const statement = sqlite.prepare(sql);
+          return {
+            run: () => ({ meta: statement.run(...args) }),
+            all: () => ({ results: statement.all(...args) }),
+          };
+        },
+        all: () => ({ results: sqlite.prepare(sql).all() }),
+      };
+    },
+    batch: async (statements) => statements.map((s) => s.run()),
+  };
+  const env = { WAITLIST_DB: db, CORRECCIONES_RAMA: 'prueba', CORRECCIONES_GITHUB_TOKEN: 'test' };
+  const call = async (action, fields = {}) =>
+    onRequestPost({
+      env,
+      request: new Request('https://curso.test/api/correcciones', {
+        method: 'POST',
+        headers: { Origin: 'https://curso.test' },
+        body: JSON.stringify({ action, ...fields }),
+      }),
+    });
+  return { sqlite, call };
+}
+
+test('una tanda publica en un solo commit, en orden de edición, y devuelve el estado de cada id', async () => {
+  const { sqlite, call } = harness();
+  const previous = globalThis.fetch;
+  let content = [],
+    writes = 0;
+  globalThis.fetch = async (_url, options) => {
+    if (options.method === 'PUT') {
+      writes++;
+      content = JSON.parse(Buffer.from(JSON.parse(options.body).content, 'base64').toString('utf8'));
+      return Response.json({});
+    }
+    return Response.json({ sha: 's', content: Buffer.from(JSON.stringify(content)).toString('base64') });
+  };
+  try {
+    const base = { route: '/is/a1/', target: '@title:x/text:0', source: 'Halló', spanish: 'Hola', comment: '' };
+    // Dos correcciones seguidas del mismo fragmento: la segunda parte de la primera.
+    const first = { ...base, id: crypto.randomUUID(), original: 'Halló', proposal: 'Halló!' };
+    const second = { ...base, id: crypto.randomUUID(), original: 'Halló!', proposal: 'Halló þú!' };
+    const stale = { ...base, id: crypto.randomUUID(), target: '@title:y/text:0', original: 'Annað', proposal: 'X' };
+    const flag = { ...base, id: crypto.randomUUID(), target: '@title:z/text:0', original: 'Halló', proposal: '' };
+    // Filas guardadas en otro orden (p. ej. desde otro dispositivo): manda el de la petición.
+    for (const r of [second, first, stale, flag]) assert.equal((await call('save', r)).status, 200);
+    // El catálogo ya tiene otro texto para el fragmento de «stale».
+    content = [{ id: 'previa', route: '/is/a1/', target: stale.target, source: 'Halló', proposal: 'Hæ' }];
+    const ids = [first.id, second.id, stale.id, flag.id];
+    const data = await (await call('apply', { ids })).json();
+    assert.deepEqual(data.applied, [first.id, second.id]);
+    assert.deepEqual(data.conflicted, [stale.id]);
+    assert.deepEqual(data.missing, [flag.id]);
+    assert.equal(data.count, 2);
+    assert.equal(writes, 1);
+    assert.deepEqual(
+      content.filter((e) => e.target === base.target).map((e) => e.proposal),
+      ['Halló!', 'Halló þú!'],
+    );
+    // Repetir la petición (respuesta perdida) confirma sin otro commit.
+    const again = await (await call('apply', { ids: [first.id, second.id] })).json();
+    assert.deepEqual(again.applied.sort(), [first.id, second.id].sort());
+    assert.equal(writes, 1);
+    // El conflicto vuelve a pendiente y se puede descartar.
+    assert.equal((await (await call('discard', { ids: [stale.id] })).json()).count, 1);
+    assert.equal((await call('apply', { ids: Array.from({ length: 51 }, () => crypto.randomUUID()) })).status, 400);
+  } finally {
+    globalThis.fetch = previous;
+    sqlite.close();
+  }
+});
+
+test('cola local: pendiente → publicando → publicado/conflicto → desplegado', () => {
+  const now = 1_000_000;
+  const row = (n, extra = {}) => ({
+    id: 'id' + n,
+    route: '/is/a1/',
+    target: 't' + n,
+    source: 's' + n,
+    original: 'o' + n,
+    proposal: 'p' + n,
+    ...extra,
+  });
+  let items = [];
+  for (let n = 0; n < 53; n++) items = cola.enqueue(items, row(n), now);
+  assert.equal(cola.counts(items).pending, 53);
+  const ids = cola.batch(items);
+  assert.equal(ids.length, cola.BATCH);
+  assert.equal(ids[0], 'id0');
+  items = cola.mark(items, ids, 'publishing', now);
+  // Una pestaña cerrada a mitad de publicación vuelve a pendiente al recargar.
+  assert.equal(cola.counts(cola.parse(JSON.stringify(items), now + 1000)).publishing, 50);
+  assert.equal(cola.counts(cola.parse(JSON.stringify(items), now + 120_000)).pending, 53);
+  items = cola.settle(items, { applied: ids.slice(0, 48), conflicted: ['id48'], missing: ['id49'] }, now);
+  assert.deepEqual(cola.counts(items), { pending: 3, publishing: 0, published: 48, conflict: 2, total: 53 });
+  assert.match(items.find((i) => i.id === 'id48').error, /Otro cambio/);
+  // La superposición incluye lo publicado y lo pendiente de esta página, no los conflictos.
+  const overlay = cola.overlay(items, '/is/a1/');
+  assert.equal(overlay.length, 51);
+  assert.ok(overlay.every((e) => e.local && e.original));
+  assert.equal(cola.overlay(items, '/is/a2/').length, 0);
+  items = cola.deployed(items, ['id0', 'id1', 'id50']);
+  assert.equal(cola.counts(items).published, 46);
+  assert.equal(cola.counts(items).pending, 3);
+  // Lo publicado que nunca se ve desplegado deja de superponerse.
+  assert.equal(cola.counts(cola.parse(JSON.stringify(items), now + cola.DEPLOY_TIMEOUT + 1)).published, 0);
+  assert.deepEqual(cola.parse('no es json'), []);
+  assert.equal(cola.remove(items, ['id50']).length, items.length - 1);
 });

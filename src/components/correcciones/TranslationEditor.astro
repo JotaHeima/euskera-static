@@ -1,50 +1,129 @@
 ---
 import catalog from '../../data/correcciones-is.json';
-interface Entry {route: string; target: string; source: string; proposal: string}
-const entries = (catalog as Entry[]).filter(e => e.route === Astro.props.path);
+interface Entry {id: string; route: string; target: string; source: string; proposal: string}
+// El id permite reconocer, al recargar, qué correcciones locales ya están desplegadas.
+const entries = (catalog as Entry[])
+  .filter(e => e.route === Astro.props.path)
+  .map(({id, target, source, proposal}) => ({id, target, source, proposal}));
 ---
 <translation-editor lang="es" data-entries={JSON.stringify(entries)}>
-  <div class="cor-bar">
-    <button type="button" data-action="toggle" aria-pressed="false">Modo de corrección</button>
-    <button type="button" data-action="review" hidden>Revisar propuestas</button>
+  <div class="cor-dock">
+    <button type="button" class="cor-count" data-action="queue" aria-expanded="false" hidden>
+      <span data-count>0</span><span class="cor-sr"> cambios en cola</span>
+    </button>
+    <button type="button" class="cor-toggle" data-action="toggle" aria-pressed="false" title="Modo de corrección" aria-label="Modo de corrección">✎</button>
   </div>
-  <div class="cor-pens"></div>
-  <dialog aria-labelledby="cor-title">
-    <header><h2 id="cor-title"></h2><button type="button" data-action="close" aria-label="Cerrar">×</button></header>
-    <form data-view="edit" hidden>
-      <label>Islandés actual <output data-original></output></label>
-      <label data-reference>Original español <output data-spanish></output></label>
-      <label>Corrección <textarea name="proposal" rows="3" maxlength="12000"></textarea></label>
-      <label>Comentario opcional <textarea name="comment" rows="2" maxlength="12000"></textarea></label>
-      <div><button value="save">Guardar propuesta</button> <button value="flag">Marcar para revisar</button></div>
-    </form>
-    <section data-view="review" hidden>
-      <label><input type="checkbox" data-all /> Seleccionar tanda (hasta 50)</label>
-      <div data-rows></div>
-      <button data-action="apply">Aplicar selección</button> <button data-action="discard">Descartar selección</button>
-    </section>
-    <p role="status" data-status></p>
-  </dialog>
-  <span role="status" data-notice></span>
+  <button type="button" class="cor-edit" data-action="edit" aria-label="Editar traducción" hidden>✎</button>
+  <div class="cor-box" hidden></div>
+  <form class="cor-pop" role="dialog" aria-label="Corregir traducción" hidden>
+    <div class="cor-head">
+      <span data-kind>Texto</span>
+      <span class="cor-chips" data-chips></span>
+      <button type="button" class="cor-x" data-action="cancel" aria-label="Cancelar (Esc)">×</button>
+    </div>
+    <textarea name="proposal" rows="1" maxlength="12000" lang="is" aria-label="Islandés" autocomplete="off" enterkeyhint="done"></textarea>
+    <p class="cor-ref" data-reference><abbr title="Referencia española">ES</abbr> <output data-spanish>…</output></p>
+    <input name="comment" maxlength="12000" placeholder="Comentario (opcional)" aria-label="Comentario opcional" autocomplete="off" enterkeyhint="done" />
+    <div class="cor-actions">
+      <button type="submit" value="apply" class="cor-primary">Guardar y aplicar</button>
+      <button type="submit" value="flag" class="cor-secondary">Marcar para revisar</button>
+      <span class="cor-keys"><kbd>Intro</kbd> guarda · <kbd>Esc</kbd> cancela</span>
+    </div>
+    <p class="cor-status" role="status" data-status></p>
+  </form>
+  <section class="cor-queue" role="dialog" aria-label="Cola de correcciones" hidden>
+    <header>
+      <strong>Cambios</strong>
+      <button type="button" class="cor-primary" data-action="publish">Publicar ahora (<span data-pending>0</span>)</button>
+      <button type="button" class="cor-x" data-action="close-queue" aria-label="Cerrar">×</button>
+    </header>
+    <p class="cor-qstatus" role="status" data-queue-status></p>
+    <ol class="cor-items" data-items></ol>
+    <details class="cor-review" data-review>
+      <summary>Para revisar <span data-review-count></span></summary>
+      <div data-review-rows></div>
+    </details>
+  </section>
+  <p class="cor-toast" role="status" data-toast></p>
 </translation-editor>
 <script>
   import './editor.js';
 </script>
 <style is:global>
-  translation-editor [data-notice]:not(:empty) {position:fixed;bottom:1rem;left:1rem;background:#16543c;color:white;padding:.5rem 1rem;border-radius:.4rem;z-index:105}
-  translation-editor .cor-bar:has([aria-pressed=true]) {position:fixed;bottom:.4rem;right:.4rem;padding:.3rem;z-index:105;background:var(--c-bg,#fff);border-radius:.5rem}
-  translation-editor [hidden] { display:none !important }
-  translation-editor .cor-bar { display:flex; gap:.5rem; justify-content:center; padding:1rem }
-  translation-editor button { border:1px solid var(--c-border,#777); border-radius:.45rem; background:var(--c-bg,#fff); color:var(--c-text,#222); padding:.35rem .65rem; cursor:pointer }
-  translation-editor [aria-pressed=true], translation-editor form button:first-of-type {border-color:var(--c-green,#24714c)}
-  translation-editor .cor-pens { position:fixed; inset:0; pointer-events:none; z-index:100 }
-  translation-editor .cor-pen { position:absolute; pointer-events:auto; font: bold 14px/1 sans-serif; padding:2px; width:21px; height:21px; background:#fff; color:#185a40; border:1px solid #52836a; border-radius:50% }
-  translation-editor dialog { color:var(--c-text,#222); background:var(--c-bg,#fff); margin:auto; padding:1.25rem; width:min(36rem,94vw); max-height:85dvh; overflow:auto; border:1px solid var(--c-border,#777); border-radius:.8rem }
-  translation-editor dialog::backdrop {background:#0007}
-  translation-editor dialog header {display:flex; align-items:center; justify-content:space-between; gap:1rem}
-  translation-editor dialog h2 {margin:0;font-size:1.2rem}
-  translation-editor label {display:block;margin:.8rem 0}
-  translation-editor textarea, translation-editor output {display:block;width:100%;padding:.4rem;white-space:pre-wrap;overflow-wrap:anywhere}
-  translation-editor [data-rows] article {border-block-start:1px solid var(--c-border,#ccc);padding:.6rem 0;overflow-wrap:anywhere}
-  translation-editor [data-rows] p {white-space:pre-wrap;margin:.25rem 0}
+  translation-editor { --cor-green: var(--c-green-strong, #007038); --cor-line: var(--c-border, #c9c9c9); --cor-bg: var(--c-bg, #fff); --cor-text: var(--c-text, #1a1a1a); font: 14px/1.4 system-ui, sans-serif; color: var(--cor-text) }
+  translation-editor [hidden] { display: none !important }
+  translation-editor button { font: inherit; color: inherit; cursor: pointer; border-radius: .45rem; border: 1px solid var(--cor-line); background: var(--cor-bg); padding: .3rem .6rem; min-height: 2rem }
+  translation-editor .cor-primary { background: var(--cor-green); border-color: var(--cor-green); color: #fff }
+  translation-editor .cor-primary:disabled { opacity: .5; cursor: default }
+  translation-editor .cor-x { border: 0; background: none; font-size: 1.25rem; line-height: 1; padding: .2rem .45rem; min-height: 0 }
+  translation-editor .cor-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+
+  /* Esquina inferior derecha, siempre accesible y discreta. */
+  translation-editor .cor-dock { position: fixed; z-index: 1000; right: max(.75rem, env(safe-area-inset-right)); bottom: max(.75rem, env(safe-area-inset-bottom)); display: flex; gap: .35rem; align-items: center }
+  translation-editor .cor-toggle { width: 2.25rem; height: 2.25rem; padding: 0; border-radius: 50%; font-size: 1rem; opacity: .55; box-shadow: 0 1px 4px #0002 }
+  translation-editor .cor-toggle:hover, translation-editor .cor-toggle:focus-visible { opacity: 1 }
+  translation-editor .cor-toggle[aria-pressed=true] { opacity: 1; background: var(--cor-green); border-color: var(--cor-green); color: #fff }
+  translation-editor .cor-count { border-radius: 1rem; min-width: 2.25rem; height: 2.25rem; font-weight: 600; box-shadow: 0 1px 4px #0002 }
+  translation-editor .cor-count[data-tone=pending] { background: #fff4d6; border-color: #d9a400 }
+  translation-editor .cor-count[data-tone=busy] { background: #e5f1ff; border-color: #4a86c8 }
+  translation-editor .cor-count[data-tone=conflict] { background: #fde4e1; border-color: #c4372b }
+  translation-editor .cor-count[data-tone=done] { background: #e8f6ee; border-color: var(--cor-green) }
+
+  translation-editor .cor-edit { position: fixed; z-index: 1001; width: 1.75rem; height: 1.75rem; min-height: 0; padding: 0; border-radius: 50%; background: var(--cor-green); border-color: var(--cor-green); color: #fff; font-size: .9rem; box-shadow: 0 2px 6px #0003 }
+  translation-editor .cor-edit[data-touch] { width: 2.75rem; height: 2.75rem; font-size: 1.2rem }
+  translation-editor .cor-box { position: fixed; z-index: 999; pointer-events: none; border-radius: .25rem; background: rgb(255 214 102 / .3); outline: 2px solid rgb(217 164 0 / .7) }
+
+  translation-editor .cor-pop { position: fixed; z-index: 1002; box-sizing: border-box; width: min(26rem, calc(100vw - 1rem)); margin: 0; padding: .6rem .7rem .5rem; display: grid; gap: .45rem; background: var(--cor-bg); border: 1px solid var(--cor-line); border-radius: .7rem; box-shadow: 0 10px 30px #0003 }
+  translation-editor .cor-head { display: flex; align-items: center; gap: .4rem; font-size: .8rem; color: #666 }
+  translation-editor .cor-head [data-kind] { font-weight: 600; text-transform: uppercase; letter-spacing: .04em }
+  translation-editor .cor-chips { display: flex; gap: .25rem; flex: 1; flex-wrap: wrap }
+  translation-editor .cor-chips button { min-height: 0; padding: 0 .4rem; font-size: .75rem }
+  translation-editor .cor-chips [aria-pressed=true] { border-color: var(--cor-green); color: var(--cor-green) }
+  translation-editor .cor-head .cor-x { margin-left: auto }
+  translation-editor .cor-pop textarea { box-sizing: border-box; width: 100%; resize: none; font: 16px/1.4 inherit; font-family: inherit; padding: .45rem .55rem; border: 1px solid var(--cor-green); border-radius: .4rem; color: inherit; background: var(--cor-bg); max-height: 40vh; user-select: text; -webkit-user-select: text }
+  translation-editor .cor-pop input { box-sizing: border-box; width: 100%; font: 15px/1.3 inherit; font-family: inherit; padding: .35rem .55rem; border: 1px solid var(--cor-line); border-radius: .4rem; color: inherit; background: var(--cor-bg) }
+  translation-editor .cor-ref { margin: 0; font-size: .85rem; color: #555; overflow-wrap: anywhere; white-space: pre-wrap }
+  translation-editor .cor-ref abbr { text-decoration: none; font-size: .7rem; font-weight: 700; border: 1px solid #bbb; border-radius: .25rem; padding: 0 .2rem; margin-right: .2rem }
+  translation-editor .cor-actions { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center }
+  translation-editor .cor-keys { margin-left: auto; font-size: .72rem; color: #777 }
+  translation-editor kbd { font: inherit; border: 1px solid #ccc; border-radius: .2rem; padding: 0 .2rem }
+  translation-editor .cor-status { margin: 0; font-size: .8rem; color: #b3261e }
+  translation-editor .cor-status:empty { display: none }
+
+  translation-editor .cor-queue { position: fixed; z-index: 1002; right: max(.75rem, env(safe-area-inset-right)); bottom: calc(max(.75rem, env(safe-area-inset-bottom)) + 2.75rem); box-sizing: border-box; width: min(24rem, calc(100vw - 1.5rem)); max-height: min(70dvh, 34rem); overflow: auto; padding: .6rem .7rem; background: var(--cor-bg); border: 1px solid var(--cor-line); border-radius: .7rem; box-shadow: 0 10px 30px #0003 }
+  translation-editor .cor-queue header { display: flex; align-items: center; gap: .5rem }
+  translation-editor .cor-queue header strong { flex: 1 }
+  translation-editor .cor-qstatus { margin: .4rem 0; font-size: .8rem; color: #555 }
+  translation-editor .cor-qstatus:empty { display: none }
+  translation-editor .cor-items { list-style: none; margin: 0; padding: 0 }
+  translation-editor .cor-items li, translation-editor [data-review-rows] article { border-top: 1px solid #eee; padding: .45rem 0; display: grid; gap: .2rem; overflow-wrap: anywhere }
+  translation-editor .cor-items small, translation-editor [data-review-rows] small { color: #777 }
+  translation-editor .cor-items del { color: #8a8a8a }
+  translation-editor .cor-items ins { text-decoration: none; font-weight: 600 }
+  translation-editor .cor-row { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap }
+  translation-editor .cor-row button { min-height: 1.75rem; padding: 0 .5rem; font-size: .8rem }
+  translation-editor .cor-state { font-size: .72rem; font-weight: 600; border-radius: 1rem; padding: 0 .45rem; border: 1px solid }
+  translation-editor .cor-state[data-state=pending] { background: #fff4d6; border-color: #d9a400 }
+  translation-editor .cor-state[data-state=publishing] { background: #e5f1ff; border-color: #4a86c8 }
+  translation-editor .cor-state[data-state=published] { background: #e8f6ee; border-color: var(--cor-green) }
+  translation-editor .cor-state[data-state=conflict] { background: #fde4e1; border-color: #c4372b }
+  translation-editor .cor-err { color: #b3261e; font-size: .78rem }
+  translation-editor .cor-review { margin-top: .5rem }
+  translation-editor .cor-review summary { cursor: pointer; font-weight: 600; padding: .3rem 0 }
+  translation-editor [data-review-rows] textarea { box-sizing: border-box; width: 100%; font: 15px/1.35 inherit; font-family: inherit; padding: .35rem; border: 1px solid var(--cor-line); border-radius: .4rem }
+  translation-editor [data-review-rows] p { margin: 0; white-space: pre-wrap }
+  translation-editor .cor-empty { color: #777; font-size: .85rem; margin: .4rem 0 }
+
+  translation-editor .cor-toast { position: fixed; z-index: 1003; margin: 0; right: calc(max(.75rem, env(safe-area-inset-right)) + 5.25rem); bottom: max(.75rem, env(safe-area-inset-bottom)); min-height: 2.25rem; box-sizing: border-box; display: flex; align-items: center; background: #16543c; color: #fff; padding: .3rem .75rem; border-radius: .5rem; font-size: .85rem; max-width: calc(100vw - 7rem); box-shadow: 0 4px 14px #0003 }
+  translation-editor .cor-toast:empty { display: none }
+
+  /* Resaltado sin tocar el DOM del curso (CSS Custom Highlight API). */
+  ::highlight(cor-hover) { background-color: rgb(255 214 102 / .5) }
+  ::highlight(cor-local) { text-decoration: underline dotted rgb(0 112 56 / .75); text-decoration-thickness: 2px; text-underline-offset: 3px }
+  /* Pulsación larga en táctil: sin menú contextual ni selección mientras el modo está activo. */
+  @media (pointer: coarse) {
+    translation-editor .cor-keys { display: none }
+    html.cor-on body { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none }
+    html.cor-on :is(input, textarea, [contenteditable]) { -webkit-user-select: text; user-select: text }
+  }
 </style>

@@ -90,6 +90,14 @@ export async function onRequestPost({ request, env }) {
     }
     if (!env.CORRECCIONES_GITHUB_TOKEN || !env.CORRECCIONES_RAMA)
       return json({ error: 'Falta configurar la publicación en GitHub.' }, 503);
+    // Ya aplicadas (p. ej. se perdió la respuesta anterior): se confirman sin
+    // repetir el commit.
+    const done = (
+      await db
+        .prepare("SELECT id FROM correcciones WHERE status='applied' AND id IN (" + slots + ')')
+        .bind(...ids)
+        .all()
+    ).results.map((r) => r.id);
     const claim = await db
       .prepare(
         "UPDATE correcciones SET status='applying' WHERE status IN ('pending','applying') AND proposal<>'' AND id IN (" +
@@ -98,16 +106,30 @@ export async function onRequestPost({ request, env }) {
       )
       .bind(...ids)
       .all();
-    if (!claim.results.length)
+    if (!claim.results.length && !done.length)
       return json({ error: 'Las marcas necesitan una corrección antes de aplicarse.' }, 409);
-    const { applied, conflicts } = await publicar(env, claim.results);
+    // El orden de la petición es el de edición: una segunda corrección del mismo
+    // fragmento parte del texto de la primera.
+    const order = new Map(ids.map((id, i) => [id, i]));
+    const rows = claim.results.sort((a, b) => order.get(a.id) - order.get(b.id));
+    const { applied, conflicts } = rows.length
+      ? await publicar(env, rows)
+      : { applied: [], conflicts: [] };
     const updates = [...applied.map((id) => ['applied', id]), ...conflicts.map((id) => ['pending', id])];
-    await db.batch(
-      updates.map(([state, id]) =>
-        db.prepare("UPDATE correcciones SET status=? WHERE id=? AND status='applying'").bind(state, id),
-      ),
-    );
-    return json({ count: applied.length, conflicts: conflicts.length });
+    if (updates.length)
+      await db.batch(
+        updates.map(([state, id]) =>
+          db.prepare("UPDATE correcciones SET status=? WHERE id=? AND status='applying'").bind(state, id),
+        ),
+      );
+    const known = new Set([...done, ...applied, ...conflicts]);
+    return json({
+      count: applied.length,
+      conflicts: conflicts.length,
+      applied: [...done, ...applied],
+      conflicted: conflicts,
+      missing: ids.filter((id) => !known.has(id)),
+    });
   } catch (e) {
     return json(
       {
