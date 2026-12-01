@@ -193,7 +193,7 @@
     {/if}
   {:else if phase === 'session' && current}
     <p class="meta"><span class="pos">{step + 1} / {planned}</span> · <a href={current.href}>{current.title}</a></p>
-    <div class="ex-slot" tabindex="-1" bind:this={exEl}>
+    <div data-correction-unit={index[current.lessonKey]?.u} data-correction-owner={current.lessonKey} class="ex-slot" tabindex="-1" bind:this={exEl}>
       {#key `${current.ex.id}:${round}`}
         {#if current.ex.type === 'multiple-choice'}
           <MultipleChoice

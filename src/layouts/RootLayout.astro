@@ -11,6 +11,7 @@ import { LANGUAGES, DEFAULT_LOCALE, type LocaleCode } from '../i18n/config';
 import { alternativasDe } from '../lib/alternates';
 import { t } from '../i18n/ui';
 import Header from '../components/layout/Header.astro';
+import TranslationEditor from '../components/correcciones/TranslationEditor.astro';
 import Footer from '../components/layout/Footer.astro';
 import BetaBanner from '../components/layout/BetaBanner.astro';
 import LevelGate from '../components/layout/LevelGate.svelte';
@@ -136,6 +137,7 @@ const alternativas = await alternativasDe(Astro.url.pathname);
       <slot />
     </main>
     <Footer locale={locale} />
+    {locale === 'is' && <TranslationEditor path={Astro.url.pathname} />}
     <LevelGate client:load />
     <script>
       const setupFadeIns = () => {

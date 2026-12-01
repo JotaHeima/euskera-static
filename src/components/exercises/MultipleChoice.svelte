@@ -7,6 +7,7 @@
   export let id: string;
   export let prompt: string;
   export let options: string[];
+  export let optionIndices: number[] | undefined = undefined;
   export let answer: number;
   export let explanation: string | undefined = undefined;
   export let locale: LocaleCode = 'es';
@@ -25,20 +26,20 @@
   }
 </script>
 
-<div class="ex">
+<div data-correction-root data-correction-anchor={'exercise:' + id} class="ex">
   {#if restoredScore !== null}
-  <p class="prompt">{prompt}</p>
+  <p data-correction-anchor="prompt" class="prompt">{prompt}</p>
   <div class="solved" role="status">
     <span class="ok">✓ {t(locale, 'exercise.done')} · {restoredScore}%</span>
     <button class="btn btn-secondary" on:click={() => (restoredScore = null)}>{t(locale, 'exercise.redo')}</button>
   </div>
   {:else}
-  <p class="prompt">{prompt}</p>
+  <p data-correction-anchor="prompt" class="prompt">{prompt}</p>
   <ul>
     {#each options as opt, i}
       <li>
         <button
-          class="opt"
+          data-option-index={optionIndices?.[i] ?? i} data-correction-anchor={'option:' + (optionIndices?.[i] ?? i)} class="opt"
           class:correct={chosen !== null && i === answer}
           class:wrong={chosen === i && i !== answer}
           disabled={chosen !== null}
@@ -53,11 +54,11 @@
     {#if chosen !== null && chosen === answer}
       <span class="ok">{t(locale, 'exercise.correct')}</span>
     {:else if chosen !== null}
-      {t(locale, 'exercise.was')} <strong>{options[answer]}</strong>
+      {t(locale, 'exercise.was')} <strong data-option-index={optionIndices?.[answer] ?? answer} data-correction-anchor={'option:' + (optionIndices?.[answer] ?? answer)}>{options[answer]}</strong>
     {/if}
   </p>
   {#if chosen !== null && explanation}
-    <p class="explain">{@html inlineMd(explanation)}</p>
+    <p data-correction-anchor="explanation" class="explain">{@html inlineMd(explanation)}</p>
   {/if}
   {/if}
 </div>

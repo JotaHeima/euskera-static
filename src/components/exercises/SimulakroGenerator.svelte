@@ -32,7 +32,7 @@
   // obligatorias a MultipleChoice / FillInBlank). Con todo opcional, el
   // {#if it.type === 'mc'} no estrechaba nada y llegaban como `| undefined`.
   type GrBase = { id: string; cat: string; unit: string; prompt: string; explanation: string };
-  type GrMc = GrBase & { type: 'mc'; options: string[]; answer: number };
+  type GrMc = GrBase & { type: 'mc'; options: string[]; optionIndices?: number[]; answer: number };
   type GrFill = GrBase & { type: 'fill'; answers: string[] };
   type GrItem = GrMc | GrFill;
   // Forma de tarjeta que espera Flashcards (el banco llega como `any`).
@@ -73,7 +73,7 @@
   function shuffleMc<T extends { options?: string[]; answer?: number }>(q: T, rnd: Rnd): T {
     if (!q.options) return q;
     const idx = shuffle(q.options.map((_, i) => i), rnd);
-    return { ...q, options: idx.map((i) => q.options![i]), answer: idx.indexOf(q.answer!) };
+    return { ...q, optionIndices: idx, options: idx.map((i) => q.options![i]), answer: idx.indexOf(q.answer!) };
   }
 
   function generate(bk: any, seedStr: string) {
@@ -256,8 +256,8 @@
   {#key seed}
     <section class="atala">
       <h2>🎧 1 · Entzumena</h2>
-      <article class="listening">
-        <h3>{exam.listening.title}</h3>
+      <article data-correction-root data-correction-anchor={'listening:' + exam.listening.id} class="listening">
+        <h3 data-correction-anchor="title">{exam.listening.title}</h3>
         <div class="ls-player">
           <button class="btn btn-primary" on:click={playListening}
             disabled={lsPlays >= lsMax || lsPlaying}>
@@ -266,7 +266,7 @@
           <span class="ls-hint">{tf(locale, 'sim.play.hint', lsMax)}</span>
         </div>
         {#each exam.listening.questions as q (q.id)}
-          <MultipleChoice id={q.id} prompt={q.prompt} options={q.options} answer={q.answer}
+          <MultipleChoice id={q.id} prompt={q.prompt} options={q.options} optionIndices={q.optionIndices} answer={q.answer}
             explanation={q.explanation} {locale} on:result={onPoint} />
         {/each}
         {#if lsAnswered}
@@ -287,11 +287,11 @@
     <section class="atala">
       <h2>📖 2 · Irakurmena</h2>
       {#each exam.readings as r, ri}
-        <article class="reading">
-          <h3>{ri + 1}. {KIND_LABEL[r.kind] ?? 'testua'} — {r.title}</h3>
+        <article data-correction-root data-correction-anchor={'reading:' + r.id} class="reading">
+          <h3>{ri + 1}. {KIND_LABEL[r.kind] ?? 'testua'} — <span data-correction-anchor="title">{r.title}</span></h3>
           <div class="reading-text">{@html r.html}</div>
           {#each r.questions as q (q.id)}
-            <MultipleChoice id={q.id} prompt={q.prompt} options={q.options} answer={q.answer}
+            <MultipleChoice id={q.id} prompt={q.prompt} options={q.options} optionIndices={q.optionIndices} answer={q.answer}
               explanation={q.explanation} {locale} on:result={onPoint} />
           {/each}
         </article>
@@ -302,7 +302,7 @@
       <h2>✏️ 3 · Gramatika eta hiztegia</h2>
       {#each exam.gramatika as it (it.id)}
         {#if it.type === 'mc'}
-          <MultipleChoice id={it.id} prompt={it.prompt} options={it.options} answer={it.answer}
+          <MultipleChoice id={it.id} prompt={it.prompt} options={it.options} optionIndices={it.optionIndices} answer={it.answer}
             explanation={it.explanation} {locale} on:result={onPoint} />
         {:else}
           <FillInBlank id={it.id} prompt={it.prompt} answers={it.answers}
@@ -319,16 +319,16 @@
     <section class="atala">
       <h2>🖊️ 4 · Idazmena</h2>
       {#each exam.writings as w, wi (w.id)}
-        <article class="writing">
-          <h3>{wi + 1}. ataza — {w.title} <span class="pts">({t(locale, 'sim.write.points')})</span></h3>
-          <p class="w-task">{@html w.task}</p>
+        <article data-correction-root data-correction-anchor={'writing:' + w.id} class="writing">
+          <h3>{wi + 1}. ataza — <span data-correction-anchor="title">{w.title}</span> <span class="pts">({t(locale, 'sim.write.points')})</span></h3>
+          <p data-correction-anchor="task" class="w-task">{@html w.task}</p>
           <textarea rows="6" placeholder="Idatzi hemen…" bind:value={texts[w.id]}></textarea>
           <button class="btn btn-secondary w-toggle"
             on:click={() => { showModel[w.id] = !showModel[w.id]; }}>
             {showModel[w.id] ? 'Ezkutatu eredua' : 'Erakutsi eredua'}
           </button>
           {#if showModel[w.id]}
-            <div class="w-model">{@html w.model}</div>
+            <div data-correction-anchor="model" class="w-model">{@html w.model}</div>
           {/if}
           <p class="w-rubric-h">{t(locale, 'sim.write.rubric')}</p>
           <ul class="w-rubric">

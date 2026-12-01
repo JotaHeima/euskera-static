@@ -36,6 +36,8 @@ Build: `npm run build` → `dist/`. Type-check: `npm run check`. Paridad i18n: `
 
 El contenido vive en `src/content/{lessons,units,levels}/<locale>/<nivel>/` y el banco de exámenes se regenera con `scripts/build_bank.py`.
 
+El curso islandés incluye un [modo de corrección editorial](docs/CORRECCIONES-IS.md) con propuestas persistentes y publicación por tandas.
+
 ## Licencias
 
 - **Código** (`src/`, `scripts/`, configs): [MIT](LICENSE)

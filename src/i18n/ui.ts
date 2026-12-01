@@ -8460,6 +8460,14 @@ const STRINGS: Record<LocaleCode, Partial<Record<StringKey, string>>> = {
   },
 };
 
+/** Referencia para el editor cuando una isla muestra un texto de interfaz dinámico. */
+export function spanishForIcelandic(text: string): string | undefined {
+  const values = new Set(Object.entries(STRINGS.is)
+    .filter(([, value]) => value === text)
+    .map(([key]) => STRINGS.es[key as StringKey]));
+  return values.size === 1 ? [...values][0] : undefined;
+}
+
 export function t(locale: LocaleCode, key: StringKey): string {
   return STRINGS[locale]?.[key] ?? STRINGS['es']?.[key] ?? key;
 }

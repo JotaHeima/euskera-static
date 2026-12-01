@@ -53,7 +53,7 @@
   }
 </script>
 
-<div class="ex">
+<div data-correction-root data-correction-anchor={'exercise:' + id} class="ex">
   {#if restoredScore !== null}
   <div class="solved" role="status">
     <span class="ok">✓ {t(locale, 'exercise.done')} · {restoredScore}%</span>
@@ -63,11 +63,11 @@
   <p class="meta">{tf(locale, 'exercise.flash.counter', i + 1, deck.length)}</p>
   <div class="card" role="button" tabindex="0" on:click={flip} on:keydown={flipKey}>
     {#if !flipped}
-      <span class="front">{deck[i].eu}</span>
+      <span data-euskera class="front">{deck[i].eu}</span>
       {#if hasEuAudio(deck[i].eu) || canSpeak()}<button class="tts-btn" type="button" aria-label="Entzun" on:click|stopPropagation={() => { if (!playEu(deck[i].eu)) speak(deck[i].eu); }}>🔊</button>{/if}
       <small>{t(locale, 'exercise.flash.reveal')}</small>
     {:else}
-      <span class="back">{deck[i].es}</span>
+      <span data-correction-anchor={'card:' + deck[i].eu} class="back">{deck[i].es}</span>
       <small>{t(locale, 'exercise.flash.hide')}</small>
     {/if}
   </div>
