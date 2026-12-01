@@ -11,10 +11,6 @@ const entries = (catalog as Entry[]).filter(e => e.route === Astro.props.path);
   <div class="cor-pens"></div>
   <dialog aria-labelledby="cor-title">
     <header><h2 id="cor-title"></h2><button type="button" data-action="close" aria-label="Cerrar">×</button></header>
-    <form data-view="login" hidden>
-      <label>Clave de edición <input required type="password" autocomplete="current-password" name="password" /></label>
-      <button>Activar</button>
-    </form>
     <form data-view="edit" hidden>
       <label>Islandés actual <output data-original></output></label>
       <label data-reference>Original español <output data-spanish></output></label>
@@ -48,7 +44,7 @@ const entries = (catalog as Entry[]).filter(e => e.route === Astro.props.path);
   translation-editor dialog header {display:flex; align-items:center; justify-content:space-between; gap:1rem}
   translation-editor dialog h2 {margin:0;font-size:1.2rem}
   translation-editor label {display:block;margin:.8rem 0}
-  translation-editor textarea, translation-editor input[type=password],translation-editor output {display:block;width:100%;padding:.4rem;white-space:pre-wrap;overflow-wrap:anywhere}
+  translation-editor textarea, translation-editor output {display:block;width:100%;padding:.4rem;white-space:pre-wrap;overflow-wrap:anywhere}
   translation-editor [data-rows] article {border-block-start:1px solid var(--c-border,#ccc);padding:.6rem 0;overflow-wrap:anywhere}
   translation-editor [data-rows] p {white-space:pre-wrap;margin:.25rem 0}
 </style>

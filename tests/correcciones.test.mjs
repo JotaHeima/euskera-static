@@ -39,7 +39,7 @@ test('una frase con énfasis admite edición por contexto y se publica ya traduc
   }
 });
 
-test('sesión, cola persistente, resolución, aplicación por tandas y descarte', async () => {
+test('cola persistente, resolución, aplicación por tandas y descarte', async () => {
   const dir = await mkdtemp(join(tmpdir(), 'corrector-db-'));
   const file = join(dir, 'db.sqlite');
   let sqlite = new DatabaseSync(file);
@@ -60,17 +60,15 @@ test('sesión, cola persistente, resolución, aplicación por tandas y descarte'
   };
   const env = {
     WAITLIST_DB: db,
-    CORRECCIONES_CLAVE: 'clave-de-prueba',
     CORRECCIONES_RAMA: 'prueba',
     CORRECCIONES_GITHUB_TOKEN: 'test',
   };
-  let cookie = '';
   const call = (action, fields = {}, origin = 'https://curso.test') =>
     onRequestPost({
       env,
       request: new Request('https://curso.test/api/correcciones', {
         method: 'POST',
-        headers: { Origin: origin, Cookie: cookie },
+        headers: origin ? { Origin: origin } : {},
         body: JSON.stringify({ action, ...fields }),
       }),
     });
@@ -90,10 +88,11 @@ test('sesión, cola persistente, resolución, aplicación por tandas y descarte'
   };
   try {
     sqlite.exec(readFileSync(new URL('../schema-correcciones.sql', import.meta.url), 'utf8'));
-    assert.equal((await call('apply', { ids: [crypto.randomUUID()] })).status, 401);
-    assert.equal((await call('login', { password: 'incorrecta' })).status, 401);
-    const login = await call('login', { password: env.CORRECCIONES_CLAVE });
-    cookie = login.headers.get('Set-Cookie').split(';')[0];
+    const initial = await call('list');
+    assert.equal(initial.status, 200);
+    assert.equal(initial.headers.get('Set-Cookie'), null);
+    assert.deepEqual(await initial.json(), { rows: [] });
+    assert.equal((await call('apply', { ids: [crypto.randomUUID()] }, null)).status, 403);
     assert.equal((await call('list', {}, 'https://otro.test')).status, 403);
     const row = {
       id: crypto.randomUUID(),

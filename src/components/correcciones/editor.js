@@ -10,10 +10,7 @@ async function api(action, fields = {}) {
     body: JSON.stringify({ action, ...fields }),
   });
   const data = await response.json().catch(() => ({}));
-  if (!response.ok)
-    throw Object.assign(new Error(data.error || 'El servicio de correcciones no está disponible.'), {
-      status: response.status,
-    });
+  if (!response.ok) throw new Error(data.error || 'El servicio de correcciones no está disponible.');
   return data;
 }
 
@@ -64,15 +61,7 @@ class TranslationEditor extends HTMLElement {
       ],
     });
     if (this.entries.length) this.refresh();
-    if (sessionStorage.getItem(preference))
-      this.run(async () => {
-        try {
-          await api('session');
-          if (this.isConnected) this.mode(true);
-        } catch {
-          sessionStorage.removeItem(preference);
-        }
-      });
+    if (sessionStorage.getItem(preference)) this.mode(true);
   }
   disconnectedCallback() {
     this.life.abort();
@@ -88,10 +77,7 @@ class TranslationEditor extends HTMLElement {
       await fn();
     } catch (err) {
       if (!this.isConnected) return;
-      if (err.status === 401 && this.view !== 'login') {
-        this.resume = this.dialog.open ? this.view : null;
-        this.open('login', 'Acceso de edición');
-      } else if (!this.dialog.open) this.open('login', 'Acceso de edición');
+      if (!this.dialog.open) this.open('error', 'Modo de corrección');
       this.q('[data-status]').textContent = err.message;
     } finally {
       this.busy = false;
@@ -161,7 +147,6 @@ class TranslationEditor extends HTMLElement {
     });
   }
   open(view, title) {
-    this.view = view;
     for (const pane of this.querySelectorAll('[data-view]')) pane.hidden = pane.dataset.view !== view;
     this.q('#cor-title').textContent = title;
     this.q('[data-status]').textContent = '';
@@ -169,24 +154,13 @@ class TranslationEditor extends HTMLElement {
   }
   async action(action) {
     if (action === 'close') {
-      this.resume = null;
       this.dialog.close();
       this.layout();
       return;
     }
     if (action === 'toggle') {
-      if (this.enabled) {
-        await api('logout');
-        this.mode(false);
-        return;
-      }
-      try {
-        await api('session');
-        this.mode(true);
-      } catch (err) {
-        if (err.status !== 401) throw err;
-        this.open('login', 'Acceso de edición');
-      }
+      this.mode(!this.enabled);
+      return;
     }
     if (action === 'review') {
       this.open('review', 'Propuestas pendientes');
@@ -287,21 +261,6 @@ class TranslationEditor extends HTMLElement {
       });
   }
   async submit(form, mode) {
-    if (form.dataset.view === 'login') {
-      await api('login', { password: form.elements.password.value });
-      form.reset();
-      this.mode(true);
-      if (this.resume) {
-        const view = this.resume;
-        this.resume = null;
-        this.open(view, view === 'edit' ? 'Corregir traducción' : 'Propuestas pendientes');
-        if (view === 'review') await this.review();
-        return;
-      }
-      this.dialog.close();
-      this.layout();
-      return;
-    }
     const proposal = mode === 'flag' ? '' : form.elements.proposal.value.trim();
     if (mode !== 'flag' && (!proposal || proposal === this.current.original))
       throw Error('Introduce una corrección o marca el texto para revisar.');

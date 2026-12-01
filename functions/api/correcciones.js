@@ -1,41 +1,12 @@
 import { publicar } from './_lib/publicar-correcciones.mjs';
 
-const json = (data, status = 200, extra = {}) =>
-  Response.json(data, { status, headers: { 'Cache-Control': 'private, no-store', ...extra } });
-const cookie = '__Host-corrector';
-const encoder = new TextEncoder();
+const json = (data, status = 200) =>
+  Response.json(data, { status, headers: { 'Cache-Control': 'private, no-store' } });
 const uuid = (s) => typeof s === 'string' && /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(s);
 const bounded = (s, max) => typeof s === 'string' && s.length <= max;
-async function signature(secret, expiry) {
-  const key = await crypto.subtle.importKey(
-    'raw',
-    encoder.encode(secret),
-    { name: 'HMAC', hash: 'SHA-256' },
-    false,
-    ['sign'],
-  );
-  return [
-    ...new Uint8Array(await crypto.subtle.sign('HMAC', key, encoder.encode('corrector/' + expiry))),
-  ]
-    .map((n) => n.toString(16).padStart(2, '0'))
-    .join('');
-}
-async function equal(a, b) {
-  const hash = (s) => crypto.subtle.digest('SHA-256', encoder.encode(s));
-  const [left, right] = await Promise.all([hash(a), hash(b)]);
-  let diff = 0;
-  const r = new Uint8Array(right);
-  new Uint8Array(left).forEach((n, i) => {
-    diff |= n ^ r[i];
-  });
-  return diff === 0;
-}
-
 export async function onRequestPost({ request, env }) {
   if (request.headers.get('Origin') !== new URL(request.url).origin)
     return json({ error: 'Origen no permitido.' }, 403);
-  const secret = env.CORRECCIONES_CLAVE;
-  if (!secret) return json({ error: 'El editor aún no está configurado.' }, 503);
   let body;
   try {
     body = await request.json();
@@ -43,25 +14,6 @@ export async function onRequestPost({ request, env }) {
     return json({ error: 'Petición inválida.' }, 400);
   }
   if (!body || typeof body !== 'object') return json({ error: 'Petición inválida.' }, 400);
-  const opts = '; HttpOnly; Secure; SameSite=Strict; Path=/; Max-Age=';
-  if (body.action === 'login') {
-    if (!bounded(body.password, 512) || !(await equal(body.password, secret)))
-      return json({ error: 'Clave incorrecta.' }, 401);
-    const expires = String(Date.now() + 8 * 3600000);
-    return json({ ok: true }, 200, {
-      'Set-Cookie': cookie + '=' + expires + '.' + (await signature(secret, expires)) + opts + '28800',
-    });
-  }
-  const session = (request.headers.get('Cookie') ?? '')
-    .split(/;\s*/)
-    .find((s) => s.startsWith(cookie + '='))
-    ?.slice(cookie.length + 1);
-  const [expiry, mac] = (session ?? '').split('.');
-  if (!(Number(expiry) > Date.now()) || !mac || !(await equal(mac, await signature(secret, expiry))))
-    return json({ error: 'Identifícate para corregir.' }, 401);
-  if (body.action === 'session') return json({ ok: true });
-  if (body.action === 'logout')
-    return json({ ok: true }, 200, { 'Set-Cookie': cookie + '=' + opts + '0' });
   const db = env.JOLAS_DB ?? env.WAITLIST_DB;
   if (!db) return json({ error: 'Falta el enlace D1.' }, 503);
   try {
