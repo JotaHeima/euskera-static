@@ -51,7 +51,10 @@ export async function onRequestPost({ request, env }) {
     }
     if (body.action === 'list') {
       const { results } = await db
-        .prepare("SELECT * FROM correcciones WHERE status IN ('pending','applying') ORDER BY created,id")
+        .prepare(
+          // rowid: orden de guardado, también dentro del mismo segundo.
+          "SELECT * FROM correcciones WHERE status IN ('pending','applying') ORDER BY created,rowid",
+        )
         .all();
       return json({ rows: results });
     }

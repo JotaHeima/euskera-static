@@ -107,7 +107,7 @@ class TranslationEditor extends HTMLElement {
 
   connectedCallback() {
     this.life = new AbortController();
-    this.route = normalRoute(location.pathname);
+    this.route = normalRoute(this.dataset.route || location.pathname);
     this.built = JSON.parse(this.dataset.entries || '[]');
     this.queue = cola.parse(storage.get(QUEUE_KEY));
     // Lo que ya está en el HTML desplegado deja de necesitar la superposición.
@@ -121,6 +121,7 @@ class TranslationEditor extends HTMLElement {
     this.ui = {
       toggle: this.q('[data-action=toggle]'),
       count: this.q('[data-action=queue]'),
+      publish: this.q('.cor-publish'),
       edit: this.q('.cor-edit'),
       box: this.q('.cor-box'),
       pop: this.q('.cor-pop'),
@@ -137,7 +138,7 @@ class TranslationEditor extends HTMLElement {
       if (action === 'toggle') this.mode(!this.enabled);
       else if (action === 'queue') this.panel(this.ui.panel.hidden);
       else if (action === 'close-queue') this.panel(false);
-      else if (action === 'publish') this.publish(true);
+      else if (action === 'publish') this.publish();
       else if (action === 'edit' && this.hovered) this.open(this.hovered);
       else if (action === 'cancel') this.close();
     });
@@ -210,14 +211,13 @@ class TranslationEditor extends HTMLElement {
     if (this.entries.length) this.refresh();
     if (storage.get(MODE_KEY)) this.mode(true);
     this.renderQueue();
-    this.schedule();
     this.scheduleCheck(20_000);
   }
 
   disconnectedCallback() {
     this.life.abort();
     this.observer.disconnect();
-    for (const t of [this.hideTimer, this.publishTimer, this.checkTimer, this.toastTimer, this.press?.timer])
+    for (const t of [this.hideTimer, this.checkTimer, this.toastTimer, this.press?.timer])
       clearTimeout(t);
     cancelAnimationFrame(this.frame);
     cancelAnimationFrame(this.moveFrame);
@@ -238,7 +238,10 @@ class TranslationEditor extends HTMLElement {
       this.panel(false);
       this.hide();
     }
-    if (enabled) this.loadRefs();
+    if (enabled) {
+      this.loadRefs();
+      this.sync().catch(() => {});
+    }
     this.renderQueue();
     this.refresh();
   }
@@ -462,7 +465,6 @@ class TranslationEditor extends HTMLElement {
 
   // ---------- Editor en el sitio ----------
   open(f) {
-    clearTimeout(this.publishTimer);
     this.panel(false);
     if (this.ui.pop.hidden)
       this.saved = { x: scrollX, y: scrollY, focus: document.activeElement };
@@ -571,7 +573,6 @@ class TranslationEditor extends HTMLElement {
       else document.activeElement?.blur?.();
       scrollTo(saved.x, saved.y);
     }
-    this.schedule();
   }
 
   status(text) {
@@ -598,8 +599,11 @@ class TranslationEditor extends HTMLElement {
     try {
       await Promise.race([this.spanishPending, new Promise((r) => setTimeout(r, 1200))]);
       const { fragment, ...row } = current;
-      row.proposal = changed ? text : '';
-      row.comment = form.elements.comment.value.trim();
+      const comment = form.elements.comment.value.trim();
+      // Una duda no entra en la publicación: la sugerencia va en el comentario.
+      row.proposal = kind === 'apply' ? text : '';
+      row.comment =
+        kind === 'apply' ? comment : [changed && 'Sugerencia: ' + text, comment].filter(Boolean).join('\n');
       await api('save', row);
       if (this.current !== current) return;
       if (kind === 'apply') {
@@ -607,7 +611,8 @@ class TranslationEditor extends HTMLElement {
         this.queue = cola.enqueue(this.queue, row);
         this.saveQueue();
         this.close();
-        this.toast('Aplicado. Se publicará en unos segundos.');
+        const n = cola.counts(this.queue).pending;
+        this.toast('Guardado. Sin publicar: ' + n + '.');
       } else {
         this.close();
         this.toast('Marcado para revisar.');
@@ -650,51 +655,69 @@ class TranslationEditor extends HTMLElement {
     this.renderQueue?.();
   }
 
-  schedule(delay = cola.AUTO_DELAY) {
-    clearTimeout(this.publishTimer);
-    if (!cola.counts(this.queue).pending) return;
-    this.publishAt = Date.now() + delay;
-    this.publishTimer = setTimeout(() => this.publish(), delay);
-    this.renderQueue();
+  // D1 es la memoria: trae lo guardado desde otros dispositivos o URLs y retira
+  // lo que ya no está pendiente.
+  async sync() {
+    const { rows } = await api('list');
+    this.rows = rows;
+    const before = this.queue;
+    this.queue = cola.merge(before, rows);
+    for (const item of before)
+      if (item.state === 'pending' && !this.queue.some((i) => i.id === item.id)) this.revertLocal(item);
+    for (const entry of cola.overlay(this.queue, this.route))
+      if (!this.local.some((e) => e.id === entry.id)) this.local.push(entry);
+    this.entries = effective([...this.built, ...this.local]);
+    this.saveQueue();
+    this.refresh();
+    return rows;
   }
 
-  async publish(now = false) {
+  // Sólo al pulsar «Publicar»: todo lo guardado, en un commit por tanda de 50.
+  async publish() {
     if (this.publishing) return;
-    // Mientras se edita no se publica: así la siguiente corrección entra en la misma tanda.
-    if (!now && !this.ui.pop.hidden) return;
-    clearTimeout(this.publishTimer);
-    this.publishAt = 0;
-    const ids = cola.batch(this.queue);
-    if (!ids.length) return;
     this.publishing = true;
     this.lastError = '';
-    this.queue = cola.mark(this.queue, ids, 'publishing');
-    this.saveQueue();
-    let more = false;
+    this.renderQueue();
+    let published = 0;
+    const tried = new Set();
     try {
-      const result = await api('apply', { ids });
-      const before = this.queue;
-      this.queue = cola.settle(this.queue, result);
-      for (const item of this.queue)
-        if (item.state === 'conflict' && before.find((i) => i.id === item.id)?.state !== 'conflict')
-          this.revertLocal(item);
+      for (;;) {
+        const rows = await this.sync();
+        const ids = cola.batch(this.queue, rows.map((r) => r.id)).filter((id) => !tried.has(id));
+        if (!ids.length) break;
+        ids.forEach((id) => tried.add(id));
+        this.queue = cola.mark(this.queue, ids, 'publishing');
+        this.saveQueue();
+        let result;
+        try {
+          result = await api('apply', { ids });
+        } catch (err) {
+          this.queue = cola.mark(this.queue, ids, 'pending', Date.now(), err.message);
+          throw err;
+        }
+        const before = this.queue;
+        this.queue = cola.settle(this.queue, result);
+        for (const item of this.queue)
+          if (item.state === 'conflict' && before.find((i) => i.id === item.id)?.state !== 'conflict')
+            this.revertLocal(item);
+        published += (result.applied ?? []).length;
+        this.saveQueue();
+      }
       const c = cola.counts(this.queue);
-      const published = (result.applied ?? []).length;
       this.toast(
         c.conflict
-          ? (published ? published + ' publicados; ' : '') + 'hay conflictos. Revisa la cola.'
-          : 'Publicado. El despliegue tarda unos 3 minutos.',
+          ? (published ? 'Publicados ' + published + '; ' : '') + 'hay conflictos. Revisa la lista.'
+          : published
+            ? 'Publicado. El despliegue tarda unos 3 minutos.'
+            : 'No hay cambios guardados para publicar.',
       );
-      more = c.pending > 0;
     } catch (err) {
       this.lastError = err.message;
-      this.queue = cola.mark(this.queue, ids, 'pending', Date.now(), err.message);
-      this.toast('No se pudo publicar. Los cambios siguen en la cola.');
+      this.toast('No se pudo publicar. Los cambios siguen guardados.');
     } finally {
       this.publishing = false;
       this.saveQueue();
     }
-    if (more) this.publish(true);
     this.scheduleCheck(60_000);
   }
 
@@ -753,6 +776,7 @@ class TranslationEditor extends HTMLElement {
     if (open) {
       this.close();
       this.hide();
+      this.ui.toast.textContent = '';
       this.renderQueue();
       this.loadReview();
       panel.querySelector('[data-action=publish]').focus({ preventScroll: true });
@@ -763,30 +787,37 @@ class TranslationEditor extends HTMLElement {
     if (!this.ui) return;
     const c = cola.counts(this.queue);
     const count = this.ui.count;
-    // Con el modo activo, siempre (abre también «Para revisar»); sin él, sólo si
-    // queda algo por publicar o un conflicto.
-    count.hidden = !(this.enabled || c.pending || c.publishing || c.conflict);
-    this.q('[data-count]').textContent = String(c.total);
+    const publish = this.ui.publish;
+    // Junto al botón del modo: «Publicar N» (lo guardado sin publicar) y la lista.
+    publish.hidden = !(this.enabled || c.pending || this.publishing);
+    publish.disabled = !c.pending || this.publishing;
+    publish.toggleAttribute('data-busy', !!this.publishing);
+    publish.firstChild.textContent = this.publishing ? 'Publicando… ' : 'Publicar ';
+    this.q('[data-count]').textContent = String(c.pending);
+    publish.title = c.pending
+      ? 'Publicar ' + c.pending + ' cambios guardados en un solo commit'
+      : 'No hay cambios guardados sin publicar';
+    count.hidden = !(this.enabled || c.conflict);
     count.dataset.tone = c.conflict ? 'conflict' : c.publishing ? 'busy' : c.pending ? 'pending' : 'done';
     count.title =
       [
-        c.pending && c.pending + ' pendientes',
+        c.pending && c.pending + ' sin publicar',
         c.publishing && c.publishing + ' publicando',
         c.published && c.published + ' publicados (desplegando)',
         c.conflict && c.conflict + ' en conflicto',
       ]
         .filter(Boolean)
-        .join(' · ') || 'Cola de correcciones';
+        .join(' · ') || 'Cambios guardados';
     if (this.ui.panel.hidden) return;
     this.q('[data-pending]').textContent = String(c.pending);
-    this.q('[data-action=publish]').disabled = !c.pending || this.publishing;
+    this.ui.panel.querySelector('[data-action=publish]').disabled = !c.pending || this.publishing;
     const status = this.q('[data-queue-status]');
     status.textContent = this.lastError
       ? this.lastError
       : this.publishing
         ? 'Publicando en un solo commit…'
-        : c.pending && this.publishAt
-          ? 'Publicación automática en unos segundos sin editar.'
+        : c.pending
+          ? 'Guardados en la base de datos. No se publica nada hasta que pulses «Publicar».'
           : c.published
             ? 'Publicado. El despliegue tarda unos 3 minutos; hasta entonces ves el texto corregido en local.'
             : c.total
@@ -802,7 +833,7 @@ class TranslationEditor extends HTMLElement {
         state.className = 'cor-state';
         state.dataset.state = item.state;
         state.textContent = {
-          pending: 'Pendiente',
+          pending: 'Guardado',
           publishing: 'Publicando',
           published: 'Publicado',
           conflict: 'Conflicto',
@@ -835,19 +866,15 @@ class TranslationEditor extends HTMLElement {
     );
   }
 
-  // Marcas y propuestas guardadas sin aplicar (también desde otros dispositivos).
+  // Marcas para revisar (sin texto propuesto), también de otros dispositivos.
   async loadReview() {
     const box = this.q('[data-review-rows]');
     const counter = this.q('[data-review-count]');
     try {
-      const { rows } = await api('list');
-      const mine = new Set(this.queue.map((i) => i.id));
-      const pending = rows.filter((r) => !mine.has(r.id));
-      counter.textContent = '(' + pending.length + ')';
-      box.replaceChildren(
-        ...pending.map((row) => this.reviewRow(row)),
-      );
-      if (!pending.length) {
+      const rows = (await this.sync()).filter((r) => !r.proposal);
+      counter.textContent = '(' + rows.length + ')';
+      box.replaceChildren(...rows.map((row) => this.reviewRow(row)));
+      if (!rows.length) {
         const p = document.createElement('p');
         p.className = 'cor-empty';
         p.textContent = 'Nada marcado para revisar.';
@@ -881,14 +908,14 @@ class TranslationEditor extends HTMLElement {
     input.rows = 2;
     input.lang = 'is';
     input.maxLength = 12000;
-    input.value = row.proposal || row.original;
+    input.value = /^Sugerencia: (.*)$/m.exec(row.comment || '')?.[1] || row.original;
     input.setAttribute('aria-label', 'Corrección');
     const actions = document.createElement('div');
     actions.className = 'cor-row';
     const apply = document.createElement('button');
     apply.type = 'button';
     apply.className = 'cor-primary';
-    apply.textContent = 'Aplicar';
+    apply.textContent = 'Guardar';
     const discard = document.createElement('button');
     discard.type = 'button';
     discard.textContent = 'Descartar';
@@ -900,18 +927,10 @@ class TranslationEditor extends HTMLElement {
       const proposal = input.value.trim();
       if (!proposal || proposal === row.original) return (msg.textContent = 'Escribe una corrección distinta.');
       try {
-        if (proposal !== row.proposal) await api('resolve', { id: row.id, proposal });
-        const item = { ...row, proposal };
-        this.queue = cola.enqueue(this.queue, item);
-        if (item.route === this.route) {
-          const f = this.items.find(
-            (x) => x.target === item.target && x.value === item.original && x.el.isConnected,
-          );
-          this.applyLocal(f ?? { el: document.createElement('i') }, item);
-        }
-        this.saveQueue();
+        // Pasa a ser un cambio guardado: se publica con los demás.
+        await api('resolve', { id: row.id, proposal });
         article.remove();
-        this.schedule();
+        await this.sync();
       } catch (err) {
         msg.textContent = err.message;
       }
@@ -928,6 +947,10 @@ class TranslationEditor extends HTMLElement {
   }
 
   toast(text) {
+    if (!this.ui.panel.hidden) {
+      this.q('[data-queue-status]').textContent = text;
+      return;
+    }
     const el = this.ui.toast;
     el.textContent = text;
     clearTimeout(this.toastTimer);
@@ -941,7 +964,7 @@ class TranslationEditor extends HTMLElement {
     this.refs ??= (async () => {
       const page = new Map();
       try {
-        const r = await fetch(location.pathname.replace(/^\/is\//, '/es/'), { signal: this.life.signal });
+        const r = await fetch(this.route.replace(/^\/is\//, '/es/'), { signal: this.life.signal });
         if (r.ok)
           for (const x of fragments(new DOMParser().parseFromString(await r.text(), 'text/html')))
             if (!page.has(x.target)) page.set(x.target, x.value);
@@ -949,7 +972,7 @@ class TranslationEditor extends HTMLElement {
         /* Sin referencia: se permite editar y no se muestra el español. */
       }
       let bank = null;
-      if (location.pathname.endsWith('/simulakroa/'))
+      if (this.route.endsWith('/simulakroa/'))
         bank = (await import('../../data/bank/a1.es.json').catch(() => ({ default: null }))).default;
       this.refData = { page, bank };
       this.refresh();

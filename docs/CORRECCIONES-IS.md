@@ -4,32 +4,31 @@ El modo de corrección está pensado para corregir mientras estudias: la página
 
 ## Activarlo
 
-En cualquier página de `/is/` hay un botón pequeño **✎** fijo en la esquina inferior derecha, también con el modo apagado. Púlsalo para activar o desactivar el modo; la preferencia se recuerda en este navegador. Con el modo activo, a su lado aparece un contador con los cambios de la cola.
+En cualquier página de `/is/` hay un botón pequeño **✎** fijo en la esquina inferior derecha, también con el modo apagado. Púlsalo para activar o desactivar el modo; la preferencia se recuerda en este navegador y en esta dirección. Con el modo activo, a su izquierda aparecen **Publicar N** (cambios guardados sin publicar) y **☰** (la lista de cambios).
+
+Usa siempre la misma dirección: la de la rama, `https://feat-icelandic.euskera-static-1sl.pages.dev`, apunta al último despliegue de `feat/icelandic`. Cada despliegue tiene además su propia dirección con un código (`https://7654742f.euskera-static-1sl.pages.dev`), que se queda congelada en esa versión y no conserva el modo activo de las demás.
 
 ## Corregir un texto
 
 1. **Escritorio:** pasa el ratón por un texto traducido. Se resalta y aparece un único botón ✎ al final del texto. **Móvil:** mantén pulsado el texto medio segundo; se resalta y aparece el botón ✎ por encima del dedo. Un toque normal sigue respondiendo al ejercicio.
 2. Sólo se ofrecen textos traducidos y visibles en ese momento. Los menús cerrados, la cara oculta de una tarjeta, las opciones que no se muestran y los nombres de otros idiomas no se pueden editar. Tampoco el euskera: además de lo marcado con `data-euskera`, al activar el modo se carga la versión española de la página y de sus ejercicios, y un texto idéntico en ambas (una opción «Egun on», la columna vasca de una tabla, un nombre propio) no es traducción. Una cursiva o negrita en euskera dentro de una frase islandesa tampoco ofrece la frase; pasa el ratón por las palabras islandesas. Sin conexión para cargar la referencia, el modo no puede distinguirlo y deja editar.
 3. Pulsa ✎. Se abre una ventana pequeña junto al texto, sin tapar la página: el islandés editable, la referencia española debajo cuando se puede identificar y un comentario opcional. Si el elemento tiene otros textos (marcador de un campo, título emergente), cámbialos con las pestañas de la cabecera.
-4. **Intro** (o **Guardar y aplicar**) guarda. **Mayús+Intro** añade un salto de línea. **Esc**, la ×, o pulsar fuera cancela. Pulsar fuera sólo cierra la ventana: ese toque no responde al ejercicio ni gira la tarjeta.
+4. **Intro** (o **Guardar**) guarda. **Mayús+Intro** añade un salto de línea. **Esc**, la ×, o pulsar fuera cancela. Pulsar fuera sólo cierra la ventana: ese toque no responde al ejercicio ni gira la tarjeta.
 5. Al cerrar vuelves al mismo punto de la página y con el mismo foco. Editar no responde ejercicios, no gira tarjetas y no altera el progreso.
 
-**Marcar para revisar** es la opción para dudas: guarda la propuesta (si has cambiado el texto) y el comentario en D1 sin aplicarla.
+**Marcar para revisar** es la opción para dudas: guarda la marca, con tu sugerencia y tu comentario, pero no entra en la publicación.
 
-## Cola y publicación
+## Guardar y publicar
 
-Cada commit dispara un despliegue de Pages de unos 3 minutos, así que las correcciones se agrupan:
+**Guardar no publica.** Cada cambio guardado queda en la tabla D1 como pendiente y la página lo muestra ya, con un subrayado punteado verde discreto. Puedes seguir corrigiendo durante días, en otras lecciones o desde otro dispositivo: D1 es la memoria, y al activar el modo en cualquier navegador aparecen todos los cambios guardados y su texto corregido.
 
-- **Guardar y aplicar** guarda la propuesta en D1, cambia el texto en la página al momento y la añade a la cola local del navegador.
-- Tras unos segundos sin editar (8 s, y nunca con la ventana de edición abierta), toda la cola se publica en **un solo commit** (hasta 50 por tanda; si hay más, se encadenan tandas). Si cambias de lección antes, la cola sigue en el navegador y se publica en la siguiente página.
-- El contador abre la cola. **Publicar ahora (N)** no espera. Cada cambio muestra su estado: **Pendiente**, **Publicando**, **Publicado** (esperando el despliegue) o **Conflicto**. Un pendiente se puede **Deshacer**; un conflicto se puede **Descartar**.
-- Hasta que termina el despliegue, la página muestra ya el texto corregido, con un subrayado punteado verde discreto, también tras recargar. El navegador comprueba cada 30 s si la página servida ya incluye la corrección; entonces la quita de la cola. Pasados 30 minutos sin verla desplegada deja de superponerla.
-- **Conflicto:** otro cambio modificó el mismo fragmento antes de publicar el tuyo (o la propuesta ya no está pendiente). La página vuelve al texto anterior; revisa y corrige de nuevo si hace falta.
-- **Para revisar**, al final de la cola, lista las marcas y propuestas guardadas sin aplicar, también las de otros dispositivos. Escribe la corrección y pulsa **Aplicar** (entra en la cola) o **Descartar**.
+Cuando quieras, pulsa **Publicar N** junto al botón del modo (o **Publicar** en la lista ☰). Todos los cambios guardados se publican en **un solo commit** (hasta 50 por tanda; si hay más, se encadenan tandas), y ese commit dispara el despliegue de Pages de unos 3 minutos. Hasta que termina, la página sigue mostrando el texto corregido; el navegador comprueba cada medio minuto si la página servida ya lo incluye.
 
-Publicar no es un `git push` desde el navegador. La Pages Function `/api/correcciones` llama a la API de contenidos de GitHub con `CORRECCIONES_GITHUB_TOKEN` y crea **un commit** en la rama `CORRECCIONES_RAMA` que sólo modifica `src/data/correcciones-is.json` (añade una entrada por corrección: id, página, fragmento, texto de partida y propuesta). La escritura es condicional a la versión leída del archivo: si alguien lo cambió entretanto, GitHub la rechaza y la cola reintenta. La integración Git de Pages detecta el commit y vuelve a compilar; al compilar, `scripts/render-correcciones.mjs` escribe las correcciones en el HTML estático y las islas usan el mismo catálogo. Como el commit llega a la rama remota, haz `git pull` antes de trabajar en local sobre esa rama.
+La lista ☰ muestra cada cambio con su estado: **Guardado**, **Publicando**, **Publicado** (esperando el despliegue) o **Conflicto**. Un cambio guardado se puede **Deshacer**. **Conflicto** significa que otro cambio modificó el mismo fragmento antes de publicar el tuyo; la página vuelve al texto anterior y puedes **Descartarlo** y corregir de nuevo. Al final de la lista, **Para revisar** reúne las marcas, con la sugerencia ya escrita: corrígela y pulsa **Guardar** para que entre en la próxima publicación, o **Descartar**.
 
-Si GitHub aceptó el commit pero se perdió la respuesta, la cola reintenta y el servidor confirma las ya aplicadas sin repetir el commit.
+Publicar no es un `git push` desde el navegador. La Pages Function `/api/correcciones` llama a la API de contenidos de GitHub con `CORRECCIONES_GITHUB_TOKEN` y crea **un commit** en la rama `CORRECCIONES_RAMA` que sólo modifica `src/data/correcciones-is.json` (añade una entrada por corrección: id, página, fragmento, texto de partida y propuesta). La escritura es condicional a la versión leída del archivo: si alguien lo cambió entretanto, GitHub la rechaza y puedes volver a pulsar **Publicar**. La integración Git de Pages detecta el commit y vuelve a compilar; al compilar, `scripts/render-correcciones.mjs` escribe las correcciones en el HTML estático y las islas usan el mismo catálogo. Como el commit llega a la rama remota, haz `git pull` antes de trabajar en local sobre esa rama.
+
+Si GitHub aceptó el commit pero se perdió la respuesta, vuelve a pulsar **Publicar**: el servidor confirma las ya aplicadas sin repetir el commit.
 
 ## Publicarlo en Cloudflare Pages
 

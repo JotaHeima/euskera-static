@@ -278,6 +278,8 @@ test('cola local: pendiente → publicando → publicado/conflicto → desplegad
   // Lo publicado que nunca se ve desplegado deja de superponerse.
   assert.equal(cola.counts(cola.parse(JSON.stringify(items), now + cola.DEPLOY_TIMEOUT + 1)).published, 0);
   assert.deepEqual(cola.parse('no es json'), []);
+  // El orden de D1 manda en la tanda.
+  assert.deepEqual(cola.batch(items, ['id52', 'id51', 'id0']), ['id52', 'id51']);
   assert.equal(cola.remove(items, ['id50']).length, items.length - 1);
 });
 
@@ -328,4 +330,36 @@ test('el euskera sin marcar no se ofrece para editar: igual que en la versión e
   } finally {
     Object.assign(globalThis, saved);
   }
+});
+
+test('la cola se sincroniza con lo guardado en D1 (memoria entre dispositivos y URLs)', () => {
+  const row = (id, extra = {}) => ({
+    id,
+    route: '/is/a1/',
+    target: 't' + id,
+    source: 's',
+    original: 'o',
+    proposal: 'p' + id,
+    status: 'pending',
+    ...extra,
+  });
+  let items = cola.enqueue([], row('local'), 1);
+  items = cola.enqueue(items, row('borrado'), 1);
+  items = cola.mark(items, ['publicado'], 'published');
+  items = [...items, { ...row('publicado'), state: 'published', at: 1 }];
+  items = cola.merge(items, [
+    row('local', { proposal: 'revisado' }),
+    row('otro'), // guardado desde otro dispositivo
+    row('marca', { proposal: '' }), // marca para revisar: no se publica
+    row('atascado', { status: 'applying' }),
+  ]);
+  assert.deepEqual(
+    items.map((i) => [i.id, i.state, i.proposal]),
+    [
+      ['local', 'pending', 'revisado'],
+      ['publicado', 'published', 'ppublicado'],
+      ['otro', 'pending', 'potro'],
+      ['atascado', 'pending', 'patascado'],
+    ],
+  );
 });

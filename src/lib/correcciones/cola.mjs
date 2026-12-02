@@ -1,9 +1,9 @@
-// Cola local de correcciones aplicadas que esperan su commit. Vive en
-// localStorage: cada edición guarda primero la propuesta en D1 y añade aquí su
-// id. Tras unos segundos sin editar, la cola se publica en un solo commit.
+// Correcciones guardadas que esperan a publicarse. La memoria de verdad es D1:
+// cada «Guardar» deja allí la propuesta pendiente, y «Publicar» las lleva todas
+// a Git en un solo commit. Esta copia en localStorage sólo sirve para mostrar ya
+// el texto corregido en la página y seguir el estado de cada cambio.
 // Estados: pending → publishing → published (hasta ver el despliegue) | conflict.
 
-export const AUTO_DELAY = 8000;
 export const BATCH = 50;
 // Una publicación interrumpida (pestaña cerrada) se reintenta; volver a aplicar
 // es idempotente en el servidor.
@@ -29,6 +29,22 @@ export function parse(raw, now = Date.now()) {
     .filter((i) => i.state !== 'published' || now - (i.at ?? 0) < DEPLOY_TIMEOUT);
 }
 
+// Sincroniza con las propuestas pendientes de D1 (las que tienen texto): las
+// guardadas desde otro dispositivo o URL se añaden; las pendientes locales que
+// el servidor ya no tiene (descartadas o publicadas desde otro sitio) se retiran.
+export function merge(items, rows, now = Date.now()) {
+  const server = new Map(
+    rows
+      .filter((r) => r.proposal && (r.status === 'pending' || r.status === 'applying'))
+      .map((r) => [r.id, r]),
+  );
+  let next = items
+    .filter((i) => i.state !== 'pending' || server.has(i.id))
+    .map((i) => (i.state === 'pending' ? { ...i, proposal: server.get(i.id).proposal } : i));
+  for (const row of server.values()) if (!next.some((i) => i.id === row.id)) next = enqueue(next, row, now);
+  return next;
+}
+
 export function enqueue(items, row, now = Date.now()) {
   const { id, route, target, source, original, proposal } = row;
   return [
@@ -42,10 +58,12 @@ export function remove(items, ids) {
   return items.filter((i) => !set.has(i.id));
 }
 
-// Siguiente tanda, en el orden en que se hicieron las ediciones: una segunda
-// corrección del mismo fragmento parte del texto de la primera.
-export function batch(items) {
-  return items.filter((i) => i.state === 'pending').slice(0, BATCH).map((i) => i.id);
+// Siguiente tanda, en el orden en que se guardaron (el de D1 si se conoce): una
+// segunda corrección del mismo fragmento parte del texto de la primera.
+export function batch(items, order = null) {
+  const pending = new Set(items.filter((i) => i.state === 'pending').map((i) => i.id));
+  const ids = order ? order.filter((id) => pending.has(id)) : [...pending];
+  return ids.slice(0, BATCH);
 }
 
 export function mark(items, ids, state, now = Date.now(), error = '') {

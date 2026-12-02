@@ -6,11 +6,13 @@ const entries = (catalog as Entry[])
   .filter(e => e.route === Astro.props.path)
   .map(({id, target, source, proposal}) => ({id, target, source, proposal}));
 ---
-<translation-editor lang="es" data-entries={JSON.stringify(entries)}>
+{/* data-route: con el ClientRouter, la página nueva se monta antes de que cambie la URL. */}
+<translation-editor lang="es" data-route={Astro.props.path} data-entries={JSON.stringify(entries)}>
   <div class="cor-dock">
-    <button type="button" class="cor-count" data-action="queue" aria-expanded="false" hidden>
-      <span data-count>0</span><span class="cor-sr"> cambios en cola</span>
+    <button type="button" class="cor-count" data-action="queue" aria-expanded="false" title="Cambios guardados" hidden>
+      <span aria-hidden="true">☰</span><span class="cor-sr">Cambios guardados</span>
     </button>
+    <button type="button" class="cor-publish" data-action="publish" hidden>Publicar <span data-count>0</span></button>
     <button type="button" class="cor-toggle" data-action="toggle" aria-pressed="false" title="Modo de corrección" aria-label="Modo de corrección">✎</button>
   </div>
   <button type="button" class="cor-edit" data-action="edit" aria-label="Editar traducción" hidden>✎</button>
@@ -25,7 +27,7 @@ const entries = (catalog as Entry[])
     <p class="cor-ref" data-reference><abbr title="Referencia española">ES</abbr> <output data-spanish>…</output></p>
     <input name="comment" maxlength="12000" placeholder="Comentario (opcional)" aria-label="Comentario opcional" autocomplete="off" enterkeyhint="done" />
     <div class="cor-actions">
-      <button type="submit" value="apply" class="cor-primary">Guardar y aplicar</button>
+      <button type="submit" value="apply" class="cor-primary">Guardar</button>
       <button type="submit" value="flag" class="cor-secondary">Marcar para revisar</button>
       <span class="cor-keys"><kbd>Intro</kbd> guarda · <kbd>Esc</kbd> cancela</span>
     </div>
@@ -33,8 +35,8 @@ const entries = (catalog as Entry[])
   </form>
   <section class="cor-queue" role="dialog" aria-label="Cola de correcciones" hidden>
     <header>
-      <strong>Cambios</strong>
-      <button type="button" class="cor-primary" data-action="publish">Publicar ahora (<span data-pending>0</span>)</button>
+      <strong>Cambios guardados</strong>
+      <button type="button" class="cor-primary" data-action="publish">Publicar (<span data-pending>0</span>)</button>
       <button type="button" class="cor-x" data-action="close-queue" aria-label="Cerrar">×</button>
     </header>
     <p class="cor-qstatus" role="status" data-queue-status></p>
@@ -63,7 +65,11 @@ const entries = (catalog as Entry[])
   translation-editor .cor-toggle { width: 2.25rem; height: 2.25rem; padding: 0; border-radius: 50%; font-size: 1rem; opacity: .55; box-shadow: 0 1px 4px #0002 }
   translation-editor .cor-toggle:hover, translation-editor .cor-toggle:focus-visible { opacity: 1 }
   translation-editor .cor-toggle[aria-pressed=true] { opacity: 1; background: var(--cor-green); border-color: var(--cor-green); color: #fff }
-  translation-editor .cor-count { border-radius: 1rem; min-width: 2.25rem; height: 2.25rem; font-weight: 600; box-shadow: 0 1px 4px #0002 }
+  translation-editor .cor-count { border-radius: 50%; width: 2.25rem; height: 2.25rem; padding: 0; font-size: 1rem; box-shadow: 0 1px 4px #0002 }
+  translation-editor .cor-publish { border-radius: 1.2rem; height: 2.25rem; padding: 0 .85rem; font-weight: 600; background: #d9a400; border-color: #b58900; color: #1a1a1a; box-shadow: 0 1px 4px #0002 }
+  translation-editor .cor-publish span { display: inline-block; min-width: 1.2em; margin-left: .2rem; padding: 0 .3rem; border-radius: 1rem; background: #fff8; }
+  translation-editor .cor-publish:disabled { opacity: .55; cursor: default; background: var(--cor-bg); border-color: var(--cor-line) }
+  translation-editor .cor-publish[data-busy] { background: #e5f1ff; border-color: #4a86c8 }
   translation-editor .cor-count[data-tone=pending] { background: #fff4d6; border-color: #d9a400 }
   translation-editor .cor-count[data-tone=busy] { background: #e5f1ff; border-color: #4a86c8 }
   translation-editor .cor-count[data-tone=conflict] { background: #fde4e1; border-color: #c4372b }
@@ -114,7 +120,7 @@ const entries = (catalog as Entry[])
   translation-editor [data-review-rows] p { margin: 0; white-space: pre-wrap }
   translation-editor .cor-empty { color: #777; font-size: .85rem; margin: .4rem 0 }
 
-  translation-editor .cor-toast { position: fixed; z-index: 1003; margin: 0; right: calc(max(.75rem, env(safe-area-inset-right)) + 5.25rem); bottom: max(.75rem, env(safe-area-inset-bottom)); min-height: 2.25rem; box-sizing: border-box; display: flex; align-items: center; background: #16543c; color: #fff; padding: .3rem .75rem; border-radius: .5rem; font-size: .85rem; max-width: calc(100vw - 7rem); box-shadow: 0 4px 14px #0003 }
+  translation-editor .cor-toast { position: fixed; z-index: 1003; margin: 0; right: max(.75rem, env(safe-area-inset-right)); bottom: calc(max(.75rem, env(safe-area-inset-bottom)) + 2.75rem); min-height: 2.25rem; box-sizing: border-box; display: flex; align-items: center; background: #16543c; color: #fff; padding: .3rem .75rem; border-radius: .5rem; font-size: .85rem; max-width: calc(100vw - 1.5rem); box-shadow: 0 4px 14px #0003 }
   translation-editor .cor-toast:empty { display: none }
 
   /* Resaltado sin tocar el DOM del curso (CSS Custom Highlight API). */
