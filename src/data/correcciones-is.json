@@ -19,5 +19,61 @@
     "target": "@prose%3Aa2-egoerak-1/ul:1/li:4/phrase",
     "source": "Gaixotu egin naiz. — Ég hef veikst. (Áhrifslaus sögn með naiz.)",
     "proposal": "Gaixotu egin naiz. — Ég veiktist. (Áhrifslaus sögn með naiz.)"
+  },
+  {
+    "id": "41be87c9-2634-4a7b-9de3-d89a701578af",
+    "route": "/is/a1/01-saludos/01-kaixo/",
+    "target": "@prose%3Aa1-greetings-1/table:1/tbody:1/tr:3/td:3/phrase",
+    "source": "Góðan daginn",
+    "proposal": "Gott kvöld"
+  },
+  {
+    "id": "4ec1a3d6-77a7-4a6d-8edc-5f624367d6c0",
+    "route": "/is/a1/01-saludos/01-kaixo/",
+    "target": "@prose%3Aa1-greetings-1/p:3/phrase",
+    "source": "Þegar þú hittir einhvern sem þú hefur lengi ekki séð er eðlilegt að segja Aspaldiko! („Langt síðan við höfum sést!“).",
+    "proposal": "Þegar þú hittir einhvern sem þú hefur lengi ekki séð er eðlilegt að segja Aspaldiko! („Langt síðan!“)."
+  },
+  {
+    "id": "b6aa7cee-7a0a-44cd-ae3c-b1821c734535",
+    "route": "/is/a1/01-saludos/01-kaixo/",
+    "target": "@prose%3Aa1-greetings-1/ul:2/li:1/phrase",
+    "source": "Eskerrik asko (eða Mila esker) — takk kærlega",
+    "proposal": "Eskerrik asko (eða Mila esker) — takk kærlega (eða þúsund þakkir)"
+  },
+  {
+    "id": "9fb1a41c-f6ac-4aef-92c3-4adef1a25c05",
+    "route": "/is/a1/01-saludos/01-kaixo/",
+    "target": "@exercise%3Aex-01-kaixo-mc2/@prompt/text:0",
+    "source": "Þú hittir vin um kvöld. Hvernig heilsarðu?",
+    "proposal": "Þú hittir vin um nóttina. Hvernig heilsarðu?"
+  },
+  {
+    "id": "0863e913-6bee-4917-ae5a-17c98257381b",
+    "route": "/is/a1/01-saludos/01-kaixo/",
+    "target": "@exercise%3Aex-01-kaixo-mc3/@option%3A1/text:0",
+    "source": "Langt síðan við höfum sést!",
+    "proposal": "Langt síðan!"
+  },
+  {
+    "id": "65b9c49b-5c29-4341-b196-32405772e5c0",
+    "route": "/is/a1/01-saludos/01-kaixo/",
+    "target": "@exercise%3Aex-01-kaixo-fc/@card%3AAspaldiko/text:0",
+    "source": "Langt síðan við höfum sést!",
+    "proposal": "Langt síðan!"
+  },
+  {
+    "id": "2a470444-2561-446e-95d2-42f33dd707b1",
+    "route": "/is/a1/01-saludos/01-kaixo/",
+    "target": "@exercise%3Aex-01-kaixo-fc/@card%3AEgun%20on/text:0",
+    "source": "Góðan morgun",
+    "proposal": "Góðan daginn"
+  },
+  {
+    "id": "7d2cd5f8-9778-4ef2-ab95-ba5efeeb3c07",
+    "route": "/is/a1/01-saludos/01-kaixo/",
+    "target": "@exercise%3Aex-01-kaixo-mp/@pair%3AEgun%20on/text:0",
+    "source": "Góðan morgun",
+    "proposal": "Góðan daginn"
   }
 ]
