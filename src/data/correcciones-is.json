@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "id": "5ecc493c-7818-4cc6-8455-56063b3eefe3",
+    "route": "/is/a1/01-saludos/01-kaixo/",
+    "target": "@exercise%3Aex-01-kaixo-fc/@card%3AArratsalde%20on/text:0",
+    "source": "Góðan daginn",
+    "proposal": "Gott kvöld"
+  }
+]
