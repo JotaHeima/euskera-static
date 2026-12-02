@@ -5,5 +5,19 @@
     "target": "@exercise%3Aex-01-kaixo-fc/@card%3AArratsalde%20on/text:0",
     "source": "Góðan daginn",
     "proposal": "Gott kvöld"
+  },
+  {
+    "id": "e8be39bf-9bdb-4f27-a99c-2a36b17519b4",
+    "route": "/is/a2/01-egoerak/01-osasuna-eta-gaixotasunak/",
+    "target": "@prose%3Aa2-egoerak-1/ul:1/li:4/phrase",
+    "source": "Gaixotu egin naiz. — Ég hef veikst. (Áhrifslaus sögn með naiz.)",
+    "proposal": "Gaixotu egin naiz. — Ég veikstist. (Áhrifslaus sögn með naiz.)"
+  },
+  {
+    "id": "943df28c-6d2d-4132-8712-5c0e8331e427",
+    "route": "/is/a2/01-egoerak/01-osasuna-eta-gaixotasunak/",
+    "target": "@prose%3Aa2-egoerak-1/ul:1/li:4/phrase",
+    "source": "Gaixotu egin naiz. — Ég hef veikst. (Áhrifslaus sögn með naiz.)",
+    "proposal": "Gaixotu egin naiz. — Ég veiktist. (Áhrifslaus sögn með naiz.)"
   }
 ]
