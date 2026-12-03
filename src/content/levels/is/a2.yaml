@@ -1,0 +1,149 @@
+code: a2
+name: A2-stig
+description: Grunnstig. Þú lærir að skilja og tjá þig sjálfstætt í algengum hversdagslegum aðstæðum, segja frá liðnum atburðum og lýsa áformum og skoðunum.
+order: 2
+status: active
+beta: false
+curriculum:
+- id: a2-health-vocab
+  title: Orð um heilsu (osasuna, gaixotasuna, sintomak, sendagaiak, botikariarengana)
+- id: a2-doctor-visit
+  title: 'Hjá lækni (mediku-kontsultan: zer duzu?, mina daukat, hartu pilula bat)'
+- id: a2-healthy-habits
+  title: Heilbrigðar venjur (kirola egin, ondo lo egin, fruta jan, erre, alkohola)
+- id: a2-environment
+  title: Umhverfið (ingurumena, kutsadura, birziklatu, energia, klima-aldaketa)
+- id: a2-civic-life
+  title: Félagslíf og þátttaka í samfélaginu (auzoa, herria, partehartzea, boluntariotza, jaiak)
+- id: a2-agintera-intro
+  title: Grunnmyndir boðháttar (agintera) í jákvæðum setningum (zatoz, hartu, joan zaitez)
+- id: a2-agintera-uses
+  title: Notkun boðháttar í leiðbeiningum, ráðleggingum og beiðnum (mesedez, hartu eseri)
+- id: a2-agintera-negation
+  title: Neitandi boðháttur (ez egin, ez joan, ez ezazu hartu)
+- id: a2-past-nor
+  title: 'Þátíð izan/egon — NOR: nintzen, zinen, zen, ginen, zineten, ziren / nengoen, zegoen'
+- id: a2-past-nor-nork
+  title: 'Þátíð ukan — NOR-NORK: nuen, zenuen, zuen, genuen, zenuten, zuten / nituen, zituen'
+- id: a2-past-trinkoak
+  title: 'Þátíð sagna með ósamsettri beygingu (joan, etorri, ibili, eduki, jakin: nindoan, nentorren, nenbilen, neukan, nekien)'
+- id: a2-past-time-markers
+  title: Tímaatviksliðir með loknu horfi í þátíð (atzo, joan den astean, duela X urte, orduan, gero)
+- id: a2-past-narrative
+  title: Að segja frá reynslu og tengja saman atburði í þátíð (lehenengo... gero... azkenean)
+- id: a2-past-imperfect
+  title: 'Ólokið horf í þátíð: -t(z)en + hjálparsögn í þátíð (lan egiten nuen, joaten nintzen)'
+- id: a2-perfect-vs-imperfect
+  title: 'Lokið og ólokið horf (burutua/ez burutua): einstakir atburðir, venjur og lýsingar í þátíð'
+- id: a2-past-progressive
+  title: 'Yfirstandandi athöfn í þátíð (puntukaria): -tzen ari nintzen / nenbilen'
+- id: a2-nor-nori-nork
+  title: NOR-NORI-NORK í nútíð (eman dizut, esan diot, erakutsi digute)
+- id: a2-nor-nori-nork-past
+  title: NOR-NORI-NORK í þátíð (eman nion, esan zion, ekarri zigun)
+- id: a2-nor-nori
+  title: NOR-NORI í nútíð og þátíð (gustatzen zait/zaio, ahaztu zitzaidan)
+- id: a2-ahalera
+  title: 'Að geta (ahalera): sagnstofn + dezaket/daiteke (etor daiteke, egin dezakezu)'
+- id: a2-ezin
+  title: 'Að geta ekki (ezin izan): ezin dut, ezin nintzen joan, ezin daiteke'
+- id: a2-baldintza-intro
+  title: 'Einfaldar skilyrðissetningar (baldintza): ef … þá … (banaiz, banu, joango nintzateke)'
+- id: a2-norentzat
+  title: 'Fallið NORENTZAT: handa hverjum? (lagunarentzat, niretzat, guretzat)'
+- id: a2-noraino-norantz
+  title: Föllin NORAINO (-raino, alla leið að) og NORANTZ (-rantz, í átt að)
+- id: a2-norengatik
+  title: 'Fallmyndir sem tákna ástæðu: ZERGATIK / NORENGATIK (lagunarengatik, ekonomiaz)'
+- id: a2-nongo-noizko
+  title: 'Staður og tími með NONGO/NOIZKO (-ko, -tako): Bilboko, atzoko'
+- id: a2-comp-superiority
+  title: 'Miðstig: -ago, baino...-ago (handiagoa da, baino altuagoa)'
+- id: a2-comp-equality
+  title: 'Jöfnuður í samanburði: bezain, adina/beste (zu bezain ona, zuk adina)'
+- id: a2-comp-superlative
+  title: 'Efsta stig: -en (politena, onena, txikiena)'
+- id: a2-comp-excess
+  title: 'Of mikið og of lítið: -egi, gehiegi, gutxiegi (handiegia, gehiegi jan dut)'
+- id: a2-comp-progressive
+  title: 'Stigvaxandi samanburður: gero eta ...ago (æ meira / æ minna)'
+- id: a2-opinion
+  title: 'Að tjá skoðun: nire ustez, uste dut, iruditzen zait, ados nago'
+- id: a2-feelings
+  title: 'Tilfinningar: pozik, triste, haserre, urduri, lasai, beldur naiz, lotsa ematen dit'
+- id: a2-connectors
+  title: 'Tengiorð: zeren/ze (vegna þess að), beraz (þess vegna), hala ere (samt), gainera (auk þess)'
+- id: a2-distributive
+  title: 'Tvíyrtar tengingar: bai...bai, ez...ez, baita...ere, baizik'
+- id: a2-relative-en
+  title: 'Tilvísunarsetningar með -(e)n: ezagutzen dudan gizona, joaten naizen tabernan'
+- id: a2-causal-clauses
+  title: 'Orsakarsetningar: -lako (viðskeyti sem merkir „vegna þess að“), zeren...bait- (formlegt ritmál)'
+- id: a2-completive-ela
+  title: 'Fyllisetningar með -(e)la: uste dut etorriko dela, badakit egia dela'
+- id: a2-future-forms
+  title: 'Framtíð (geroaldia): lýsingarháttur + -ko/-go (joango, egingo, ikusiko, hartuko)'
+- id: a2-future-izango
+  title: Framtíð sagnanna izan/ukan/egon (izango naiz, izango dut, egongo da)
+- id: a2-future-markers
+  title: Tímaorð um framtíð (bihar, etzi, datorren astean, hurrengo urtean, laster)
+- id: a2-plans-intentions
+  title: Áætlanir og fyrirætlanir (zer egingo duzu?, -tzeko asmoa dut, pentsatu, erabaki)
+- id: a2-invitations
+  title: Að bjóða fólki að hittast (nahi duzu...?, zergatik ez...?, geratu, ondo iruditzen zait)
+- id: a2-weather
+  title: 'Veðrið (eguraldia: euria ari du, elurra, haizea dabil, hodeitsu, tenperatura)'
+- id: a2-weather-forecast
+  title: Veðurspá í framtíð (bihar euria egingo du, eguzkia aterako da)
+- id: a2-ohi-habitual
+  title: Venjur með ohi (joan ohi naiz, bazkaldu ohi dugu)
+- id: a2-transport-vocab
+  title: Samgöngur (trena, autobusa, hegazkina, geltokia, aireportua, oinez)
+- id: a2-tickets-schedules
+  title: Miðar og tímaáætlanir (txartela, joan-etorria, zenbat balio du?, noiz ateratzen da?)
+- id: a2-accommodation
+  title: Gisting (hotela, erreserba, gela bikoitza, gosaria barne)
+- id: a2-travel-planning
+  title: Ferðaundirbúningur (maleta, agiriak, planifikatu — æfing í framtíð)
+- id: a2-travel-narrative
+  title: 'Að segja frá ferðalagi (æfing í þátíð: joan ginen, ikusi genuen, galdu genuen trena)'
+- id: a2-bank-post
+  title: Banki og pósthús (kontua, dirua atera, transferentzia, paketea bidali)
+- id: a2-town-hall
+  title: Ráðhúsið og opinber erindi (udaletxea, errolda, NAN, hitzordua eskatu)
+- id: a2-phone-messages
+  title: Símtöl (deitu, mezua utzi, okerreko zenbakia, gero deituko dizut)
+- id: a2-tech-basics
+  title: Tækni (ordenagailua, mugikorra, posta elektronikoa, pasahitza, wifia)
+- id: a2-shopping-returns
+  title: Innkaup, skipti og vöruskil (probatu, handiegia, aldatu, dirua itzuli)
+- id: a2-nature-vocab
+  title: Náttúran (mendia, basoa, ibaia, hondartza, gailurra, bidezidorra)
+- id: a2-animals
+  title: Dýr (txakurra, behia, ardia, txoria, basurdea, otsoa)
+- id: a2-sports
+  title: Íþróttir (igeriketa, korrika, pilota, entrenatu, partida irabazi/galdu)
+- id: a2-hobbies
+  title: 'Áhugamál (-tzea gustatzen zait: irakurtzea, sukaldatzea, argazkiak ateratzea)'
+- id: a2-weekend-leisure
+  title: Afþreying um helgar (kontzertua, museoa, erakusketa, sarrera, doan)
+- id: a2-biography
+  title: Ævisögur (jaio zen, ikasketak egin zituen, ezkondu ziren, hil zen)
+- id: a2-indirect-questions
+  title: 'Óbeinar spurningar (ea + -(e)n: ez dakit etorriko den)'
+- id: a2-time-clauses
+  title: Tíðarsetningar (-nean, aurretik, ondoren)
+- id: a2-purpose-clauses
+  title: 'Tilgangssetningar (-tzeko, -tzera: ikastera etorri naiz)'
+- id: a2-exam-review
+  title: Upprifjun á öllu stiginu með æfingaprófi
+- id: a2-clothes-extended
+  title: Aukinn orðaforði um fatnað (jantziak, oinetakoak, osagarriak, neurriak, koloreak, sarrera-irteerak)
+- id: a2-home-extended
+  title: Aukinn orðaforði um heimilið (alokairua, etxebizitza, auzoa, garajea, lorategia, terraza)
+- id: a2-jobs-extended
+  title: Aukinn orðaforði um störf og starfsgreinar (lanaldia, soldata, langilea, nagusia, lankidea, lan-elkarrizketa)
+- id: a2-festivals
+  title: Hátíðir og hefðir (San Juan sua, Olentzero, Korrika, jai herrikoiak)
+- id: a2-routines-compare
+  title: Samanburður á venjum og siðum (lehen... orain..., bertan... bestea... )

@@ -32,15 +32,15 @@
   }
 </script>
 
-<div class="ex" class:correct={result === 'correct'} class:wrong={result === 'wrong'}>
+<div data-correction-root data-correction-anchor={'exercise:' + id} class="ex" class:correct={result === 'correct'} class:wrong={result === 'wrong'}>
   {#if restoredScore !== null}
-  <p class="prompt-solved">{prompt}</p>
+  <p data-correction-anchor="prompt" class="prompt-solved"><span>{before}</span>{parts.gap}<span>{after}</span></p>
   <div class="solved" role="status">
     <span class="ok">✓ {t(locale, 'exercise.done')} · {restoredScore}%</span>
     <button class="btn btn-secondary" on:click={() => (restoredScore = null)}>{t(locale, 'exercise.redo')}</button>
   </div>
   {:else}
-  <p class="prompt">
+  <p data-correction-anchor="prompt" class="prompt">
     <span>{before}</span>
     <input
       type="text"
@@ -67,7 +67,7 @@
     {/if}
   </p>
   {#if result !== 'pending' && explanation}
-    <p class="explain">{@html inlineMd(explanation)}</p>
+    <p data-correction-anchor="explanation" class="explain">{@html inlineMd(explanation)}</p>
   {/if}
   {/if}
 </div>

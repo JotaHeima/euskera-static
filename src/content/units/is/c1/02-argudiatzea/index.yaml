@@ -1,0 +1,12 @@
+id: c1-argudiatzea
+code: 02-argudiatzea
+level: c1
+title: Rökfærsla
+order: 2
+description: Settu fram meginfullyrðingu, studdu hana gögnum og svaraðu mótrökum með vönduðum rökum.
+estimatedMinutes: 90
+covers:
+- c1-argumentation
+- c1-counterargument
+- c1-evidence-types
+- c1-fallacies

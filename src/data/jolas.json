@@ -466,5 +466,31 @@
   "nota": "버튼을 누른 사람 수만 셉니다. 이메일이나 당신을 식별할 수 있는 어떤 것도 저장하지 않습니다.",
   "tarjeta": "놀면서 배우는 바스크어",
   "privacidad": "<strong>Kaixo Jolas의 「관심 있어요」 버튼:</strong> 누르면 날짜·언어·유입 경로(웹 또는 앱)별 카운터에 1을 더합니다. 이메일, IP 주소, 식별자는 저장하지 않으며, 중복 집계를 막기 위해 기기에 표시가 남습니다. 봇을 걸러내기 위해 누르는 순간 Cloudflare Turnstile 토큰을 사용합니다."
+ },
+ "is": {
+  "titulo": "Kaixo Jolas er á leiðinni",
+  "entradilla": "Lærðu basknesku í leik. Þú erfir húsið (etxea) hans afa (aitona) og gæðir það lífi, orð fyrir orð.",
+  "pacto": "Jolas verður sérstakt app. Hluti þess verður ókeypis og hluti gegn gjaldi. Allt námsefnið í Kaixo verður áfram ókeypis.",
+  "pilares": [
+   [
+    "Eldurinn á heimilinu",
+    "Ástundun þín heldur eldinum lifandi í húsinu. Sleppirðu degi situr eftir glóð sem kviknar aftur þegar þú kemur til baka. Þú færð enga refsingu."
+   ],
+   [
+    "Vektu húsið til lífsins",
+    "Þú erfir gamlan sveitabæ og endurbyggir hann orð fyrir orð. Framvindan sést á húsinu sjálfu."
+   ],
+   [
+    "Auzolan",
+    "Í Baskalandi hefur fólk lengi unnið saman að stórum verkum. Í leiknum skiptir samvinnan meira máli en samkeppnin."
+   ]
+  ],
+  "habitante": "Fyrsti íbúi leiksins er kominn. Hann hefur enn ekki fengið nafn.",
+  "boton": "Ég hef áhuga",
+  "anotado": "Skráð, takk! Þannig sjáum við hvort áhugi sé á leiknum.",
+  "error": "Ekki tókst að skrá áhugann. Reyndu aftur eftir smástund.",
+  "nota": "Við teljum eingöngu hve margir ýta á hnappinn. Við geymum hvorki netfangið þitt né önnur persónuauðkenni.",
+  "tarjeta": "Baskneska í leik",
+  "privacidad": "<strong>Hnappurinn „Ég hef áhuga“ í Kaixo Jolas:</strong> Þegar þú ýtir á hann hækkum við teljara um einn fyrir viðkomandi dag, tungumál og uppruna (vef eða app). Við geymum hvorki netfang, IP-tölu né önnur auðkenni. Merki í tækinu kemur í veg fyrir tvítalningu. Þegar ýtt er á hnappinn staðfestir auðkenni frá Cloudflare Turnstile að beiðnin komi ekki frá vélmenni."
  }
 }

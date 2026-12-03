@@ -1,0 +1,18 @@
+id: ega-idatzia
+code: 03-proba-idatzia
+level: ega
+title: Proba idatzia — skriflegt próf
+order: 3
+description: Undirbúðu bæði ritunarverkefni EGA, gutuna (180 hitz) og iritzi-artikulua (250 hitz). Æfðu rökfærslutexta (Argudio testua), tengiorð, samhengi
+  og formlegt málsnið.
+estimatedMinutes: 140
+covers:
+- ega-idatzia-structure
+- ega-argudio-text
+- ega-thesis-arguments
+- ega-cohesion
+- ega-formal-letter
+- ega-personal-letter
+- ega-opinion-piece
+- ega-organizers-i
+- ega-organizers-ii

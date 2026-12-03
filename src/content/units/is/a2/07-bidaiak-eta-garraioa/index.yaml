@@ -1,0 +1,13 @@
+id: a2-bidaiak
+code: 07-bidaiak-eta-garraioa
+level: a2
+title: Bidaiak eta garraioa — að ferðast á basknesku
+order: 7
+description: Lærðu orð um samgöngur, miða og gistingu. Æfðu framtíð þegar þú skipuleggur ferð og þátíð þegar þú segir frá henni.
+estimatedMinutes: 65
+covers:
+- a2-transport-vocab
+- a2-tickets-schedules
+- a2-accommodation
+- a2-travel-planning
+- a2-travel-narrative

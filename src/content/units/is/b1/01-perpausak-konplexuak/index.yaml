@@ -1,0 +1,16 @@
+id: b1-perpausak
+code: 01-perpausak-konplexuak
+level: b1
+title: Flóknar setningar
+order: 1
+description: Þú lærir að mynda fjölbreyttari setningar með tíðar-, orsakar-, tilgangs- og tilvísunarsetningum. Þessi atriði mynda grunninn að B1.
+estimatedMinutes: 75
+covers:
+- subord-temporal
+- subord-causal
+- subord-final
+- subord-concessive
+- relative-clauses
+- completive-ela
+- connectors-cause
+- connectors-contrast

@@ -1,0 +1,14 @@
+id: a1-town
+code: 05-mi-pueblo
+level: a1
+title: Staðir í bænum
+order: 5
+description: Staðir í bænum, staðarfallið NON, afstaða hluta og staða og hvernig spurt er hvort eitthvað sé til staðar (ba al dago…?).
+estimatedMinutes: 55
+covers:
+- places-town
+- locative-non
+- spatial-positions
+- spatial-adverbs
+- existence-bada
+- egon-nor

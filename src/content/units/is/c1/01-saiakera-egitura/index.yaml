@@ -1,0 +1,12 @@
+id: c1-saiakera
+code: 01-saiakera-egitura
+level: c1
+title: Uppbygging ritgerðar
+order: 1
+description: Skipuleggðu rökfærslutexta á basknesku þannig að inngangur, meginmál og niðurlag myndi samfellda heild.
+estimatedMinutes: 90
+covers:
+- c1-essay-structure
+- c1-thesis-statement
+- c1-introductions
+- c1-conclusions

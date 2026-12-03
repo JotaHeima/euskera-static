@@ -24,7 +24,7 @@ const TEXTOS = {
     intro: `Estos términos regulan el uso de Kaixo, el curso gratuito para aprender euskera que puedes usar en la web euskera.crintech.pro y en sus apps de la App Store y de Google Play. Kaixo es un producto de Crintech Studios, nombre comercial de Cristobal Ruiz Lorite (datos completos en el <a href="https://crintech.pro/aviso-legal/" rel="noopener">aviso legal de crintech.pro</a>). Al usar Kaixo aceptas estos términos.`,
     secciones: [
       ['1. Qué es Kaixo', [
-        'Kaixo es un curso para aprender euskera desde cero: lecciones de los niveles A1 y A2 con ejercicios y audio, repaso, un simulacro de examen y práctica oral de A1, y un diccionario. Se puede seguir desde 21 idiomas. Los marcados como «beta» son versiones nuevas que todavía estamos puliendo.',
+        'Kaixo es un curso para aprender euskera desde cero: lecciones de los niveles A1 y A2 con ejercicios y audio, repaso, un simulacro de examen y práctica oral de A1, y un diccionario. Se puede seguir desde 22 idiomas. Los marcados como «beta» son versiones nuevas que todavía estamos puliendo.',
       ]],
       ['2. Gratis, sin cuentas y sin anuncios', [
         'Kaixo es gratis: no tiene compras, suscripciones ni anuncios. No hace falta cuenta ni registro. Tu progreso se guarda solo en tu dispositivo. Puedes copiarlo con «Guardar mi progreso» para llevarlo a otro dispositivo, y en la app para iPhone puedes activar una copia en tu propia cuenta de iCloud. Si borras los datos del navegador o desinstalas la app sin haberlo guardado, ese progreso se pierde y nosotros no podemos recuperarlo.',
@@ -62,7 +62,7 @@ const TEXTOS = {
     intro: `These terms govern the use of Kaixo, the free course for learning Basque that you can use on the website euskera.crintech.pro and in its apps on the App Store and Google Play. Kaixo is a product of Crintech Studios, the trade name of Cristobal Ruiz Lorite (full details in the <a href="https://crintech.pro/en/legal-notice/" rel="noopener">crintech.pro legal notice</a>). By using Kaixo you accept these terms.`,
     secciones: [
       ['1. What Kaixo is', [
-        'Kaixo is a course for learning Basque from scratch: A1 and A2 lessons with exercises and audio, review, a mock exam and speaking practice for A1, and a dictionary. It can be followed from 21 languages. Those marked “beta” are new versions we are still polishing.',
+        'Kaixo is a course for learning Basque from scratch: A1 and A2 lessons with exercises and audio, review, a mock exam and speaking practice for A1, and a dictionary. It can be followed from 22 languages. Those marked “beta” are new versions we are still polishing.',
       ]],
       ['2. Free, no accounts and no ads', [
         'Kaixo is free: it has no purchases, subscriptions or ads. You do not need an account or to sign up. Your progress is stored only on your device. You can copy it with “Save my progress” to take it to another device, and in the iPhone app you can turn on a backup in your own iCloud account. If you clear your browser data or uninstall the app without saving it, that progress is lost and we cannot recover it.',
@@ -90,6 +90,45 @@ const TEXTOS = {
       ]],
       ['10. Contact', [
         'For any question or complaint, write to us at ' + CORREO + '. The owner’s full details are in the <a href="https://crintech.pro/en/legal-notice/" rel="noopener">crintech.pro legal notice</a>.',
+      ]],
+    ],
+  },
+  // Borrador para revisión. IDIOMAS_TERMINOS controla la publicación.
+  is: {
+    title: 'Þjónustuskilmálar',
+    updated: 'Síðast uppfært 16. nóvember 2026',
+    description: 'Skilmálar Kaixo, ókeypis námskeiðs í basknesku. Hér er fjallað um notkun, leyfi, ábyrgð og samskipti.',
+    intro: `Þessir skilmálar gilda um notkun á Kaixo, ókeypis námskeiði í basknesku á euskera.crintech.pro og í öppum sem fást í App Store og Google Play. Kaixo er frá Crintech Studios, viðskiptaheiti Cristobal Ruiz Lorite. Nánari upplýsingar eru í <a href="https://crintech.pro/en/legal-notice/" rel="noopener">lagalegum upplýsingum á crintech.pro</a>. Með því að nota Kaixo samþykkir þú þessa skilmála.`,
+    secciones: [
+      ['1. Um Kaixo', [
+        'Í Kaixo geturðu lært basknesku frá grunni. Á námskeiðinu eru kennslustundir á stigum A1 og A2 með æfingum og hljóðupptökum, upprifjun, æfingapróf og talæfingar á stigi A1, auk orðasafns. Hægt er að velja um 22 kennslumál. Útgáfur merktar „Prófunarútgáfa“ eru nýjar og enn í yfirferð.',
+      ]],
+      ['2. Ókeypis, án notendareikninga og auglýsinga', [
+        'Kaixo er ókeypis. Í appinu eru hvorki kaup, áskriftir né auglýsingar. Þú þarft ekki að stofna reikning eða skrá þig. Framvindan er vistuð í tækinu þínu. Þú getur flutt hana í annað tæki með „Vista framvinduna mína“. Í iPhone-appinu geturðu einnig virkjað öryggisafrit á þínum eigin iCloud-reikningi. Ef þú hreinsar vafragögn eða fjarlægir appið án þess að taka afrit glatast framvindan og við getum ekki endurheimt hana.',
+      ]],
+      ['3. Námsefni', [
+        'Efni Kaixo er ætlað til náms. Við förum reglulega yfir það og bætum það, en þar geta leynst villur. Kaixo er óformlegt námskeið og veitir hvorki prófgráður né skírteini. Niðurstöður æfinga og æfingaprófa gefa þér vísbendingu um færni þína en staðfesta ekki formlegt námsstig. Ef þú finnur villu geturðu látið okkur vita á <a href="/is/feedback/">ábendingasíðunni</a> eða sent tölvupóst á ' + CORREO + '.',
+      ]],
+      ['4. Heimil notkun og leyfi', [
+        `Þú mátt nota Kaixo til náms og kennslu, ein eða einn, eða í kennslustofu. Kennslustundirnar, æfingarnar og annað skriflegt námsefni eru gefin út samkvæmt Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Kóðinn er gefinn út samkvæmt MIT-leyfinu. Leyfin í heild eru í <a href="${REPO}" rel="noopener">opnu kóðasafni Kaixo á GitHub</a>. Þú mátt endurnýta efnið samkvæmt leyfunum, geta Kaixo sem heimildar og deila unnu efni samkvæmt sama leyfi. Leyfin ná ekki til nafna eða merkja Kaixo og Crintech Studios. Óheimilt er að nota Kaixo á þann hátt að það skaði þjónustuna, til dæmis með því að yfirhlaða hana með sjálfvirkum beiðnum.`,
+      ]],
+      ['5. Efni sem þú sendir okkur', [
+        'Ef þú sendir okkur skilaboð á ábendingasíðunni eða í tölvupósti notum við upplýsingarnar til að afgreiða erindið, svara þér ef þú gefur upp samskiptaupplýsingar og bæta Kaixo. Nánar er fjallað um þetta í <a href="/is/privacidad/">persónuverndarstefnunni</a>.',
+      ]],
+      ['6. Rekstur og ábyrgð', [
+        'Við leggjum okkur fram um að Kaixo virki vel og sé aðgengilegt. Truflanir og bilanir geta þó komið upp og við getum breytt, aukið eða fjarlægt hluta námskeiðsins. Við berum ábyrgð á tjóni sem við völdum þér með broti á þessum skilmálum eða lögum. Við berum ekki ábyrgð á atriðum utan okkar stjórnar, svo sem bilun í tæki þínu eða nettengingu, eða þjónustu App Store eða Google Play. Þetta skerðir engin lögbundin réttindi neytenda.',
+      ]],
+      ['7. Appverslanir', [
+        'Sækirðu Kaixo í App Store gildir einnig <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">staðlaður leyfissamningur Apple fyrir notendur</a>. Sækirðu Kaixo í Google Play gilda einnig <a href="https://play.google.com/about/play-terms/" rel="noopener">þjónustuskilmálar Google Play</a>.',
+      ]],
+      ['8. Breytingar', [
+        'Við getum uppfært þessa skilmála ef Kaixo, lög eða reglur appverslana breytast. Við birtum nýja útgáfu ásamt dagsetningu á þessari síðu.',
+      ]],
+      ['9. Gildandi lög', [
+        'Spænsk lög gilda um þessa skilmála. Ef þú ert neytandi búsettur í öðru aðildarríki Evrópusambandsins nýtur þú einnig þeirrar verndar sem ófrávíkjanlegar reglur þess lands veita. Þú getur borið ágreining undir dómstóla á heimilisvarnarþingi þínu.',
+      ]],
+      ['10. Samskipti', [
+        'Spurningar og kvartanir má senda á ' + CORREO + '. Nánari upplýsingar um rekstraraðilann eru í <a href="https://crintech.pro/en/legal-notice/" rel="noopener">lagalegum upplýsingum á crintech.pro</a>.',
       ]],
     ],
   },

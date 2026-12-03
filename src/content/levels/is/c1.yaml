@@ -1,0 +1,120 @@
+code: c1
+name: C1 Maila (EGA)
+description: Mjög góð færni í hagnýtri málnotkun. Stigið samsvarar eldra EGA-prófinu (PL3 / HABE 3. maila). Nú er færnin metin með HABE C1-prófinu. Í Navarra
+  er EGA-prófið enn haldið og standast þarf þrjá prófhluta.
+order: 5
+status: active
+beta: true
+curriculum:
+- id: c1-essay-structure
+  title: Uppbygging ritgerðar (sarrera, garapena, ondorioa)
+- id: c1-thesis-statement
+  title: Meginfullyrðing (tesia) og skýr afstaða
+- id: c1-introductions
+  title: Mismunandi inngangar (galdera erretorikoa, datu-eragilea, kontextualizazioa)
+- id: c1-conclusions
+  title: Markvisst niðurlag (laburpena, gogoeta zabala, deia)
+- id: c1-argumentation
+  title: Rökfærsla (tesia, frogak, adibideak)
+- id: c1-counterargument
+  title: Mótrök og andsvör (hala ere, dena den, izan ere)
+- id: c1-evidence-types
+  title: Tegundir rökstuðnings (datuak, autoritate-iturriak, esperientzia, analogia)
+- id: c1-fallacies
+  title: Algengar rökvillur og vönduð rökfærsla
+- id: c1-connectors-addition
+  title: Lokailu emendiozkoak (gainera, are gehiago, halaber, bestalde)
+- id: c1-connectors-contrast
+  title: Lokailu aurkaritzakoak (alabaina, ostera, aldiz, ordea)
+- id: c1-connectors-cause
+  title: Lokailu kausazkoak eta ondoriozkoak (izan ere, beraz, hortaz, ondorioz)
+- id: c1-cohesion-anaphora
+  title: Samhengi í texta með tilvísunum, samheitum og yfirheitum til að forðast endurtekningar
+- id: c1-paragraph-transitions
+  title: Tengsl milli efnisgreina og framvinda umfjöllunar
+- id: c1-completive-clauses
+  title: Flóknar fyllisetningar (Perpaus konpletiboak) með -ela, -enik og -ena og sagnir sem tjá skoðun eða efa
+- id: c1-relative-advanced
+  title: Erlatibo aurreratuak (-(e)n, zein/non/nori) í formlegu máli
+- id: c1-conditional-hypothetical
+  title: Baldintzazko hipotetikoak (banintz, banintza, ...ko nuke)
+- id: c1-concessive
+  title: Kontzesiboak (nahiz eta, arren, ba ere)
+- id: c1-formal-register
+  title: Formlegt málsnið, orðasambönd og hæfileg fjarlægð í samskiptum
+- id: c1-abstract-lexicon
+  title: Orð um óhlutbundin hugtök (gizarte-eredua, ondorio, eragin, jarrera, gogoeta)
+- id: c1-precision-synonyms
+  title: Nákvæmt orðaval og blæbrigði samheita á C1-stigi
+- id: c1-nominalization
+  title: Myndun nafnorða (-tza, -keta, -kuntza, -tasun, -pen) til að þjappa merkingu í ritmáli
+- id: c1-ivap-format
+  title: IVAP-verkefni, 180 orða skoðanagrein
+- id: c1-habe-format
+  title: HABE-verkefni, 300 orða skoðanagrein
+- id: c1-letter-formal
+  title: Formlegt bréf með rökstuðningi (kvörtun, beiðni eða kæra)
+- id: ega-overview
+  title: Yfirlit yfir EGA-prófið og þá þrjá skylduhluta (atalak) sem þú þarft að standast
+- id: ega-puntuation
+  title: Stigagjöf, lágmarkseinkunnir og röð prófhluta
+- id: ega-calendar
+  title: EGA-próftímabil (deialdiak), skráning og munurinn á HABE og prófum í Navarra
+- id: ega-strategy
+  title: Skipulag prófsins, tímastjórnun og algeng mistök sem kosta stig
+- id: ega-atariko-structure
+  title: Atariko proba með 80 atriðum (hizkuntza baliabideak + entzunaren + irakurriaren ulermena)
+- id: ega-cloze
+  title: Eyðufyllingar (a-b-c), nákvæmt val og merkingarblæbrigði
+- id: ega-multiple-choice
+  title: Fjölvalspróf (aukera anitzeko, a-b-c-d), útilokun villusvara og val á málsniði
+- id: ega-listening
+  title: Hlustunarskilningur (Entzunaren ulermena), glósur, ályktanir og endurtekin hlustun
+- id: ega-reading
+  title: Irakurriaren ulermena, yfirlestur, leit að upplýsingum, meginatriði og smáatriði
+- id: ega-vocab-screening
+  title: Orðaforði í forprófi, samheiti, villandi lík orð, orðmyndun (hitz-eraketa) og orðasambönd
+- id: ega-grammar-screening
+  title: Málfræði í forprófi (ergatibo, deklinabidea, perpaus erlatiboa, aspektua)
+- id: ega-idatzia-structure
+  title: 'Proba idatzia: 1. idazlana (180 hitz, gutuna) + 2. idazlana (250 hitz, iritzia)'
+- id: ega-argudio-text
+  title: 'Þrískipting rökfærslutexta (Argudio testua: sarrera, garapena, ondorioa)'
+- id: ega-thesis-arguments
+  title: Tesia, argudio motak (autoritate, adibide, kontrajarpena) og andsvör
+- id: ega-cohesion
+  title: Samhengi í texta (erreferentzia baliabideak, ordezkapena, pronominalizazioa)
+- id: ega-formal-letter
+  title: 'Fast orðalag og málsnið í formlegu bréfi (Gutun formala, 1. idazlana: kexa, eskaera, erreklamazioa)'
+- id: ega-personal-letter
+  title: Gutun pertsonala, rétt uppbygging í óformlegu bréfi
+- id: ega-opinion-piece
+  title: '2. idazlana: blogetako sarrera / zuzendariari gutuna / iritzi-artikulua'
+- id: ega-organizers-i
+  title: 'Testu antolatzaileak I: hasierakoak, ordena, jarraipena, kontrakotasuna'
+- id: ega-organizers-ii
+  title: 'Testu antolatzaileak II: indartzea, onarpena, bukaerakoak, ondorioak'
+- id: ega-ahozko-structure
+  title: 'Ahozko proba: bakarrizketa (5 min) + solasaldia (10 min), prestaketa-tartea (30 min)'
+- id: ega-bakarrizketa
+  title: Bakarrizketa, samfelld fimm mínútna frásögn um tiltekinn texta
+- id: ega-solasaldia
+  title: Solasaldia, að skiptast á að tala, verja skoðun og svara mótrökum viðmælanda
+- id: ega-fluency
+  title: Talflæði og málsnið, gagnleg og truflandi hikorð
+- id: ega-pronunciation
+  title: Framburður í EGA, r/rr, tx/tz/ts, h, gómun og jaietan-jautsi
+- id: ega-aditz-trinkoak
+  title: 'Allar myndir einfaldra sagna (Aditz trinkoak: izan, ukan, egon, joan, etorri, jakin, eduki, esan, ekarri, eraman)'
+- id: ega-aditz-nor-nori-nork
+  title: 'Allar myndir hjálparsagna (Aditz laguntzaileak NOR-NORI-NORK: orain, iragan, baldintza, ahalera, agintera)'
+- id: ega-subjuntive
+  title: 'Subjuntiboa eta ahalera: -en, daiteke, daitekeen kasuak'
+- id: ega-relative-clauses
+  title: 'Perpaus erlatiboak: -en, -tako, zein bait-, eta participio motzak'
+- id: ega-synonyms
+  title: Sinonimoak C1+, blæbrigði og málsnið orða sem virðast jafngild
+- id: ega-exam-models
+  title: Azterketa ereduak, uppbygging eldri prófa og stutt æfingapróf
+- id: ega-self-correction
+  title: Markviss yfirferð eigin texta (ergatibo, komunztadura, joskera, ortografia)

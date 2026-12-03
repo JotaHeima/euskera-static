@@ -55,7 +55,7 @@
   }
 </script>
 
-<div class="ex">
+<div data-correction-root data-correction-anchor={'exercise:' + id} class="ex">
   {#if restoredScore !== null}
   <div class="solved" role="status">
     <span class="ok">✓ {t(locale, 'exercise.done')} · {restoredScore}%</span>
@@ -68,7 +68,7 @@
       {#each left as item}
         <li>
           <button
-            class:selected={selected === item}
+            data-euskera class:selected={selected === item}
             class:matched={item.matched}
             disabled={item.matched}
             on:click={() => pick(item)}
@@ -80,7 +80,7 @@
       {#each right as item}
         <li>
           <button
-            class:selected={selected === item}
+            data-correction-anchor={'pair:' + pairs[item.pairIndex].eu} class:selected={selected === item}
             class:matched={item.matched}
             disabled={item.matched}
             on:click={() => pick(item)}

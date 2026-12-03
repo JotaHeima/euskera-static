@@ -1,0 +1,22 @@
+code: c2
+name: C2 Maila
+description: Fullt vald á málinu. C2 er efsta stig HABE og hægt hefur verið að fá það staðfest frá gildistöku tilskipunar 187/2017. Þú beitir málinu af
+  nákvæmni og næmi fyrir blæbrigðum og talar eðlilega á nánast öllum málsniðum eins og móðurmálshafi.
+order: 6
+status: active
+beta: true
+curriculum:
+- id: c2-registers
+  title: Fjölbreytt málsnið og lipur skipti milli fræðimáls, bókmenntamáls, stjórnsýslumáls og talmáls
+- id: c2-idioms
+  title: Fast orðalag og orðasambönd (esamoldeak) á við móðurmálshafa
+- id: c2-euskalkiak
+  title: Euskalkiak, skilningur á mállýskum (bizkaiera, gipuzkera, nafarrera, zuberera) með hliðsjón af batua
+- id: c2-argumentation
+  title: Flókin rökfærsla í ritgerð, gagnrýni og ítarlegri umfjöllun um skoðanir
+- id: c2-mediation
+  title: Miðlun, útdráttur, þýðing og aðlögun texta milli málsniða og tungumála
+- id: c2-style
+  title: Stíll og nákvæmni í greinarmerkjasetningu, staðsetningu áhersluliðar (galdegaia) og hrynjandi prósa
+- id: c2-exam-format
+  title: HABE C2-prófið, uppbygging þess, matsviðmið og próftækni

@@ -1,0 +1,16 @@
+id: ega-ereduak
+code: 05-azterketa-ereduak
+level: ega
+title: Sýnishorn prófa og æfingapróf
+order: 5
+description: Rifjaðu upp sagnmyndir (Aditz formak) og samheiti á C1+-stigi. Skoðaðu eldri próf, taktu stutt æfingapróf og nýttu hjálpargögn til að leiðrétta
+  þín eigin svör.
+estimatedMinutes: 130
+covers:
+- ega-aditz-trinkoak
+- ega-aditz-nor-nori-nork
+- ega-subjuntive
+- ega-relative-clauses
+- ega-synonyms
+- ega-exam-models
+- ega-self-correction

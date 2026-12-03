@@ -1,0 +1,15 @@
+id: a1-recent-past
+code: 08-pasado-reciente
+level: a1
+title: Nýliðin tíð
+order: 8
+description: Segðu frá því sem þú hefur gert í dag. Lærðu nýliðna tíð á basknesku (orainaldi burutua), muninn á NOR (naiz) og NOR-NORK (dut) og algeng tímaorð.
+estimatedMinutes: 55
+covers:
+- participle-form
+- recent-past-dut
+- recent-past-naiz
+- recent-past-time-markers
+- common-verbs
+- parts-of-day
+- time-expressions

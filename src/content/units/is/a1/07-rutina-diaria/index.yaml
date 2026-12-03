@@ -1,0 +1,16 @@
+id: a1-routine
+code: 07-rutina-diaria
+level: a1
+title: Daglegar venjur og klukkan
+order: 7
+description: Segðu frá daglegum venjum þínum. Lærðu að segja hvað klukkan er, nefna hluta sólarhringsins og tala um venjur með -tzen / -ten.
+estimatedMinutes: 55
+covers:
+- time-basics
+- time-detail
+- parts-of-day
+- daily-routine
+- habitual-aspect
+- frequency-adverbs
+- common-verbs
+- meals

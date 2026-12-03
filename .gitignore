@@ -12,6 +12,8 @@ dist/
 node_modules/
 
 # Env
+.dev.vars
+.dev.vars.*
 .env
 .env.*
 !.env.example

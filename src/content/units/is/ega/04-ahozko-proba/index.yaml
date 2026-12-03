@@ -1,0 +1,14 @@
+id: ega-ahozkoa
+code: 04-ahozko-proba
+level: ega
+title: Ahozko proba — munnlegt próf
+order: 4
+description: Undirbúðu munnlega EGA-prófið. Fyrst flytur þú fimm mínútna einræðu (bakarrizketa) um úthlutaðan texta og tekur svo þátt í tíu mínútna samtali
+  (solasaldia) við annan próftaka. Æfðu talflæði, málsnið, framburð og að skiptast á að tala.
+estimatedMinutes: 110
+covers:
+- ega-ahozko-structure
+- ega-bakarrizketa
+- ega-solasaldia
+- ega-fluency
+- ega-pronunciation

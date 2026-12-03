@@ -1,5 +1,8 @@
 import { defineConfig } from 'astro/config';
 import svelte from '@astrojs/svelte';
+import { fileURLToPath } from 'node:url';
+import { renderCorrecciones } from './scripts/render-correcciones.mjs';
+import corrections from './src/data/correcciones-is.json' with { type: 'json' };
 import sitemap from '@astrojs/sitemap';
 import { fueraDeBuscadores } from './src/lib/locked.mjs';
 
@@ -21,6 +24,7 @@ export default defineConfig({
   },
   integrations: [
     svelte(),
+    { name: "correcciones-is", hooks: { "astro:build:done": ({ dir }) => renderCorrecciones(fileURLToPath(dir), corrections) } },
     // Los niveles bajo candado (B1-C2 y EGA) no se ofrecen
     // a Google: son contenido sin validar y quien llegue desde una busqueda se
     // encuentra una pantalla de contrasena. Las paginas se siguen generando;

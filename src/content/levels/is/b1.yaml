@@ -1,0 +1,93 @@
+code: b1
+name: B1 Maila
+description: Miðstig. Þú lærir að skilja og tjá þig sjálfstætt um kunnugleg efni, rökstyðja skoðun þína og miðla upplýsingum.
+order: 3
+status: active
+beta: true
+curriculum:
+- id: subord-temporal
+  title: Tíðarsetningar (-(e)nean, baino lehen, ondoren, bitartean)
+- id: subord-causal
+  title: Orsakarsetningar (-(e)lako, izan ere, zeren)
+- id: subord-final
+  title: Tilgangssetningar (-tzeko, -tzearren)
+- id: subord-concessive
+  title: Að tjá hvað gerist þrátt fyrir eitthvað (nahiz eta, arren, baina)
+- id: subord-conditional
+  title: Skilyrðissetningar um raunhæfa möguleika (ba- + sögn)
+- id: relative-clauses
+  title: Tilvísunarsetningar með -(e)n (etorri den lagunak)
+- id: completive-ela
+  title: Fyllisetningar með -(e)la og -(e)nik (uste dut datorrela / ez dut uste datorrenik)
+- id: past-nor
+  title: NOR í þátíð (nintzen, hintzen, zen, ginen, zinen, zineten, ziren)
+- id: past-nor-nork
+  title: NOR-NORK í þátíð (nuen, zenuen, zuen, genuen, zenuten, zuten)
+- id: past-nor-nori
+  title: NOR-NORI í þátíð (zitzaidan, zitzaizun, zitzaion, zitzaigun, zitzaizuen, zitzaien)
+- id: past-perfective
+  title: 'Afmörkuð athöfn í þátíð (iragan burutua: galdu nuen, etorri zen)'
+- id: past-imperfective
+  title: 'Óafmörkuð athöfn í þátíð (iragan ez-burutua: galtzen nuen, etortzen zen)'
+- id: pluperfect
+  title: 'Fyrri þátíð (aspaldiko iragana / pluskuanperfektua: galdu izan nuen)'
+- id: conditional-real
+  title: Raunhæft skilyrði (etortzen bada, etorriko da)
+- id: conditional-irreal-present
+  title: Óraunhæft skilyrði í nútíð (etorriko balitz, joango ginateke)
+- id: conditional-irreal-past
+  title: Óraunhæft skilyrði í þátíð (etorri izan balitz, joango ginatekeen)
+- id: hypothetical-banintz
+  title: Skilyrðismyndir aðalsagnar (banintz, balitz, balute)
+- id: subjunctive-dadin
+  title: 'Viðtengingarháttur: -tzeko, -dadin, -dezan (etor dadin, ekar dezan)'
+- id: imperative-advanced
+  title: Fjölbreyttar myndir boðháttar (zatoz, ekarri, har ezazu, eros itzazu)
+- id: passive-construction
+  title: 'Þolmynd: izan + partizipioa (eraikina eraikia izan zen)'
+- id: impersonal-da
+  title: 'Ópersónuleg notkun: -tzen da (hemen euskara hitz egiten da)'
+- id: passive-resultative
+  title: 'Ástand að lokinni athöfn: -ta / -(r)ik (ateak itxita daude, gauzak eginda)'
+- id: comparative-superior
+  title: Hærra stig í samanburði (baino ...-ago, askoz -ago)
+- id: comparative-inferior
+  title: Lægra stig í samanburði (gutxiago, ez hain ...-a)
+- id: comparative-equality
+  title: Jafngildi í samanburði (bezain, bezala, ...-en moduan)
+- id: superlative-en
+  title: Efsta stig (-en, guztietan -ena)
+- id: excessive-egi
+  title: 'Óhóf: -egi (handiegia, beroegi)'
+- id: connectors-addition
+  title: Tengiorð um viðbót (gainera, are gehiago, halaber)
+- id: connectors-contrast
+  title: Tengiorð um andstæðu (ordea, aitzitik, alabaina, hala ere)
+- id: connectors-cause
+  title: Tengiorð um orsök og afleiðingu (zeren, izan ere, hortaz, beraz, ondorioz)
+- id: connectors-sequence
+  title: 'Tengiorð um röð: lehenik, ondoren, azkenik, amaitzeko'
+- id: discourse-markers
+  title: Orðræðumerki (nire ustez, hau da, alegia, esate baterako)
+- id: mediation-intro
+  title: Hvað er miðlun og hvenær nýtist hún? (testu bat laburtu, bi pertsona elkartu)
+- id: mediation-reformulate
+  title: Endurorðun og samantekt (esan nahi du, beste hitz batzuekin, laburbilduz)
+- id: mediation-quote
+  title: Óbein ræða (esan zuen ...zela, galdetu zuen ea ...zen)
+- id: opinion-arguing
+  title: Settu fram skoðun og færðu rök fyrir henni (nire ustez, alde nago, kontra nago)
+- id: agreement-disagreement
+  title: Samþykki, andmæli og blæbrigði (zati batean ados nago, ez nago oso ziur)
+- id: hypothesis-marking
+  title: Tilgátur og líkur (agian, beharbada, ziur aski, dirudienez)
+- id: abstract-vocabulary
+  title: Óhlutbundinn orðaforði (gaitasuna, erantzukizuna, ondorioa, helburua, eragina)
+- id: word-formation
+  title: Orðmyndun (-tasun, -keta, -kuntza, -garri, -tegi)
+- id: text-types
+  title: Textategundir (albistea, iritzi-artikulua, gutuna, eskutitza, txostena)
+- id: reading-strategies
+  title: Lesskilningur, meginhugmynd, smáatriði og ályktanir
+- id: listening-strategies
+  title: Hlustunarskilningur, afstaða mælanda, kaldhæðni og ætlun

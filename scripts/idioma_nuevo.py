@@ -26,6 +26,7 @@ Uso:
   python3 scripts/idioma_nuevo.py validar <loc> [ruta…]
   python3 scripts/idioma_nuevo.py aplicar <loc>
   python3 scripts/idioma_nuevo.py estado <loc>
+  Añade --borradores a extraer, validar, aplicar o estado para incluir B1–C2 y EGA.
   python3 scripts/idioma_nuevo.py semilla-extraer
   python3 scripts/idioma_nuevo.py semilla-aplicar <loc>
 
@@ -172,6 +173,8 @@ def inventario():
             rel = f.relative_to(CONTENT / "units/es")
             items.append(("units", rel.parent.with_suffix(".txt"), f, lambda loc, rel=rel: CONTENT / "units" / loc / rel))
         f = CONTENT / "levels/es" / f"{nv}.yaml"
+        if not f.exists():  # EGA conserva unidades y lecciones, pero ya no tiene ficha de nivel.
+            continue
         items.append(("levels", pathlib.Path(f"{nv}.txt"), f, lambda loc, nv=nv: CONTENT / "levels" / loc / f"{nv}.yaml"))
     return items
 
@@ -456,6 +459,9 @@ def cmd_semilla_aplicar(loc):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
+    if "--borradores" in a:
+        a.remove("--borradores")
+        NIVELES = [*NIVELES, "b1", "b2", "c1", "c2", "ega"]
     if not a:
         print(__doc__)
         sys.exit(1)
